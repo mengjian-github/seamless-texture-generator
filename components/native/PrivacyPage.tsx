@@ -1,0 +1,82 @@
+import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { CopyTableBlock, renderInline, richParagraphs, type CopyTable } from "@/components/native/rich";
+import type { PageContent } from "@/lib/content";
+import type { Route, SiteConfig } from "@/lib/site-config";
+
+type Section = {
+  id?: string;
+  title?: string;
+  body?: string;
+  items?: Array<{ title?: string; body?: string }>;
+  table?: CopyTable;
+};
+
+export default function PrivacyPage({
+  route,
+  content,
+  config,
+}: {
+  route: Route;
+  content: PageContent;
+  config: SiteConfig;
+}) {
+  const sections = ((content as unknown as { sections?: Section[] }).sections ?? []) as Section[];
+  const heroText = (content as unknown as { heroText?: string }).heroText ?? "";
+  const homeNav = (config.nav ?? []).find((n) => n.href === "/");
+
+  return (
+    <>
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <SiteHeader config={config} currentPath={route.path} />
+      <main id="main">
+        <section className="doc-hero">
+          <div className="wrap">
+            <h1>{content.h1}</h1>
+            {heroText ? <div className="doc-lede">{richParagraphs(heroText)}</div> : null}
+          </div>
+        </section>
+
+        <div className="wrap doc-layout">
+          <nav className="doc-toc" aria-label="On this page">
+            <ol>
+              {sections.map((section, i) =>
+                section.id && section.title ? (
+                  <li key={section.id ?? i}>
+                    <a href={`#${section.id}`}>{renderInline(section.title)}</a>
+                  </li>
+                ) : null,
+              )}
+            </ol>
+          </nav>
+          <article className="prose doc-body">
+            {sections.map((section, i) => (
+              <section key={section.id ?? i} id={section.id} className="doc-item">
+                <h2>{renderInline(section.title)}</h2>
+                {richParagraphs(section.body)}
+                {section.items?.length ? (
+                  <ul className="item-list">
+                    {section.items.map((item, j) => (
+                      <li key={j}>
+                        <h3>{renderInline(item.title)}</h3>
+                        {richParagraphs(item.body)}
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+                {section.table ? <CopyTableBlock table={section.table} /> : null}
+              </section>
+            ))}
+            {homeNav ? (
+              <p className="doc-return">
+                <a href="/">{homeNav.label}</a>
+              </p>
+            ) : null}
+          </article>
+        </div>
+      </main>
+      <SiteFooter config={config} />
+    </>
+  );
+}

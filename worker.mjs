@@ -196,12 +196,65 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+function randomId() {
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  return "msg_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function handleContactPost(request, env) {
+  const cors = {
+    "Access-Control-Allow-Origin": new URL(request.url).origin,
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+  };
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({ ok: false, error: "bad_json" }, { status: 400, headers: cors });
+  }
+  const email = typeof body.email === "string" ? body.email.trim() : "";
+  const message = typeof body.message === "string" ? body.message.trim() : "";
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !message || message.length > 10000) {
+    return Response.json({ ok: false, error: "invalid_fields" }, { status: 400, headers: cors });
+  }
+  if (!env.DB) {
+    return Response.json({ ok: false, error: "storage_unavailable" }, { status: 503, headers: cors });
+  }
+  // Rate limit: at most 5 stored messages per visitor per 24h.
+  const recent = await env.DB.prepare(
+    "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND created_at > ?"
+  )
+    .bind(`%"ip":"${(request.headers.get("cf-connecting-ip") || "").replace(/"/g, "")}"%`, new Date(Date.now() - 86400000).toISOString())
+    .first();
+  if (recent && recent.n >= 5) {
+    return Response.json({ ok: false, error: "rate_limited" }, { status: 429, headers: cors });
+  }
+  const payload = { name: typeof body.name === "string" ? body.name.slice(0, 200) : "", email, message };
+  const ip = request.headers.get("cf-connecting-ip");
+  if (ip) payload.ip = ip.slice(0, 64);
+  const id = randomId();
+  await env.DB.prepare(
+    "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)"
+  )
+    .bind(id, typeof body.path === "string" ? body.path.slice(0, 300) : "/contact/", JSON.stringify(payload), new Date().toISOString())
+    .run();
+  return Response.json({ ok: true, id }, { headers: cors });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const pathname = new URL(request.url).pathname;
+    if (pathname === "/api/_site/contact") {
+      if (request.method === "POST") return handleContactPost(request, env);
+      return Response.redirect(new URL("/contact/", request.url).toString(), 302);
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

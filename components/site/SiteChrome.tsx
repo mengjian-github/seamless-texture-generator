@@ -3,9 +3,10 @@
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
+import { SiteEvents } from "@/components/SiteEvents";
 
 type FooterGroup = { title: string; links: { label: string; href: string }[] };
-type Config = SiteConfig & { brandLogo?: string; footerNote?: string };
+type Config = Omit<SiteConfig, "brandLogo"> & { brandLogo?: string | null; footerNote?: string | null };
 
 const fallbackName = "Seamless Texture Generator";
 
@@ -32,6 +33,7 @@ export function SiteHeader({ config, currentPath }: { config: Config; currentPat
 
   return (
     <header className="site-header">
+      <SiteEvents />
       <div className="wrap bar">
         <a className="brand" href="/" aria-label={`${name} — home`}>
           {logo ? (
@@ -79,7 +81,7 @@ export function SiteHeader({ config, currentPath }: { config: Config; currentPat
               {link.label}
             </a>
           ))}
-          {config.footerGroups.map((group: FooterGroup) => (
+          {(config.footerGroups ?? []).map((group: FooterGroup) => (
             <div key={group.title}>
               <p className="drawer-group">{group.title}</p>
               {group.links.map((link) => (
@@ -113,7 +115,7 @@ export function SiteFooter({ config }: { config: Config }) {
             </a>
             <p>{config.footerNote ?? "Free, no sign-up, nothing uploaded."}</p>
           </div>
-          {config.footerGroups.map((group: FooterGroup) => (
+          {(config.footerGroups ?? []).map((group: FooterGroup) => (
             <div className="footer-col" key={group.title}>
               <h2>{group.title}</h2>
               <ul>
