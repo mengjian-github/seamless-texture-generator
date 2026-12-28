@@ -1,0 +1,124 @@
+{
+  "title": "Seamless Texture Generator — Privacy Policy",
+  "description": "Seamless Texture Generator processes images in your browser. The privacy policy states what is kept on your device, what a page visit logs, and how to ask for deletion.",
+  "h1": "Privacy policy for Seamless Texture Generator",
+  "heroText": "This policy states, in plain words, what Seamless Texture Generator does with an image you open in it. The short answer is nothing: the tile is made on your device and no copy of a picture is sent anywhere by the tool.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "images-stay-on-device",
+      "title": "Your images stay on your device",
+      "body": "When you drag and drop a picture into the tool, the file is read into your browser's memory and the seamless tile is built there. There is no upload step, no account, and no AI or cloud call behind the button.",
+      "items": [
+        {
+          "title": "No server receives the picture",
+          "body": "The processing step runs inside the browser tab. The result you download is written by that tab straight to your downloads folder, so a client's material never travels over the network."
+        },
+        {
+          "title": "No tracking of what you drop in",
+          "body": "The tool keeps no record of which image you opened, which settings you chose, or what you exported. The repeat preview you see exists only inside the tab until the page is closed."
+        },
+        {
+          "title": "When the tab closes",
+          "body": "The decoded image and the seamless result are released from memory when the tab closes or when you reset. Nothing is left on disk except the PNG you chose to save."
+        }
+      ]
+    },
+    {
+      "id": "what-is-stored",
+      "title": "What your browser stores",
+      "body": "The tool keeps a little local storage so it opens the way you left it. That data sits on your own device, so clearing it is a step you take in your browser.",
+      "items": [
+        {
+          "title": "Preferences",
+          "body": "Your last seam width, whether boundary guides were shown, and the tiling view you last picked are kept in your browser's local storage."
+        },
+        {
+          "title": "Clearing it",
+          "body": "Reset clears the working image. To clear the stored preferences too, delete site data for this domain in your browser settings; the [cookies page](/cookies/) gives the short version."
+        },
+        {
+          "title": "No advertising cookie",
+          "body": "No advertising cookie, no analytics cookie and no third-party pixel is set by this site."
+        }
+      ]
+    },
+    {
+      "id": "what-a-visit-logs",
+      "title": "What a visit logs",
+      "body": "The site is served through Cloudflare, which keeps short-lived request logs for security and abuse. Those logs hold what any web server records: an IP address, a user agent, the page requested and a timestamp.",
+      "items": [
+        {
+          "title": "Nothing tied to your image",
+          "body": "A log line holds no name, no email address and no picture, because the tool never sends the picture or your settings to the server in the first place."
+        },
+        {
+          "title": "Used for security only",
+          "body": "Request logs exist to block abuse and keep the site reachable. They are not used to build a profile of anyone who visits a page."
+        }
+      ]
+    },
+    {
+      "id": "service-providers",
+      "title": "Service providers",
+      "body": "Cloudflare serves the pages and the asset files, and holds the short-lived request logs described above.",
+      "items": [
+        {
+          "title": "Nothing to bill",
+          "body": "The tool is free and there is no checkout, so no card details are collected by this site or by a payment processor."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your choices and your rights",
+      "body": "You can use the tool without giving a name, an email address or an account. Where local law gives you a right to ask about the data a site holds about you, send the request through the [contact page](/contact/), naming the browser and roughly when you visited."
+    },
+    {
+      "id": "children",
+      "title": "Children",
+      "body": "The tool is meant for designers and 3D artists and is not directed at children. It does not knowingly collect any personal information from anyone, so nothing extra is held about a visitor under 13."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "body": "If the site starts storing something new in your browser, this policy is updated before that change ships and the date moves with it. The [terms of use](/terms/) set out the rest of the agreement."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my image uploaded when I use the tool?",
+      "answer": "No. Seamless Texture Generator reads your file in the browser tab and builds the tile there, so no copy of the picture is sent over the network. That applies whether the input is a photograph of a wall or a scanned fabric swatch. What stays on your device is your input, your settings and the result you download."
+    },
+    {
+      "question": "How do I ask for my data to be deleted?",
+      "answer": "Because the site holds no account and no copy of your image, there is nothing stored on a server to delete. Write through the contact page if you want the browser storage described on this page explained. Clearing site data for this domain in your browser removes the stored preferences yourself, in a few clicks."
+    },
+    {
+      "question": "Do you sell or share personal information?",
+      "answer": "No. The site does not sell, rent or share personal information with a third party, and no third-party script runs on these pages. The only outside service involved is the one that serves the pages and keeps short-lived request logs for security."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy policy for Seamless Texture Generator",
+    "description": "What Seamless Texture Generator does with an image, what it stores in your browser, and how to make a deletion request.",
+    "author": {
+      "@type": "Organization",
+      "name": "Seamless Texture Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Seamless Texture Generator"
+    },
+    "mainEntityOfPage": "https://seamlesstexturegenerator.net/privacy/",
+    "dateModified": "2026-12-28",
+    "inLanguage": "en"
+  }
+}

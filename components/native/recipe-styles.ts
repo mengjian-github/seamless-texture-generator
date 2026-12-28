@@ -1,0 +1,6 @@
+// The site's own visual recipe, written by the design stage and owned by the
+// site's engineer from then on. PageRenderer links it in every page's <head>.
+// The page's geometry is the platform's layout kit (app/frame.css); the site's
+// look is this recipe and the styles its engineer writes. Rules that fetch,
+// execute or cover the page are not allowed in it.
+export const recipeStyles: string = ":root{\n  --background:#dde3df;\n  --surface:#f6f8f6;\n  --surface-alt:#eef1ee;\n  --well:#e7ece8;\n  --text:#171d1a;\n  --text-quiet:#4a5a53;\n  --accent:#0d6b54;\n  --on-accent:#f6f8f6;\n  --accent-quiet:#cfe0d8;\n  --danger:#8f1d2c;\n  --line:#55655d;\n  --line-soft:#c6cfc9;\n  --radius:14px;\n  --radius-control:9px;\n  --heading-font:'Gantari','Segoe UI',system-ui,sans-serif;\n  --body-font:'Gantari','Segoe UI',system-ui,sans-serif;\n}\nhtml{background:var(--background);color:var(--text);font-family:var(--body-font);line-height:1.6;}\nh1,h2,h3{font-family:var(--heading-font);font-weight:600;letter-spacing:-0.01em;}\na{color:var(--accent);}\n:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}\n@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;}}";

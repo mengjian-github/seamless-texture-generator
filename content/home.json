@@ -1,0 +1,432 @@
+{
+  "title": "Seamless Texture Generator — Free, No Sign-Up, No Upload",
+  "description": "Make any PNG, JPEG or WebP tile seamlessly in your browser. Free, no sign-up, nothing uploaded. Export one verified seamless PNG at source resolution.",
+  "h1": "Seamless Texture Generator",
+  "heroText": "Drop a photo, scan or render onto the canvas and this free seamless texture generator offsets it along both axes and blends the seams back together, keeping your original resolution. Nothing is uploaded: every pixel is processed on your own device, with no account, no sign-up and no watermark.",
+  "ctas": [
+    {
+      "label": "Make my texture seamless",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool-support",
+      "title": "Check the tile before you export",
+      "body": "A seam you cannot see at 1x shows up the moment the texture repeats, so the tool lets you inspect the repeat and the edge numbers before you commit a file.",
+      "items": [
+        {
+          "title": "1x, 3x3 and 5x5 repeat preview",
+          "body": "Tile the result on screen at 1x, 3x3 or 5x5 and look for a visible grid. A real repeat shows the seam immediately, which is the proof that matters more than a promise in the interface."
+        },
+        {
+          "title": "Boundary guides and corner pixels",
+          "body": "Turn on boundary guides to see exactly where one tile ends and the next begins, and zoom to inspect the corner pixels, the join most seam repair gets wrong."
+        },
+        {
+          "title": "Offset and blend, or mirror mode",
+          "body": "Offset and blend handles a photographed or scanned surface. Mirror mode flips the tile so it repeats by reflection, which suits fabric, foliage and terrain where an exact match is hard to reach."
+        },
+        {
+          "title": "Rows you can read at a glance",
+          "body": "The readout reports the true output size beside the detected seam, so nothing is resized behind your back and the numbers you copy into a material file are the numbers in the file."
+        },
+        {
+          "title": "Drop a file or pick the samples",
+          "body": "Drag and drop a PNG, JPEG or WebP straight onto the canvas, or pick it from a file dialog. Two original procedural swatches, a stone and a fabric, load with one click so you can walk the whole path before your own file goes in."
+        },
+        {
+          "title": "Reset clears the page",
+          "body": "Reset drops the loaded image, the processed result and the downloaded tile together, so a stale file cannot be exported by mistake. If an input turns out to be broken or unreadable, the page says so and the previous result is cleared too."
+        }
+      ]
+    },
+    {
+      "id": "how-offset-blend",
+      "title": "How the seam disappears",
+      "body": "Seam repair has two honest options, and the tool shows you both rather than guessing: offset and blend the edge in both axes, or reflect the tile in mirror mode.",
+      "steps": [
+        {
+          "title": "1. Offset both axes",
+          "body": "The image shifts by half its width and half its height, which pushes the old left and right edges to the middle of the picture and the old top and bottom edges to the centre line. Any mismatch in the original now sits in plain sight instead of hiding at the border."
+        },
+        {
+          "title": "2. Blend across the seam",
+          "body": "Edge blending feathers the new middle line, and the seam width sets how many pixels either side of that line are mixed. A wider blend hides a rough join on noisy stone or bark; a narrow blend keeps fine detail crisp on fabric and brushed metal."
+        },
+        {
+          "title": "3. Keep the corners honest",
+          "body": "The corners blend from all four neighbouring tile edges at once, so the join does not break there, and the mix is eased rather than cut hard, which is what keeps a dark line or black fringe from forming where two differently lit edges meet."
+        },
+        {
+          "title": "4. Finish, then repeat",
+          "body": "Send the result to the repeat preview at 3x3 or 5x5, switch on boundary guides, and zoom in. If a pattern still reads at the join, go back and increase the seam width before you export."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "See what each repair changes",
+      "body": "Different surfaces fail in different places, so the same two controls are not set the same way for a plank and a stone slab. Here is what each repair changes in the 3x3 view.",
+      "table": {
+        "caption": "Six surfaces, how each is repaired, and what the 3x3 repeat shows afterwards",
+        "columns": [
+          "Surface",
+          "Mode",
+          "Seam width",
+          "What the 3x3 repeat shows"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Wood grain from a tabletop photo",
+              "Offset and blend",
+              "Wide enough to hide the grain break",
+              "A continuous grain line across the tile edge with no visible step"
+            ]
+          },
+          {
+            "cells": [
+              "Denim fabric close-up",
+              "Offset and blend",
+              "Narrow, to keep the weave crisp",
+              "Weave direction stays straight through the join, no soft band"
+            ]
+          },
+          {
+            "cells": [
+              "Rough stone or gravel",
+              "Offset and blend",
+              "Wide, because the surface is noisy",
+              "A mottled patch where the blend sits, but no dark seam line"
+            ]
+          },
+          {
+            "cells": [
+              "Brick wall with mortar joints",
+              "Offset and blend",
+              "Middle, then check the joint alignment",
+              "The mortar grid lines up across the edge instead of doubling"
+            ]
+          },
+          {
+            "cells": [
+              "Grass or terrain scan from above",
+              "Mirror mode",
+              "Not used in mirror mode",
+              "A reflected repeat that reads as even ground rather than a join"
+            ]
+          },
+          {
+            "cells": [
+              "Bark or brushed metal with a strong direction",
+              "Mirror mode, or offset with a narrow width",
+              "Narrow",
+              "The direction line stays consistent across both tile edges"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: the stone sample",
+      "body": "Walk the whole path once on the built-in stone swatch so you know what a good result looks like before your own image goes in.",
+      "steps": [
+        {
+          "title": "1. Load the sample",
+          "body": "Pick the stone swatch from the sample list. The tool shows it at 1x before the offset pass runs, and the resolution readout confirms the size it will keep."
+        },
+        {
+          "title": "2. Run the default blend",
+          "body": "The first pass starts at the default seam width. The 3x3 view will usually show a faint dark line where the old edges meet — the stone is noisy, so that is expected and not a fault."
+        },
+        {
+          "title": "3. Widen the seam",
+          "body": "Raise the seam width until the line stops reading in the 3x3 view. Switch on boundary guides and zoom into a corner to confirm the four corner pixels blend with their neighbours instead of forming a dark cross."
+        },
+        {
+          "title": "4. Compare against the source",
+          "body": "Flip between the original and the processed tile at the same zoom. Stone detail inside the picture should look the same as it did before the pass, and only the area around the old edges should look worked on; if the whole tile has gone soft, the seam width is too wide for this grain."
+        },
+        {
+          "title": "5. Export the tile",
+          "body": "Choose PNG export. The tool reports the output size, writes one tile (not the preview grid), then decodes the file again and compares opposite borders, including corners, beside the dimensions."
+        },
+        {
+          "title": "6. Re-import and check",
+          "body": "Drop the exported PNG back onto the canvas and repeat it at 5x5. Seeing the same clean edge you just accepted is the last check before the file goes into a material slot."
+        },
+        {
+          "title": "7. Reset when finished",
+          "body": "Press Reset to clear the sample and the export together, so the next image starts from an empty canvas."
+        }
+      ]
+    },
+    {
+      "id": "after-export",
+      "title": "What the export guarantees",
+      "body": "The file you download is a single tile, never the preview grid, and its dimensions are reported before the download starts.",
+      "items": [
+        {
+          "title": "One seamless PNG at source resolution",
+          "body": "PNG export written at your source resolution, with the transparency of your original kept, so a cut-out leaf or grille texture still has its alpha channel."
+        },
+        {
+          "title": "Checked at the edges, after writing",
+          "body": "The exported file is decoded again and the opposite borders compared, including the corner pixels. The result is reported beside the dimensions, and you can drop the export back into the repeat preview to look at it yourself."
+        },
+        {
+          "title": "Originals untouched",
+          "body": "Your source file is never overwritten or resized, so you can raise the seam width, change the mode and export again without going back to the original."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "If the tile still shows a line",
+      "body": "Most complaints after an export come from one of four things, and each has a specific control to move.",
+      "items": [
+        {
+          "title": "A faint dark line survives at 3x3",
+          "body": "The blend is too narrow for the noise in the surface. Raise the seam width a step at a time and watch the 3x3 view: the line usually disappears before the grain starts to soften."
+        },
+        {
+          "title": "The whole tile looks soft",
+          "body": "The seam width has reached past the detail you want to keep. Lower it, and if the grain still blurs, the surface has a strong direction and needs mirror mode instead of a wide blend."
+        },
+        {
+          "title": "A black or white fringe at the edge",
+          "body": "Two edges of different brightness are being cut hard instead of eased, usually where a transparent area meets solid pixels. Increase the seam width so the mix is spread over more pixels, and check the alpha edge with the boundary guides on."
+        },
+        {
+          "title": "A very large image stalls",
+          "body": "The offset pass needs memory for the whole picture. Close other tabs, or work from a smaller crop first, since the memory the device can give the page sets what it can process."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this tool does not do",
+      "body": "It is built for one job, so it deliberately leaves other texture tasks out.",
+      "items": [
+        {
+          "title": "It does not invent a texture",
+          "body": "There is no prompt box and no model behind it; the tool works only on the image you give it, so a surface you have no photo or scan of is outside what it can do."
+        },
+        {
+          "title": "No material maps",
+          "body": "It returns the colour tile you fed in. Normal, roughness, height and other material maps are a separate job, and none is derived from the seam repair here."
+        },
+        {
+          "title": "No repeating pattern design",
+          "body": "This is for photographic surfaces and scans. Repeating a small motif into a printed pattern is a different task with different tools."
+        },
+        {
+          "title": "Bound by the device",
+          "body": "The repeat preview is capped so the page stays responsive, and processing runs on the device. A very large scan is best handled on a desktop with a recent browser; a phone handles smaller tiles the same way."
+        }
+      ]
+    },
+    {
+      "id": "why-this-one",
+      "title": "Why this one",
+      "body": "The free tools that rank for this job mostly store your file for a while, and the ones that generate textures charge credits and change your picture. This one does neither.",
+      "items": [
+        {
+          "title": "No upload, no account",
+          "body": "There is no upload path and no account system: the image is decoded and processed in your browser, so a client's scan or a licensed photo never leaves your device. Some free tools, such as [IMG online](https://imgonline.com.ua/eng/sitemap.php), take the picture to their own server and keep it for a limited time; here nothing is sent."
+        },
+        {
+          "title": "Checked, not asserted",
+          "body": "Texture tools have publicly corrected claims that every texture tiles perfectly — [Texturize's own changelog](https://texturize.app/changelog) rewrote exactly that wording — so this one reports edge-check numbers instead of asking you to trust a badge."
+        },
+        {
+          "title": "No credits behind a watermark",
+          "body": "Generation sites meter the job: [Lovspark's pricing](https://lovspark.ai/pricing) gives 200 free credits a month with a watermark on free exports as of 28 December 2026. Seam repair here is not a generation task and has no credit counter."
+        },
+        {
+          "title": "Runs on a phone as well",
+          "body": "The layout is built for a 320px screen and a desktop window alike, so a quick seam fix between photos on a phone gives the same verified export as the full desk session."
+        }
+      ]
+    },
+    {
+      "id": "bottom-cta",
+      "title": "Fix the seam on your image",
+      "body": "Your image is one drop away from a verified tile: nothing to install, no account, and the export is a single PNG."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a seamless texture generator?",
+      "answer": "It is a tool that turns a photo, scan or render into a tileable texture: the edges of the image are joined so the picture repeats without a visible seam. This one does that by offsetting the image along both axes and blending the join, then letting you check the repeat before exporting a PNG."
+    },
+    {
+      "question": "Do I have to make the image seamless by hand?",
+      "answer": "No. Drop the file on the canvas and the offset-and-blend pass runs at once with a seam width chosen for typical surfaces. You only touch the width, the corner handling or mirror mode if the 3x3 preview still shows a line, so the common case needs no manual surgery in an image editor."
+    },
+    {
+      "question": "Does it work with transparent PNGs?",
+      "answer": "Yes. The alpha channel is carried through the offset and the blend rather than flattened, and the export keeps it, so a cut-out grille, leaf or decal stays transparent around the edges. Check the result at 3x3 first, because a hard alpha edge can hide a join until it repeats."
+    },
+    {
+      "question": "Where do the sample textures come from?",
+      "answer": "The two ready-made samples — a stone and a fabric swatch — are drawn procedurally for this site, so they carry no licence conditions and no third-party image is shipped with the page. Load one to see the whole path from image to verified PNG before you use your own file."
+    },
+    {
+      "question": "Will the tools change or shrink my image?",
+      "answer": "No. The export is written at your source resolution, so a 2048 x 2048 scan comes back as a 2048 x 2048 PNG, and the dimensions are reported next to the download. Nothing is enlarged, and a large image will take longer to process rather than being quietly reduced."
+    },
+    {
+      "question": "Does this generate new textures or only repair one?",
+      "answer": "It repairs and tiles an image you already have. It does not invent a new texture from a prompt, which is why no AI model is called and no credits are charged. If you need a surface you have no photo of, shoot or scan one first, then bring it here to make it repeat."
+    },
+    {
+      "question": "What does the site store about my image?",
+      "answer": "Nothing: the file is read in the browser, the processed tile exists only in the page, and closing the tab discards it. The [privacy policy](/privacy/) lists what the page counts and what it never sees."
+    },
+    {
+      "question": "Is there a size or format limit, and can I use the result commercially?",
+      "answer": "PNG, JPEG and WebP are accepted, and an image whose size would exhaust the device's memory is refused with a plain message instead of hanging the page. Your own source image stays yours; the [terms of use](/terms/) cover how the output may be used."
+    },
+    {
+      "question": "How do I fix a seam that still shows after one pass?",
+      "answer": "Widen the seam width a step at a time and watch the 3x3 view, because the line usually disappears before the texture loses its grain. If it survives at every width, try mirror mode; if the result goes soft first, the surface has a strong direction and needs the narrower setting. A tile that needs a specific width you cannot reach is worth describing on the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://seamlesstexturegenerator.net/#organization",
+        "name": "Seamless Texture Generator",
+        "url": "https://seamlesstexturegenerator.net/",
+        "description": "A free, private, in-browser tool that makes a photo or render tile seamlessly."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://seamlesstexturegenerator.net/#website",
+        "name": "Seamless Texture Generator",
+        "url": "https://seamlesstexturegenerator.net/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://seamlesstexturegenerator.net/#webpage",
+        "url": "https://seamlesstexturegenerator.net/",
+        "name": "Seamless Texture Generator — Free, No Sign-Up, No Upload",
+        "description": "Make any PNG, JPEG or WebP tile seamlessly in your browser. Free, no sign-up, nothing uploaded. Export one verified seamless PNG at source resolution.",
+        "isPartOf": {
+          "@id": "https://seamlesstexturegenerator.net/#website"
+        },
+        "about": {
+          "@id": "https://seamlesstexturegenerator.net/#app"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://seamlesstexturegenerator.net/#app",
+        "name": "Seamless Texture Generator",
+        "url": "https://seamlesstexturegenerator.net/",
+        "applicationCategory": "DesignApplication",
+        "applicationSubCategory": "Texture and image tool",
+        "operatingSystem": "Any modern web browser, desktop or mobile",
+        "description": "Offsets an image along both axes and blends the seam so it repeats as a tile, with a 3x3 repeat preview and a verified PNG export at source resolution.",
+        "isAccessibleForFree": true,
+        "featureList": [
+          "Offset and blend seam repair",
+          "Adjustable seam width and corner handling",
+          "Mirror mode",
+          "3x3 and 5x5 repeat preview with boundary guides",
+          "PNG export at source resolution with alpha channel",
+          "Export re-decoded and checked at the edges",
+          "Runs on the visitor's device, no upload or account"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free to use in the browser; no account and no payment."
+        },
+        "publisher": {
+          "@id": "https://seamlesstexturegenerator.net/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://seamlesstexturegenerator.net/#faq",
+        "url": "https://seamlesstexturegenerator.net/",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a seamless texture generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a tool that turns a photo, scan or render into a tileable texture: the edges of the image are joined so the picture repeats without a visible seam. This one does that by offsetting the image along both axes and blending the join, then letting you check the repeat before exporting a PNG."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to make the image seamless by hand?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Drop the file on the canvas and the offset-and-blend pass runs at once with a seam width chosen for typical surfaces. You only touch the width, the corner handling or mirror mode if the 3x3 preview still shows a line, so the common case needs no manual surgery in an image editor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work with transparent PNGs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The alpha channel is carried through the offset and the blend rather than flattened, and the export keeps it, so a cut-out grille, leaf or decal stays transparent around the edges. Check the result at 3x3 first, because a hard alpha edge can hide a join until it repeats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do the sample textures come from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The two ready-made samples — a stone and a fabric swatch — are drawn procedurally for this site, so they carry no licence conditions and no third-party image is shipped with the page. Load one to see the whole path from image to verified PNG before you use your own file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the tools change or shrink my image?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The export is written at your source resolution, so a 2048 x 2048 scan comes back as a 2048 x 2048 PNG, and the dimensions are reported next to the download. Nothing is enlarged, and a large image will take longer to process rather than being quietly reduced."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this generate new textures or only repair one?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It repairs and tiles an image you already have. It does not invent a new texture from a prompt, which is why no AI model is called and no credits are charged. If you need a surface you have no photo of, shoot or scan one first, then bring it here to make it repeat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the site store about my image?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing. There is no upload, no server-side processing and no input tracking: the file is read in the browser, the processed tile exists only in the page, and closing the tab discards it. The privacy policy describes exactly what the page counts and what it never sees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a size or format limit, and can I use the result commercially?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PNG, JPEG and WebP are accepted, and an image whose size would exhaust the device's memory is refused with a plain message instead of hanging the page. Very large scans are best processed on a desktop with a recent browser. Your own source image stays yours; the terms of use cover how the output may be used."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

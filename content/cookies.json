@@ -1,0 +1,76 @@
+{
+  "title": "Seamless Texture Generator — Cookies and Local Storage",
+  "description": "Seamless Texture Generator sets no tracking or advertising cookies. This page lists the browser storage the tool uses and how to clear it.",
+  "h1": "Cookies and local storage at Seamless Texture Generator",
+  "heroText": "Seamless Texture Generator sets no tracking cookie and no advertising cookie, and there is nothing to consent to. What the tool does use is a little local storage in your own browser so it opens the way you left it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-the-tool-stores",
+      "title": "What the tool keeps between visits",
+      "body": "One small settings entry sits in your browser's local storage for this domain. It holds no file, no name and no email address, and it stays on your device.",
+      "items": [
+        {
+          "title": "Device settings",
+          "body": "A single JSON entry holding your last seam width, whether boundary guides were shown, whether mirror mode was left on, and the repeat view you last picked. It is a few bytes and is written when you change a setting."
+        },
+        {
+          "title": "Nothing about your image",
+          "body": "No stored entry holds the image you opened, the tile you exported or the path it came from. The decoded picture is released when the tab closes, and the export goes only to your downloads folder."
+        }
+      ]
+    },
+    {
+      "id": "no-analytics-or-ad-cookies",
+      "title": "No analytics, no ad networks",
+      "body": "The site runs no analytics script, no advertising pixel and no third-party embed that would set a cookie on this domain. There is nothing here to opt out of, so the only control is clearing what the browser keeps."
+    },
+    {
+      "id": "turning-it-off",
+      "title": "Turning local storage off",
+      "body": "Blocking site data for this domain still lets the tool run: the entry is a convenience, not a requirement, and the tool falls back to its defaults when it cannot read it. Export works either way."
+    },
+    {
+      "id": "clearing-it",
+      "title": "How to clear it",
+      "body": "Open your browser's site settings for seamlesstexturegenerator.net and delete its stored data, or visit in a private window. The [privacy policy](/privacy/) covers the wider picture, and the [terms of use](/terms/) covers the agreement around the tool.",
+      "items": [
+        {
+          "title": "Chrome and Edge",
+          "body": "Open the padlock beside the address, choose site data and delete what is stored for this domain. The entry is removed straight away."
+        },
+        {
+          "title": "Firefox and Safari",
+          "body": "Use the padlock or the settings panel to clear site data for this domain. Safari also lists this state under Site Data in Privacy preferences."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does this site use cookies at all?",
+      "answer": "No first-party cookie is set by this site, and no third-party script runs here that would set one. What the tool remembers lives in your browser's local storage rather than in a cookie, and it never leaves your device. Turning site data off for this domain still leaves the tool working, at its defaults."
+    },
+    {
+      "question": "What happens if I block local storage?",
+      "answer": "The tool still runs and still exports a tile. The only difference is that it opens at its defaults each time, so your seam width, boundary guides and repeat view are not remembered between visits. Nothing about the image you open depends on storage."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookies and local storage at Seamless Texture Generator",
+    "description": "What Seamless Texture Generator stores in your browser, what it does not set, and how to clear it.",
+    "author": {
+      "@type": "Organization",
+      "name": "Seamless Texture Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Seamless Texture Generator"
+    },
+    "mainEntityOfPage": "https://seamlesstexturegenerator.net/cookies/",
+    "dateModified": "2026-12-28",
+    "inLanguage": "en"
+  }
+}

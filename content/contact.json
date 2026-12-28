@@ -1,0 +1,88 @@
+{
+  "title": "Seamless Texture Generator — Contact Support",
+  "description": "Report a wrong export, a missing feature or a privacy request for Seamless Texture Generator. Write through the form and include your input and expected result.",
+  "h1": "Contact Seamless Texture Generator support",
+  "heroText": "Use the form on this page to reach Seamless Texture Generator. It is the one place a message reaches the person who runs this site, because the tool itself runs in your browser and never contacts a server.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write-in-about",
+      "title": "What to write in about",
+      "body": "Most messages come from people who used the tool and got a result they did not expect, or who need something the tool does not yet do.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Send the input and the result you expected. A tile that still shows a seam, a strip of black fringe along one edge, or corner pixels that do not match the opposite side all belong here."
+        },
+        {
+          "title": "A missing feature or option",
+          "body": "Name the surface you work on and what you need from a tileable texture: a wider seam width for coarse stone, mirror mode for a paper pattern, a saved setting you use daily."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Ask here and name your browser and roughly when you ran the tool. The tool keeps no account and no copy of your image, so a request is normally answered with a short description of what your browser stores."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "A message you can act on carries three things.",
+      "items": [
+        {
+          "title": "The input",
+          "body": "Attach the image you dropped in, or describe it if you would rather not send it: its size, and whether it has an alpha channel or was shot at an angle."
+        },
+        {
+          "title": "The result you saw",
+          "body": "Say what appeared on screen: the seam you saw, and the size the export came out at against the source resolution. A screenshot of the repeat grid is the fastest version."
+        },
+        {
+          "title": "The settings you used",
+          "body": "The seam width, whether mirror mode was on, the tiling view you were in (1x, 3x3 or 5x5), and your browser and device."
+        }
+      ]
+    },
+    {
+      "id": "reply-time",
+      "title": "Reply time",
+      "body": "Replies usually arrive within a few working days. A message that carries the input and the expected result is answered in one exchange. There is no live chat and no phone line."
+    },
+    {
+      "id": "cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "This site cannot recover a picture you no longer have, restore an image folder deleted on your own device, or make a bad photograph good. It offers no design tutoring and no one-to-one job on your file.",
+      "items": [
+        {
+          "title": "Software outside this site",
+          "body": "Questions about Photoshop, Blender, Substance, Unity or another program belong with its maker."
+        },
+        {
+          "title": "A file this site never saw",
+          "body": "Fixing a seamless texture problem in someone else's file is outside what a message here can do, because your picture never left your browser."
+        }
+      ]
+    },
+    {
+      "id": "other-pages",
+      "title": "Where to look first",
+      "body": "Two pages answer most questions before a message is needed. The [troubleshooting answers on the home page](/) cover seams that still show and exports that look flat, and the [privacy policy](/privacy/) explains what stays on your device. The [cookies page](/cookies/) lists what the browser keeps between visits."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Seamless Texture Generator support",
+    "description": "How to reach Seamless Texture Generator, what to include, and what this site cannot help with.",
+    "author": {
+      "@type": "Organization",
+      "name": "Seamless Texture Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Seamless Texture Generator"
+    },
+    "mainEntityOfPage": "https://seamlesstexturegenerator.net/contact/",
+    "inLanguage": "en"
+  }
+}

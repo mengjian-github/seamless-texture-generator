@@ -1,0 +1,16 @@
+{
+  "name": "Seamless Texture Generator",
+  "short_name": "Seamless Texture Generat",
+  "description": "Make any PNG, JPEG or WebP tile seamlessly in your browser. Free, no sign-up, no uploads. Export a verified seamless PNG at its original resolution.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#dde3df",
+  "theme_color": "#dde3df",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "title": "Seamless Texture Generator — Terms of Use",
+  "description": "The terms of use for Seamless Texture Generator: what the free local tool promises, what it does not, and which rights stay with you when you export a tile.",
+  "h1": "Terms of use for Seamless Texture Generator",
+  "heroText": "These terms cover your use of Seamless Texture Generator, a free tool that turns a picture into a tile that repeats with no visible seam. Using the site means you accept them as written.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "who-runs-this-site",
+      "title": "Who runs this site",
+      "body": "Seamless Texture Generator is an independent free site run by its owner. It is not affiliated with, endorsed by or sponsored by any software publisher or brand it names.",
+      "items": [
+        {
+          "title": "What the site does",
+          "body": "It offers one browser-based tool that offsets and blends a picture's edges until the tile repeats, with a mirror mode for patterns that suit symmetry. Nothing is charged for a run."
+        },
+        {
+          "title": "What it is not",
+          "body": "The site sells no design services, hosts no download store and runs no server-side image pipeline. Page text is general information, not advice for one project or one engine."
+        }
+      ]
+    },
+    {
+      "id": "your-images-and-your-rights",
+      "title": "Your images and your rights",
+      "body": "The tool makes a tile from your picture and hands it back to you. The site claims no rights over your file or the result, and the pages, previews and interface stay its own.",
+      "items": [
+        {
+          "title": "Your file",
+          "body": "You keep all rights to the image you drop in. Nothing you open is sent to a server, stored by this site or used as an example unless you send it in yourself and agree to share."
+        },
+        {
+          "title": "The result",
+          "body": "You may use, publish and sell the PNG tile the tool exports. An alpha channel in your input is kept, and the edge matches still hold at the transparent boundary."
+        },
+        {
+          "title": "The site's own material",
+          "body": "The sample stone and fabric swatches, the page text and the interface are the site's own material and may not be resold as they stand."
+        }
+      ]
+    },
+    {
+      "id": "what-the-tool-promises",
+      "title": "What the tool promises",
+      "body": "The tool is provided as is and as available, with no warranty that a result suits a particular use. Whether a tile repeats cleanly depends on how even the source photo was to begin with.",
+      "items": [
+        {
+          "title": "What it checks",
+          "body": "Before an export ships, the tool compares the decoded export's opposite edges and corner pixels and looks for a black fringe, a flat result or an empty image, so a tileable texture leaves the tab only when those checks pass."
+        },
+        {
+          "title": "What it cannot check",
+          "body": "It cannot know if the surface has a lighting gradient, lens curvature or one standout feature that will read as a rhythm in a 3x3 tiling. Repairing a photo is a different job."
+        }
+      ]
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Do not use the site to process an image you have no right to open, and do not try to break, script or overload it. Because the tool runs in the browser, misuse costs you your own work.",
+      "items": [
+        {
+          "title": "No affiliation claims",
+          "body": "Please do not describe a result as produced or endorsed by a product or brand you do not stand for. The site is independent and names other tools only for context."
+        },
+        {
+          "title": "No misuse of the output",
+          "body": "A tile you generate is yours, and with that comes the responsibility to check its rights before it goes into a commercial scene."
+        }
+      ]
+    },
+    {
+      "id": "scope-of-these-terms",
+      "title": "What these terms do not decide",
+      "body": "The [privacy policy](/privacy/) covers what your browser stores and the short-lived request logs, the [cookies page](/cookies/) covers the local storage the tool relies on, and the [contact page](/contact/) is the way to raise anything here. Nothing here limits a right in your law that cannot be waived."
+    },
+    {
+      "id": "changes-to-the-terms",
+      "title": "Changes to these terms",
+      "body": "If what the tool offers changes, these terms are updated before that version ships and the date moves with it. Continuing to use the site after an update means the new terms apply."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I use an exported tile in a commercial project?",
+      "answer": "Yes. The site claims no rights over the result of a tile you make in the tool, and you may publish, sell or include that PNG tile in a project in the same way you use a picture you own. Check that you hold the rights to the input photo, since the export carries it forward."
+    },
+    {
+      "question": "Who owns the image I drop in?",
+      "answer": "You do. The site keeps no copy of it, because the processing happens in your browser tab and the file is never sent anywhere. Nothing you open becomes the site's material or is shown to another visitor unless you send it in yourself and agree that it can be shown."
+    },
+    {
+      "question": "Are these terms governed by one country's law?",
+      "answer": "The site is run by one independent owner, and the terms are written to be read plainly rather than to pick a jurisdiction. Where a right in your local law cannot be waived, that right still applies and nothing in these terms takes it away."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of use for Seamless Texture Generator",
+    "description": "The terms covering use of Seamless Texture Generator, ownership of your images and the limits of what the free local tool promises.",
+    "author": {
+      "@type": "Organization",
+      "name": "Seamless Texture Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Seamless Texture Generator"
+    },
+    "mainEntityOfPage": "https://seamlesstexturegenerator.net/terms/",
+    "dateModified": "2026-12-28",
+    "inLanguage": "en"
+  }
+}
