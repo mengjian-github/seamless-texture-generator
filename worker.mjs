@@ -19,6 +19,10 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { handleSiteApi, fulfillStripeEvent } from "./backend/site-api.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -305,6 +309,15 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // Shipsite sign-in bridge, then the Stripe relay — both before any static
+    // fallback or site handler. When neither claims the request, this site's
+    // own API handlers answer (session fallbacks, pay routes, events, contact).
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
+    const relayResponse = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: (event, e) => fulfillStripeEvent(event, e) });
+    if (relayResponse) return relayResponse;
+    const siteApiResponse = await handleSiteApi(request, env);
+    if (siteApiResponse) return siteApiResponse;
     const pathname = new URL(request.url).pathname;
     if (pathname === "/api/_site/events") {
       return handleEventsPost(request, env);
