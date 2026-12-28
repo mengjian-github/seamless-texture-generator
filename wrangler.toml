@@ -19,6 +19,7 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [vars]
+SHIPSITE_PROJECT_ID = "prj_c40c557a-35f"
 NEXT_PUBLIC_SITE_URL = "https://prj-c40c557a-35f-seamless-textur.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
 
@@ -44,6 +45,7 @@ database_name = "seamless-texture-preview"
 database_id = "6e71d79d-ed49-47a4-ba90-9c1b0748e5a9"
 
 [env.preview.vars]
+SHIPSITE_PROJECT_ID = "prj_c40c557a-35f"
 NEXT_PUBLIC_SITE_URL = "https://prj-c40c557a-35f-seamless-textur.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 
@@ -69,5 +71,6 @@ database_name = "seamless-texture-production"
 database_id = "acebae1d-7077-44f8-9698-91e24c9774de"
 
 [env.production.vars]
+SHIPSITE_PROJECT_ID = "prj_c40c557a-35f"
 NEXT_PUBLIC_SITE_URL = "https://seamlesstexturegenerator.net"
 SHIPSITE_ENVIRONMENT = "production"

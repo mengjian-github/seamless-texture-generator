@@ -6,376 +6,254 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Seamless Texture Generator — Free, No Sign-Up, No Upload",
-    "description": "Make any PNG, JPEG or WebP tile seamlessly in your browser. Free, no sign-up, nothing uploaded. Export one verified seamless PNG at source resolution.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Texture Generator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "39b02dcb880ffd4fd32d11bb2bcfc0c1d9dfcc0940a1fe0ace0cdab3a6cad2e4",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:b54519099fbd8dcd548330c5e49a7c80c65fd61f2658067c71e90b195a624920",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Seamless Texture Generator — Contact Support",
-    "description": "Report a wrong export, a missing feature or a privacy request for Seamless Texture Generator. Write through the form and include your input and expected result.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "98c1ec5198dd6161194f6569fdff02a4af2a517e6cacd9f6336f8b82b45795b6",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:d8dd7a89ebe4f44ece9f9bd0e4d7ea17c75860f9e626ce3954d7332e2e6b4819",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Seamless Texture Generator — Privacy Policy",
-    "description": "Seamless Texture Generator processes images in your browser. The privacy policy states what is kept on your device, what a page visit logs, and how to ask for deletion.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "44c07df09002c3609a9b068ab9877abe3a168c7835247743eccefb640f9c9ebe",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:f816c730d6b19110c0a141aa847ae1f178160fcf9ba11f44eacfa0f5a2a0bd71",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Seamless Texture Generator — Terms of Use",
-    "description": "The terms of use for Seamless Texture Generator: what the free local tool promises, what it does not, and which rights stay with you when you export a tile.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "0109edaaf37775d41d43298d6bdfd25fdeb39fbd4ef75fc29053ff5b90bbeafa",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:bb677b345b6496d9d3a451e396930bfa36d3256b477733f5aeab7746660bed94",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Seamless Texture Generator — Cookies and Local Storage",
-    "description": "Seamless Texture Generator sets no tracking or advertising cookies. This page lists the browser storage the tool uses and how to clear it.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Seamless Texture Generator — Cookies and Local Storage",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "c15f737f9eb511404e5f6013ba596c0869fa6d738bd9acbef54eadee6fda7f2c",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:f376ff997f3bf5fe8b7351672a5c7dbb38b412c307c6e2b93fd3def0e4d26fdd",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Seamless Texture Generator — Free, No Sign-Up, No Upload",
+      "description": "Make any PNG, JPEG or WebP tile seamlessly in your browser. Free, no sign-up, nothing uploaded. Export one verified seamless PNG at source resolution.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Texture Generator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "39b02dcb880ffd4fd32d11bb2bcfc0c1d9dfcc0940a1fe0ace0cdab3a6cad2e4",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:b54519099fbd8dcd548330c5e49a7c80c65fd61f2658067c71e90b195a624920",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Seamless Texture Generator — Contact Support",
+      "description": "Report a wrong export, a missing feature or a privacy request for Seamless Texture Generator. Write through the form and include your input and expected result.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "98c1ec5198dd6161194f6569fdff02a4af2a517e6cacd9f6336f8b82b45795b6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d8dd7a89ebe4f44ece9f9bd0e4d7ea17c75860f9e626ce3954d7332e2e6b4819",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Seamless Texture Generator — Privacy Policy",
+      "description": "Seamless Texture Generator processes images in your browser. The privacy policy states what is kept on your device, what a page visit logs, and how to ask for deletion.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "44c07df09002c3609a9b068ab9877abe3a168c7835247743eccefb640f9c9ebe",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:f816c730d6b19110c0a141aa847ae1f178160fcf9ba11f44eacfa0f5a2a0bd71",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Seamless Texture Generator — Terms of Use",
+      "description": "The terms of use for Seamless Texture Generator: what the free local tool promises, what it does not, and which rights stay with you when you export a tile.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0109edaaf37775d41d43298d6bdfd25fdeb39fbd4ef75fc29053ff5b90bbeafa",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:bb677b345b6496d9d3a451e396930bfa36d3256b477733f5aeab7746660bed94",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Seamless Texture Generator — Cookies and Local Storage",
+      "description": "Seamless Texture Generator sets no tracking or advertising cookies. This page lists the browser storage the tool uses and how to clear it.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Seamless Texture Generator — Cookies and Local Storage",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c15f737f9eb511404e5f6013ba596c0869fa6d738bd9acbef54eadee6fda7f2c",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:f376ff997f3bf5fe8b7351672a5c7dbb38b412c307c6e2b93fd3def0e4d26fdd",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    }
+  ],
   "nav": [
-  {
-    "label": "Texture Generator",
-    "href": "/"
-  }
-],
+    {
+      "label": "Texture Generator",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#dde3df",
-  "surface": "#f6f8f6",
-  "text": "#171d1a",
-  "accent": "#0d6b54",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A specimen bench: one bounded work card spans the content wi",
-  "navigationModel": "Conventional header: the four-tile mark and wordmark left, t",
-  "heroComposition": "One compact Gantari headline line at the content's left edge",
-  "radiusFamily": "Bench and closing band 14px, figures and cards 12px, control",
-  "buttonGeometry": "One solid primary: 52px tall, filled #0d6b54 with #f6f8f6 60",
-  "surfaceTreatment": "Flat colour steps only: graphite field #dde3df, ivory bench",
-  "backgroundTexture": "None — no grain, grid or gradient. The one repeated graphic",
-  "dataDisplay": "Tables read like specimen labels: one 2px ink rule under the",
-  "iconLanguage": "20px grid, 2px rounded-stroke functional icons only — upload",
-  "sectionSequence": [
-    "working-bench-with-live-status",
-    "short-answer",
-    "how-the-method-works-beside-the-swatch-study",
-    "per-surface-comparison-table",
-    "worked-example",
-    "what-the-export-guarantees",
-    "troubleshooting-beside-honest-limits",
-    "why-this-one",
-    "questions",
-    "closing-band-back-to-the-bench"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "guides-in: the mint boundary guides draw in over 240ms when",
-    "verify-swap: the readout line crossfades to the edge-check n",
-    "press-sink: the primary button scales to 0.98 while pressed,"
-  ],
-  "typeScale": 1.45,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1160,
-  "colors": {
     "background": "#dde3df",
     "surface": "#f6f8f6",
     "text": "#171d1a",
     "accent": "#0d6b54",
-    "secondary": "#4a5a53",
-    "gradient": {
-      "angle": 165,
-      "from": "#c4d5ce",
-      "to": "#9fbfb5"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A specimen bench: one bounded work card spans the content wi",
+    "navigationModel": "Conventional header: the four-tile mark and wordmark left, t",
+    "heroComposition": "One compact Gantari headline line at the content's left edge",
+    "radiusFamily": "Bench and closing band 14px, figures and cards 12px, control",
+    "buttonGeometry": "One solid primary: 52px tall, filled #0d6b54 with #f6f8f6 60",
+    "surfaceTreatment": "Flat colour steps only: graphite field #dde3df, ivory bench",
+    "backgroundTexture": "None — no grain, grid or gradient. The one repeated graphic",
+    "dataDisplay": "Tables read like specimen labels: one 2px ink rule under the",
+    "iconLanguage": "20px grid, 2px rounded-stroke functional icons only — upload",
+    "sectionSequence": [
+      "working-bench-with-live-status",
+      "short-answer",
+      "how-the-method-works-beside-the-swatch-study",
+      "per-surface-comparison-table",
+      "worked-example",
+      "what-the-export-guarantees",
+      "troubleshooting-beside-honest-limits",
+      "why-this-one",
+      "questions",
+      "closing-band-back-to-the-bench"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "guides-in: the mint boundary guides draw in over 240ms when",
+      "verify-swap: the readout line crossfades to the edge-check n",
+      "press-sink: the primary button scales to 0.98 while pressed,"
+    ],
+    "typeScale": 1.45,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#dde3df",
+      "surface": "#f6f8f6",
+      "text": "#171d1a",
+      "accent": "#0d6b54",
+      "secondary": "#4a5a53",
+      "gradient": {
+        "angle": 165,
+        "from": "#c4d5ce",
+        "to": "#9fbfb5"
+      },
+      "font": "'Gantari','Segoe UI',system-ui,sans-serif",
+      "headingFont": "'Gantari','Segoe UI',system-ui,sans-serif"
     },
-    "font": "'Gantari','Segoe UI',system-ui,sans-serif",
-    "headingFont": "'Gantari','Segoe UI',system-ui,sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "One compact Gantari line at the content's left edge; on inne",
-    "cards": "Unframed definition rows: heading above one sentence, shared",
-    "faq": "Single-column native disclosure, question above answer, no b",
-    "steps": "Plain numerals at text size in accent; heading above, one se",
-    "table": "One 2px ink rule under the header, even rows on #eef1ee, tab",
-    "media": "Column-width figure, 12px radius, no border, caption at the",
-    "statusStrip": "One live role=status sentence flush with the bench's bottom",
-    "actions": "Deep-ink closing band across the content width carrying a si"
-  },
-  "aestheticDirection": "graphite specimen bench",
-  "customDialect": {
-    "space": {
-      "related": 0.95,
-      "group": 1.1,
-      "section": 1.15
+    "variantDefaults": {
+      "hero": "One compact Gantari line at the content's left edge; on inne",
+      "cards": "Unframed definition rows: heading above one sentence, shared",
+      "faq": "Single-column native disclosure, question above answer, no b",
+      "steps": "Plain numerals at text size in accent; heading above, one se",
+      "table": "One 2px ink rule under the header, even rows on #eef1ee, tab",
+      "media": "Column-width figure, 12px radius, no border, caption at the",
+      "statusStrip": "One live role=status sentence flush with the bench's bottom",
+      "actions": "Deep-ink closing band across the content width carrying a si"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.05,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 1,
-      "ease": "cubic-bezier(0.2,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Checked, not promised.",
-    "lede": "Drop an image and export a seamless PNG tile at its original resolution — processed entirely in your browser."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "graphite specimen bench",
+    "customDialect": {
+      "space": {
+        "related": 0.95,
+        "group": 1.1,
+        "section": 1.15
       },
-      {
-        "type": "stack",
-        "children": [
-          {
-            "type": "hero",
-            "variant": "one compact Gantari line naming the tool, at the content's l",
-            "emphasis": "lead"
-          },
-          {
-            "type": "tool",
-            "variant": "one bounded ivory lab bench spanning the content width; empt",
-            "source": "tool-support",
-            "capability": "seamless-tile"
-          },
-          {
-            "type": "statusStrip",
-            "variant": "live role=status sentence flush with the bench's bottom edge",
-            "label": "Drop a PNG, JPEG or WebP to begin"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "variant": "the page's short answer, one paragraph directly under the be"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "four plain numbered beats, numerals at text size in accent,",
-                "source": "how-offset-blend"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "column-width swatch study figure on the deeper graphite tone"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "table",
-        "variant": "one 2px ink rule under the header, even rows on the deeper g",
-        "source": "examples",
-        "mobilePresentation": "cards"
-      },
-      {
-        "type": "steps",
-        "variant": "seven plain numbered beats, numerals at text size in accent",
-        "source": "worked-example"
-      },
-      {
-        "type": "cards",
-        "variant": "unframed definition rows, heading above one sentence, two co",
-        "source": "after-export"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 6,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "symptom-and-fix rows: heading names the symptom, one sentenc",
-                "source": "troubleshooting"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 6,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "honest-boundary rows on the deeper graphite tone step, unfra",
-                "source": "limits"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "variant": "unframed definition rows; the only section carrying external",
-        "source": "why-this-one"
-      },
-      {
-        "type": "faq",
-        "variant": "single column, question above answer as native disclosure ro"
-      },
-      {
-        "type": "actions",
-        "variant": "deep-ink closing band across the content width carrying one",
-        "source": "bottom-cta"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.2,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/": {
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Checked, not promised.",
+      "lede": "Drop an image and export a seamless PNG tile at its original resolution — processed entirely in your browser."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -387,25 +265,25 @@
           "children": [
             {
               "type": "hero",
-              "variant": "one compact Gantari line at the content's left edge; nothing",
+              "variant": "one compact Gantari line naming the tool, at the content's l",
               "emphasis": "lead"
             },
             {
               "type": "tool",
-              "variant": "ivory lab bench; empty it is the full-width drop well with T",
+              "variant": "one bounded ivory lab bench spanning the content width; empt",
               "source": "tool-support",
               "capability": "seamless-tile"
             },
             {
               "type": "statusStrip",
-              "variant": "live status sentence flush with the bench's bottom edge",
+              "variant": "live role=status sentence flush with the bench's bottom edge",
               "label": "Drop a PNG, JPEG or WebP to begin"
             }
           ]
         },
         {
           "type": "prose",
-          "variant": "short answer under the bench"
+          "variant": "the page's short answer, one paragraph directly under the be"
         },
         {
           "type": "row",
@@ -416,6 +294,7 @@
               "children": [
                 {
                   "type": "steps",
+                  "variant": "four plain numbered beats, numerals at text size in accent,",
                   "source": "how-offset-blend"
                 }
               ]
@@ -426,7 +305,7 @@
               "children": [
                 {
                   "type": "media",
-                  "variant": "swatch study figure on the deeper graphite step"
+                  "variant": "column-width swatch study figure on the deeper graphite tone"
                 }
               ]
             }
@@ -434,15 +313,18 @@
         },
         {
           "type": "table",
+          "variant": "one 2px ink rule under the header, even rows on the deeper g",
           "source": "examples",
           "mobilePresentation": "cards"
         },
         {
           "type": "steps",
+          "variant": "seven plain numbered beats, numerals at text size in accent",
           "source": "worked-example"
         },
         {
           "type": "cards",
+          "variant": "unframed definition rows, heading above one sentence, two co",
           "source": "after-export"
         },
         {
@@ -454,6 +336,7 @@
               "children": [
                 {
                   "type": "cards",
+                  "variant": "symptom-and-fix rows: heading names the symptom, one sentenc",
                   "source": "troubleshooting"
                 }
               ]
@@ -464,6 +347,7 @@
               "children": [
                 {
                   "type": "cards",
+                  "variant": "honest-boundary rows on the deeper graphite tone step, unfra",
                   "source": "limits"
                 }
               ]
@@ -472,14 +356,16 @@
         },
         {
           "type": "cards",
+          "variant": "unframed definition rows; the only section carrying external",
           "source": "why-this-one"
         },
         {
-          "type": "faq"
+          "type": "faq",
+          "variant": "single column, question above answer as native disclosure ro"
         },
         {
           "type": "actions",
-          "variant": "deep-ink closing band, one underlined accent tool verb linki",
+          "variant": "deep-ink closing band across the content width carrying one",
           "source": "bottom-cta"
         },
         {
@@ -488,565 +374,701 @@
       ]
     }
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "one compact line naming Contact on a graphite band",
-              "emphasis": "lead"
-            },
-            {
-              "type": "row",
-              "children": [
-                {
-                  "type": "group",
-                  "span": 7,
-                  "children": [
-                    {
-                      "type": "form",
-                      "variant": "one ivory card, fields of one family, labels above, one soli",
-                      "capability": "contact-message",
-                      "children": [
-                        {
-                          "type": "input",
-                          "label": "Your name",
-                          "name": "name",
-                          "inputType": "text"
-                        },
-                        {
-                          "type": "input",
-                          "label": "Your email",
-                          "name": "email",
-                          "required": true,
-                          "inputType": "email"
-                        },
-                        {
-                          "type": "textarea",
-                          "label": "Your message",
-                          "name": "message",
-                          "required": true
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "group",
-                  "span": 5,
-                  "sticky": true,
-                  "children": [
-                    {
-                      "type": "prose",
-                      "source": "what-to-write-in-about"
-                    },
-                    {
-                      "type": "prose",
-                      "source": "reply-time"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "cards",
-              "source": "what-to-include"
-            },
-            {
-              "type": "cards",
-              "source": "cannot-help-with"
-            },
-            {
-              "type": "prose",
-              "source": "other-pages"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "one compact line on a graphite band"
-            },
-            {
-              "type": "prose",
-              "source": "images-stay-on-device"
-            },
-            {
-              "type": "prose",
-              "source": "what-is-stored"
-            },
-            {
-              "type": "prose",
-              "source": "what-a-visit-logs"
-            },
-            {
-              "type": "prose",
-              "source": "service-providers"
-            },
-            {
-              "type": "prose",
-              "source": "your-rights"
-            },
-            {
-              "type": "prose",
-              "source": "children"
-            },
-            {
-              "type": "prose",
-              "source": "changes"
-            },
-            {
-              "type": "faq"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "one compact line on a graphite band"
-            },
-            {
-              "type": "prose",
-              "source": "who-runs-this-site"
-            },
-            {
-              "type": "prose",
-              "source": "your-images-and-your-rights"
-            },
-            {
-              "type": "prose",
-              "source": "what-the-tool-promises"
-            },
-            {
-              "type": "prose",
-              "source": "acceptable-use"
-            },
-            {
-              "type": "prose",
-              "source": "scope-of-these-terms"
-            },
-            {
-              "type": "prose",
-              "source": "changes-to-the-terms"
-            },
-            {
-              "type": "faq"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "stack",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "one compact line on a graphite band"
-            },
-            {
-              "type": "prose",
-              "source": "what-the-tool-stores"
-            },
-            {
-              "type": "prose",
-              "source": "no-analytics-or-ad-cookies"
-            },
-            {
-              "type": "prose",
-              "source": "turning-it-off"
-            },
-            {
-              "type": "prose",
-              "source": "clearing-it"
-            },
-            {
-              "type": "faq"
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
-  "capabilities": [
-  {
-    "id": "seamless-tile",
-    "title": "Seamless tile transform",
-    "summary": "Decode the visitor's PNG/JPEG/WebP in the browser, offset and blend it along both axes (or reflect it in mirror mode) at the chosen seam width, render the repeat preview, and export one seamless PNG tile at source resolution with alpha kept",
-    "operation": "file-transform",
-    "params": {
-      "targetMimeType": "image/png",
-      "targetExtension": "png",
-      "maxInputBytes": 33554432,
-      "acceptMimeTypes": [
-        "image/png",
-        "image/jpeg",
-        "image/webp"
-      ]
+  "routeCompositions": {
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "one compact Gantari line at the content's left edge; nothing",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "ivory lab bench; empty it is the full-width drop well with T",
+                "source": "tool-support",
+                "capability": "seamless-tile"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "live status sentence flush with the bench's bottom edge",
+                "label": "Drop a PNG, JPEG or WebP to begin"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "short answer under the bench"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "source": "how-offset-blend"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "swatch study figure on the deeper graphite step"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "source": "examples",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "steps",
+            "source": "worked-example"
+          },
+          {
+            "type": "cards",
+            "source": "after-export"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "source": "troubleshooting"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "source": "limits"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "source": "why-this-one"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "deep-ink closing band, one underlined accent tool verb linki",
+            "source": "bottom-cta"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
     },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The image is decoded and processed in the visitor's browser tab; no pixel, filename or result ever leaves the device, and closing the tab discards everything.",
-    "inputs": [
-      {
-        "id": "source",
-        "kind": "file",
-        "label": "Your image",
-        "required": true,
-        "accept": [
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "one compact line naming Contact on a graphite band",
+                "emphasis": "lead"
+              },
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "group",
+                    "span": 7,
+                    "children": [
+                      {
+                        "type": "form",
+                        "variant": "one ivory card, fields of one family, labels above, one soli",
+                        "capability": "contact-message",
+                        "children": [
+                          {
+                            "type": "input",
+                            "label": "Your name",
+                            "name": "name",
+                            "inputType": "text"
+                          },
+                          {
+                            "type": "input",
+                            "label": "Your email",
+                            "name": "email",
+                            "required": true,
+                            "inputType": "email"
+                          },
+                          {
+                            "type": "textarea",
+                            "label": "Your message",
+                            "name": "message",
+                            "required": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "group",
+                    "span": 5,
+                    "sticky": true,
+                    "children": [
+                      {
+                        "type": "prose",
+                        "source": "what-to-write-in-about"
+                      },
+                      {
+                        "type": "prose",
+                        "source": "reply-time"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "cards",
+                "source": "what-to-include"
+              },
+              {
+                "type": "cards",
+                "source": "cannot-help-with"
+              },
+              {
+                "type": "prose",
+                "source": "other-pages"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "one compact line on a graphite band"
+              },
+              {
+                "type": "prose",
+                "source": "images-stay-on-device"
+              },
+              {
+                "type": "prose",
+                "source": "what-is-stored"
+              },
+              {
+                "type": "prose",
+                "source": "what-a-visit-logs"
+              },
+              {
+                "type": "prose",
+                "source": "service-providers"
+              },
+              {
+                "type": "prose",
+                "source": "your-rights"
+              },
+              {
+                "type": "prose",
+                "source": "children"
+              },
+              {
+                "type": "prose",
+                "source": "changes"
+              },
+              {
+                "type": "faq"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "one compact line on a graphite band"
+              },
+              {
+                "type": "prose",
+                "source": "who-runs-this-site"
+              },
+              {
+                "type": "prose",
+                "source": "your-images-and-your-rights"
+              },
+              {
+                "type": "prose",
+                "source": "what-the-tool-promises"
+              },
+              {
+                "type": "prose",
+                "source": "acceptable-use"
+              },
+              {
+                "type": "prose",
+                "source": "scope-of-these-terms"
+              },
+              {
+                "type": "prose",
+                "source": "changes-to-the-terms"
+              },
+              {
+                "type": "faq"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "one compact line on a graphite band"
+              },
+              {
+                "type": "prose",
+                "source": "what-the-tool-stores"
+              },
+              {
+                "type": "prose",
+                "source": "no-analytics-or-ad-cookies"
+              },
+              {
+                "type": "prose",
+                "source": "turning-it-off"
+              },
+              {
+                "type": "prose",
+                "source": "clearing-it"
+              },
+              {
+                "type": "faq"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "seamless-tile",
+      "title": "Seamless tile transform",
+      "summary": "Decode the visitor's PNG/JPEG/WebP in the browser, offset and blend it along both axes (or reflect it in mirror mode) at the chosen seam width, render the repeat preview, and export one seamless PNG tile at source resolution with alpha kept",
+      "operation": "file-transform",
+      "params": {
+        "targetMimeType": "image/png",
+        "targetExtension": "png",
+        "maxInputBytes": 33554432,
+        "acceptMimeTypes": [
           "image/png",
           "image/jpeg",
           "image/webp"
         ]
       },
-      {
-        "id": "mode",
-        "kind": "select",
-        "label": "Repair",
-        "options": [
-          {
-            "value": "offset-blend",
-            "label": "Offset and blend"
-          },
-          {
-            "value": "mirror",
-            "label": "Mirror mode"
-          }
-        ]
-      },
-      {
-        "id": "seam-width",
-        "kind": "number",
-        "label": "Seam width (px)"
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "file",
-        "label": "Seamless PNG tile",
-        "downloadName": "{name}-seamless.png",
-        "mimeType": "image/png"
-      },
-      {
-        "kind": "text",
-        "label": "Edge check result"
-      }
-    ],
-    "states": {
-      "idle": "Drop a PNG, JPEG or WebP onto the bench to begin",
-      "working": "Offsetting and blending — then checking the edges",
-      "success": "Tile verified: opposite borders and corners match, output at source resolution",
-      "error": "That file could not be read as an image, or it is too large for this device's memory — the previous result is cleared",
-      "empty": "The bench is empty: Choose file, drag a file in, or pick the stone or fabric sample"
-    },
-    "validation": [
-      {
-        "id": "readable-image",
-        "rule": "the file must decode as PNG, JPEG or WebP",
-        "message": "That file could not be read as an image."
-      },
-      {
-        "id": "memory-bound",
-        "rule": "decoded dimensions must fit the device's memory budget",
-        "message": "This image is too large for this device's memory — try a smaller crop."
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 33554432,
-      "notes": "Everything runs on the visitor's device; nothing is uploaded. Very large scans are best processed on a desktop; the repeat preview is capped so the page stays responsive."
-    },
-    "telemetry": [
-      "task-start",
-      "task-complete",
-      "export"
-    ]
-  },
-  {
-    "id": "contact-message",
-    "title": "Contact message",
-    "summary": "Collect a visitor's name, email and message on the contact form, tidy the message text, and hand it to the site's contact delivery so the owner receives it.",
-    "operation": "text-transform",
-    "params": {
-      "pipeline": [
-        "trim",
-        "collapse-whitespace"
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The image is decoded and processed in the visitor's browser tab; no pixel, filename or result ever leaves the device, and closing the tab discards everything.",
+      "inputs": [
+        {
+          "id": "source",
+          "kind": "file",
+          "label": "Your image",
+          "required": true,
+          "accept": [
+            "image/png",
+            "image/jpeg",
+            "image/webp"
+          ]
+        },
+        {
+          "id": "mode",
+          "kind": "select",
+          "label": "Repair",
+          "options": [
+            {
+              "value": "offset-blend",
+              "label": "Offset and blend"
+            },
+            {
+              "value": "mirror",
+              "label": "Mirror mode"
+            }
+          ]
+        },
+        {
+          "id": "seam-width",
+          "kind": "number",
+          "label": "Seam width (px)"
+        }
       ],
-      "sourceInput": "message"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The message goes to the owner's contact inbox only; nothing about it is stored on the site beyond sending it.",
-    "inputs": [
-      {
-        "id": "name",
-        "kind": "text",
-        "label": "Your name"
+      "outputs": [
+        {
+          "kind": "file",
+          "label": "Seamless PNG tile",
+          "downloadName": "{name}-seamless.png",
+          "mimeType": "image/png"
+        },
+        {
+          "kind": "text",
+          "label": "Edge check result"
+        }
+      ],
+      "states": {
+        "idle": "Drop a PNG, JPEG or WebP onto the bench to begin",
+        "working": "Offsetting and blending — then checking the edges",
+        "success": "Tile verified: opposite borders and corners match, output at source resolution",
+        "error": "That file could not be read as an image, or it is too large for this device's memory — the previous result is cleared",
+        "empty": "The bench is empty: Choose file, drag a file in, or pick the stone or fabric sample"
       },
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Your email",
-        "required": true
+      "validation": [
+        {
+          "id": "readable-image",
+          "rule": "the file must decode as PNG, JPEG or WebP",
+          "message": "That file could not be read as an image."
+        },
+        {
+          "id": "memory-bound",
+          "rule": "decoded dimensions must fit the device's memory budget",
+          "message": "This image is too large for this device's memory — try a smaller crop."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 33554432,
+        "notes": "Everything runs on the visitor's device; nothing is uploaded. Very large scans are best processed on a desktop; the repeat preview is capped so the page stays responsive."
       },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "Your message",
-        "required": true
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "text",
-        "label": "Message ready to send"
-      }
-    ],
-    "states": {
-      "idle": "Write your message below",
-      "working": "Sending your message",
-      "success": "Message sent — expect a reply within the time stated on this page",
-      "error": "The message did not send — check your connection and try again; your text is kept",
-      "empty": "The form is empty; the message field is the one required besides your email"
+      "telemetry": [
+        "task-start",
+        "task-complete",
+        "export"
+      ]
     },
-    "validation": [
-      {
-        "id": "message-present",
-        "rule": "message must not be empty",
-        "message": "Write your message first."
+    {
+      "id": "contact-message",
+      "title": "Contact message",
+      "summary": "Collect a visitor's name, email and message on the contact form, tidy the message text, and hand it to the site's contact delivery so the owner receives it.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "collapse-whitespace"
+        ],
+        "sourceInput": "message"
       },
-      {
-        "id": "email-present",
-        "rule": "email must be present and well formed",
-        "message": "Add the email address we should reply to."
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 20000,
-      "notes": "Plain text only; long reports can reference an exported filename in words."
-    },
-    "telemetry": [
-      "contact-submit"
-    ]
-  }
-],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The message goes to the owner's contact inbox only; nothing about it is stored on the site beyond sending it.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name"
+        },
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Your email",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Message ready to send"
+        }
+      ],
+      "states": {
+        "idle": "Write your message below",
+        "working": "Sending your message",
+        "success": "Message sent — expect a reply within the time stated on this page",
+        "error": "The message did not send — check your connection and try again; your text is kept",
+        "empty": "The form is empty; the message field is the one required besides your email"
+      },
+      "validation": [
+        {
+          "id": "message-present",
+          "rule": "message must not be empty",
+          "message": "Write your message first."
+        },
+        {
+          "id": "email-present",
+          "rule": "email must be present and well formed",
+          "message": "Add the email address we should reply to."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 20000,
+        "notes": "Plain text only; long reports can reference an exported filename in words."
+      },
+      "telemetry": [
+        "contact-submit"
+      ]
+    }
+  ],
   "toolSpecs": [],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"requiresAuth":false,"requiresBilling":false},
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "file-transform"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "77920f4473762c06f463df191e51ba741bad3cb913564c09c0cfe5a032c81f59",
   "assetPlan": [
-  {
-    "path": "/images/entities/wood-grain-from-a-tabletop-photo.svg",
-    "subject": "Wood grain from a tabletop photo",
-    "purpose": "",
-    "alt": "Wood grain from a tabletop photo",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Wood grain from a tabletop photo",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/denim-fabric-close-up.svg",
-    "subject": "Denim fabric close-up",
-    "purpose": "",
-    "alt": "Denim fabric close-up",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Denim fabric close-up",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rough-stone-or-gravel.svg",
-    "subject": "Rough stone or gravel",
-    "purpose": "",
-    "alt": "Rough stone or gravel",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Rough stone or gravel",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/brick-wall-with-mortar-joints.svg",
-    "subject": "Brick wall with mortar joints",
-    "purpose": "",
-    "alt": "Brick wall with mortar joints",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Brick wall with mortar joints",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/grass-or-terrain-scan-from-above.svg",
-    "subject": "Grass or terrain scan from above",
-    "purpose": "",
-    "alt": "Grass or terrain scan from above",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Grass or terrain scan from above",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/bark-or-brushed-metal-with-a-strong-direction.svg",
-    "subject": "Bark or brushed metal with a strong direction",
-    "purpose": "",
-    "alt": "Bark or brushed metal with a strong direction",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Bark or brushed metal with a strong direction",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/wood-grain-from-a-tabletop-photo.svg",
+      "subject": "Wood grain from a tabletop photo",
+      "purpose": "",
+      "alt": "Wood grain from a tabletop photo",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Wood grain from a tabletop photo",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/denim-fabric-close-up.svg",
+      "subject": "Denim fabric close-up",
+      "purpose": "",
+      "alt": "Denim fabric close-up",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Denim fabric close-up",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rough-stone-or-gravel.svg",
+      "subject": "Rough stone or gravel",
+      "purpose": "",
+      "alt": "Rough stone or gravel",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Rough stone or gravel",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/brick-wall-with-mortar-joints.svg",
+      "subject": "Brick wall with mortar joints",
+      "purpose": "",
+      "alt": "Brick wall with mortar joints",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Brick wall with mortar joints",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/grass-or-terrain-scan-from-above.svg",
+      "subject": "Grass or terrain scan from above",
+      "purpose": "",
+      "alt": "Grass or terrain scan from above",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Grass or terrain scan from above",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/bark-or-brushed-metal-with-a-strong-direction.svg",
+      "subject": "Bark or brushed metal with a strong direction",
+      "purpose": "",
+      "alt": "Bark or brushed metal with a strong direction",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Bark or brushed metal with a strong direction",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{\n  --background:#dde3df;\n  --surface:#f6f8f6;\n  --surface-alt:#eef1ee;\n  --well:#e7ece8;\n  --text:#171d1a;\n  --text-quiet:#4a5a53;\n  --accent:#0d6b54;\n  --on-accent:#f6f8f6;\n  --accent-quiet:#cfe0d8;\n  --danger:#8f1d2c;\n  --line:#55655d;\n  --line-soft:#c6cfc9;\n  --radius:14px;\n  --radius-control:9px;\n  --heading-font:'Gantari','Segoe UI',system-ui,sans-serif;\n  --body-font:'Gantari','Segoe UI',system-ui,sans-serif;\n}\nhtml{background:var(--background);color:var(--text);font-family:var(--body-font);line-height:1.6;}\nh1,h2,h3{font-family:var(--heading-font);font-weight:600;letter-spacing:-0.01em;}\na{color:var(--accent);}\n:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}\n@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "seamless-tile",
-    "contact-message"
+    "executableCapabilityIds": [
+      "seamless-tile",
+      "contact-message"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Gantari:wght@400;700&display=swap"
   ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Gantari:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Tool",
-    "links": [
-      {
-        "label": "Seamless Texture Generator",
-        "href": "/"
-      }
-    ]
-  },
-  {
-    "title": "Help",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
+    {
+      "title": "Tool",
+      "links": [
+        {
+          "label": "Seamless Texture Generator",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "Help",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Seamless Texture Generator is an independent free tool with no accounts and no uploads. Images are processed in your browser; the edge check reports measured numbers, not a promise that every texture tiles perfectly.",
+  "analyticsTags": {
+    "ga4": "G-MBK66DMKMP",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "seamlesstexturegenerator.net"
+    }
   }
-],
-  "footerNote": "Seamless Texture Generator is an independent free tool with no accounts and no uploads. Images are processed in your browser; the edge check reports measured numbers, not a promise that every texture tiles perfectly."
 }

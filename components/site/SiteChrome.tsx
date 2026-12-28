@@ -4,6 +4,7 @@ import { useState } from "react";
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
 import { SiteEvents } from "@/components/SiteEvents";
+import { AnalyticsLoader } from "@/components/site/AnalyticsLoader";
 
 type FooterGroup = { title: string; links: { label: string; href: string }[] };
 type Config = Omit<SiteConfig, "brandLogo"> & { brandLogo?: string | null; footerNote?: string | null };
@@ -34,6 +35,7 @@ export function SiteHeader({ config, currentPath }: { config: Config; currentPat
   return (
     <header className="site-header">
       <SiteEvents />
+      <AnalyticsLoader />
       <div className="wrap bar">
         <a className="brand" href="/" aria-label={`${name} — home`}>
           {logo ? (

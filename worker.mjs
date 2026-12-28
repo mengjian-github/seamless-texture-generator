@@ -202,6 +202,61 @@ function randomId() {
   return "msg_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
+const SERVER_ONLY_EVENT_NAMES = new Set([
+  "checkout_started",
+  "checkout_completed",
+  "purchase",
+  "refund",
+  "paid_task",
+]);
+
+function eventId() {
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  return "evt_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+// The measurement kit's browser beacon target. First-party events only:
+// server-only names (checkout_started, purchase, refund, ...) are rejected
+// here — they are recorded server-side on checkout and webhook grants.
+async function handleEventsPost(request, env) {
+  const cors = {
+    "Access-Control-Allow-Origin": new URL(request.url).origin,
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+  };
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (!env.DB) {
+    return Response.json({ ok: false, error: "storage_unavailable" }, { status: 503, headers: cors });
+  }
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({ ok: false, error: "bad_json" }, { status: 400, headers: cors });
+  }
+  const name = typeof body.name === "string" ? body.name.trim() : "";
+  if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) {
+    return Response.json({ ok: false, error: "invalid_name" }, { status: 400, headers: cors });
+  }
+  if (SERVER_ONLY_EVENT_NAMES.has(name)) {
+    return Response.json({ ok: false, error: "server_only_name" }, { status: 400, headers: cors });
+  }
+  const path = typeof body.path === "string" ? body.path.slice(0, 300) : null;
+  const sid = typeof body.sid === "string" ? body.sid.slice(0, 64) : "";
+  let props = body.props == null ? {} : body.props;
+  if (typeof props !== "object" || Array.isArray(props)) props = {};
+  const probe =
+    request.headers.has("x-shipsite-probe") || request.headers.has("x-shipsite-qa-visit");
+  if (probe) props = { ...props, probe: 1 };
+  await env.DB.prepare(
+    "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)"
+  )
+    .bind(eventId(), name, path, JSON.stringify(props), new Date().toISOString(), sid)
+    .run();
+  return Response.json({ ok: true }, { status: 202, headers: cors });
+}
+
 async function handleContactPost(request, env) {
   const cors = {
     "Access-Control-Allow-Origin": new URL(request.url).origin,
@@ -251,6 +306,9 @@ export default {
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
     const pathname = new URL(request.url).pathname;
+    if (pathname === "/api/_site/events") {
+      return handleEventsPost(request, env);
+    }
     if (pathname === "/api/_site/contact") {
       if (request.method === "POST") return handleContactPost(request, env);
       return Response.redirect(new URL("/contact/", request.url).toString(), 302);
