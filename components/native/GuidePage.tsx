@@ -1,4 +1,5 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import SeamlessTool from "@/components/native/SeamlessTool";
 import { CopyTableBlock, renderInline, richParagraphs, type CopyTable } from "@/components/native/rich";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent } from "@/lib/content";
@@ -41,6 +42,18 @@ export default function GuidePage({
           <div className="wrap">
             <h1>{content.h1}</h1>
             {heroText ? <div className="doc-lede">{richParagraphs(heroText)}</div> : null}
+          </div>
+        </section>
+
+        <section className="home-tool" id="guide-tool" aria-label="Seamless texture tool">
+          <div className="wrap">
+            <div className="tool-shell">
+              <SeamlessTool strings={strings} />
+            </div>
+            <p className="lede">
+              Edit any setting above, then <a href="/#tool">open the full tool on the home page</a> to
+              export at source resolution.
+            </p>
           </div>
         </section>
 
