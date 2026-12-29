@@ -1,0 +1,180 @@
+{
+  "title": "Seamless texture guide — worked example, checks and limits",
+  "description": "The full worked example on the stone sample, the repeat and export examples, what to check when a seam still shows, and the size limits of the Seamless Texture Generator.",
+  "h1": "The seamless tile, step by step",
+  "heroText": "The full version of what the home page sums up: a worked example on the stone sample, what each repair changes, what the export guarantees, the checks to run when a line still shows, and the limits to plan around.",
+  "ctas": [
+    {
+      "label": "Make my texture seamless",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "examples",
+      "title": "See what each repair changes",
+      "body": "Different surfaces fail in different places, so the same two controls are not set the same way for a plank and a stone slab. Here is what each repair changes in the 3x3 view.",
+      "table": {
+        "caption": "Six surfaces, how each is repaired, and what the 3x3 repeat shows afterwards",
+        "columns": [
+          "Surface",
+          "Mode",
+          "Seam width",
+          "What the 3x3 repeat shows"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Wood grain from a tabletop photo",
+              "Offset and blend",
+              "Wide enough to hide the grain break",
+              "A continuous grain line across the tile edge with no visible step"
+            ]
+          },
+          {
+            "cells": [
+              "Denim fabric close-up",
+              "Offset and blend",
+              "Narrow, to keep the weave crisp",
+              "Weave direction stays straight through the join, no soft band"
+            ]
+          },
+          {
+            "cells": [
+              "Rough stone or gravel",
+              "Offset and blend",
+              "Wide, because the surface is noisy",
+              "A mottled patch where the blend sits, but no dark seam line"
+            ]
+          },
+          {
+            "cells": [
+              "Brick wall with mortar joints",
+              "Offset and blend",
+              "Middle, then check the joint alignment",
+              "The mortar grid lines up across the edge instead of doubling"
+            ]
+          },
+          {
+            "cells": [
+              "Grass or terrain scan from above",
+              "Mirror mode",
+              "Not used in mirror mode",
+              "A reflected repeat that reads as even ground rather than a join"
+            ]
+          },
+          {
+            "cells": [
+              "Bark or brushed metal with a strong direction",
+              "Mirror mode, or offset with a narrow width",
+              "Narrow",
+              "The direction line stays consistent across both tile edges"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: the stone sample",
+      "body": "Walk the whole path once on the built-in stone swatch so you know what a good result looks like before your own image goes in.",
+      "steps": [
+        {
+          "title": "1. Load the sample",
+          "body": "Pick the stone swatch from the sample list. The tool shows it at 1x before the offset pass runs, and the resolution readout confirms the size it will keep."
+        },
+        {
+          "title": "2. Run the default blend",
+          "body": "The first pass starts at the default seam width. The 3x3 view will usually show a faint dark line where the old edges meet — the stone is noisy, so that is expected and not a fault."
+        },
+        {
+          "title": "3. Widen the seam",
+          "body": "Raise the seam width until the line stops reading in the 3x3 view. Switch on boundary guides and zoom into a corner to confirm the four corner pixels blend with their neighbours instead of forming a dark cross."
+        },
+        {
+          "title": "4. Compare against the source",
+          "body": "Flip between the original and the processed tile at the same zoom. Stone detail inside the picture should look the same as it did before the pass, and only the area around the old edges should look worked on; if the whole tile has gone soft, the seam width is too wide for this grain."
+        },
+        {
+          "title": "5. Export the tile",
+          "body": "Choose PNG export. The tool reports the output size, writes one tile (not the preview grid), then decodes the file again and compares opposite borders, including corners, beside the dimensions."
+        },
+        {
+          "title": "6. Re-import and check",
+          "body": "Drop the exported PNG back onto the canvas and repeat it at 5x5. Seeing the same clean edge you just accepted is the last check before the file goes into a material slot."
+        },
+        {
+          "title": "7. Reset when finished",
+          "body": "Press Reset to clear the sample and the export together, so the next image starts from an empty canvas."
+        }
+      ]
+    },
+    {
+      "id": "after-export",
+      "title": "What the export guarantees",
+      "body": "The file you download is a single tile, never the preview grid, and its dimensions are reported before the download starts.",
+      "items": [
+        {
+          "title": "One seamless PNG at source resolution",
+          "body": "PNG export written at your source resolution, with the transparency of your original kept, so a cut-out leaf or grille texture still has its alpha channel."
+        },
+        {
+          "title": "Checked at the edges, after writing",
+          "body": "The exported file is decoded again and the opposite borders compared, including the corner pixels. The result is reported beside the dimensions, and you can drop the export back into the repeat preview to look at it yourself."
+        },
+        {
+          "title": "Originals untouched",
+          "body": "Your source file is never overwritten or resized, so you can raise the seam width, change the mode and export again without going back to the original."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "If the tile still shows a line",
+      "body": "Most complaints after an export come from one of four things, and each has a specific control to move.",
+      "items": [
+        {
+          "title": "A faint dark line survives at 3x3",
+          "body": "The blend is too narrow for the noise in the surface. Raise the seam width a step at a time and watch the 3x3 view: the line usually disappears before the grain starts to soften."
+        },
+        {
+          "title": "The whole tile looks soft",
+          "body": "The seam width has reached past the detail you want to keep. Lower it, and if the grain still blurs, the surface has a strong direction and needs mirror mode instead of a wide blend."
+        },
+        {
+          "title": "A black or white fringe at the edge",
+          "body": "Two edges of different brightness are being cut hard instead of eased, usually where a transparent area meets solid pixels. Increase the seam width so the mix is spread over more pixels, and check the alpha edge with the boundary guides on."
+        },
+        {
+          "title": "A very large image stalls",
+          "body": "The offset pass needs memory for the whole picture. Close other tabs, or work from a smaller crop first, since the memory the device can give the page sets what it can process."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this tool does not do",
+      "body": "It is built for one job, so it deliberately leaves other texture tasks out.",
+      "items": [
+        {
+          "title": "It does not invent a texture",
+          "body": "There is no prompt box and no model behind it; the tool works only on the image you give it, so a surface you have no photo or scan of is outside what it can do."
+        },
+        {
+          "title": "No material maps",
+          "body": "It returns the colour tile you fed in. Normal, roughness, height and other material maps are a separate job, and none is derived from the seam repair here."
+        },
+        {
+          "title": "No repeating pattern design",
+          "body": "This is for photographic surfaces and scans. Repeating a small motif into a printed pattern is a different task with different tools."
+        },
+        {
+          "title": "Bound by the device",
+          "body": "The repeat preview is capped so the page stays responsive, and processing runs on the device. A very large scan is best handled on a desktop with a recent browser; a phone handles smaller tiles the same way."
+        }
+      ]
+    }
+  ],
+  "faq": []
+}

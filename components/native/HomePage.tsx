@@ -30,8 +30,6 @@ export default function HomePage({
   const sections = ((content as unknown as { sections?: Section[] }).sections ?? []) as Section[];
   const faq = ((content as unknown as { faq?: FaqEntry[] }).faq ?? []) as FaqEntry[];
   const heroText = (content as unknown as { heroText?: string }).heroText ?? "";
-  const homeNav = (config.nav ?? []).find((n) => n.href === "/");
-  const homeLabel = homeNav?.label ?? content.h1 ?? "";
 
   return (
     <>
@@ -127,8 +125,8 @@ export default function HomePage({
                 <h2>{renderInline(closing.title)}</h2>
                 {richParagraphs(closing.body)}
                 <a className="btn btn-primary" href="#tool">
-                  {homeLabel}
-                </a>
+              {strings.tool.make}
+            </a>
               </div>
             </section>
           );

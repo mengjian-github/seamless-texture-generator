@@ -26,8 +26,6 @@ export default function ContactPage({
   const strings = uiStringsFor(config.language || "en");
   const sections = ((content as unknown as { sections?: Section[] }).sections ?? []) as Section[];
   const heroText = (content as unknown as { heroText?: string }).heroText ?? "";
-  const homeNav = (config.nav ?? []).find((n) => n.href === "/");
-  const homeLabel = homeNav?.label ?? content.h1 ?? "";
 
   return (
     <>
@@ -86,7 +84,7 @@ export default function ContactPage({
           <div className="wrap closing-inner">
             <span className="stitch" aria-hidden="true" />
             <a className="btn btn-primary" href="/">
-              {homeLabel}
+              {strings.tool.make}
             </a>
           </div>
         </section>
