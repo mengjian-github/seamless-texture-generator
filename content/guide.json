@@ -78,7 +78,7 @@
     {
       "id": "worked-example",
       "title": "Worked example: the stone sample",
-      "body": "Walk the whole path once on the built-in stone swatch so you know what a good result looks like before your own image goes in.",
+      "body": "Walk the whole path once on the built-in stone swatch so you know what a good result looks like before your own image goes in. The short step list without the worked example lives at [how to make an image seamless](/make-image-seamless/).",
       "steps": [
         {
           "title": "1. Load the sample",
