@@ -8,6 +8,7 @@ import {
 } from "react";
 import { makeSeamless, drawSample, SAMPLES, type SampleKind, type SeamResult } from "@/lib/seamless";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
+import { track } from "@/lib/shipsite-events";
 
 type Phase = "idle" | "working" | "success" | "error" | "empty";
 
@@ -43,11 +44,9 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
   const resultCanvas = useRef<HTMLCanvasElement>(null);
   const loadedRef = useRef<Loaded | null>(null);
   loadedRef.current = image;
-
-  const track = useCallback((name: string, props: Record<string, unknown> = {}) => {
-    const w = window as unknown as { shipsiteTrack?: (n: string, p?: Record<string, unknown>) => void };
-    try { w.shipsiteTrack?.(name, props); } catch { /* telemetry never blocks the tool */ }
-  }, []);
+  // One task_start per run: the decode step (acceptFile) starts it for uploads,
+  // every other path (sample, settings change) starts it at the engine.
+  const startedRef = useRef(false);
 
   const drawOriginal = useCallback((src: Loaded) => {
     const c = originalCanvas.current;
@@ -87,6 +86,7 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
     setResult(null);
     setPhase("working");
     setStage(0);
+    startedRef.current = true;
     track("task_start", { capability: "seamless-tile", retry: result !== null });
     try {
       setStage(0);
@@ -116,11 +116,16 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
       }
       track("task_error", { capability: "seamless-tile", reason: code || "decode" });
     }
+    startedRef.current = false;
   }, [drawOriginal, loadImageData, result !== null, strings.tool, track]);
 
   const runEngine = useCallback((src: Loaded) => {
     setPhase("working");
     setStage(1);
+    if (!startedRef.current) {
+      startedRef.current = true;
+      track("task_start", { capability: "seamless-tile", retry: false });
+    }
     setExported("");
     setErrorText("");
     requestAnimationFrame(() => {
@@ -142,11 +147,13 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
           }));
           setStage(2);
           setPhase("success");
+          startedRef.current = false;
           track("task_complete", { capability: "seamless-tile" });
         } catch {
           setErrorText(strings.tool.errorGeneric);
           setResult(null);
           setPhase("error");
+          startedRef.current = false;
           track("task_error", { capability: "seamless-tile", reason: "engine" });
         }
       }, 30);
@@ -507,7 +514,12 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
                 </p>
                 <div className="result-actions" data-export-state={exportState || "idle"}>
                   <button type="button" className="btn btn-primary" onClick={exportPng}>{strings.tool.export}</button>
-                  {exported && <span className="export-done" role="status">{formatMessage(strings.tool.exportDone, { name: exported })}</span>}
+                  {exported && (
+                    <span className="export-done" role="status">
+                      {formatMessage(strings.tool.exportDone, { name: exported })}{" "}
+                      <a href="/contact/">{formatMessage(strings.tool.exportFeedback, {})}</a>
+                    </span>
+                  )}
                 </div>
               </>
             )}

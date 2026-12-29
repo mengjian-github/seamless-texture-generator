@@ -32,6 +32,7 @@ const en = {
     workingCheck: "Checking the edges",
     export: "Export seamless PNG",
     exportDone: "Exported {name}",
+    exportFeedback: "Did this tile work for you? Tell us on the contact page.",
     resultTitle: "Seamless tile",
     edgeOk: "Edge check passed: opposite borders and corners match, output at source resolution.",
     mirrorNote: "Mirror mode reflects the tile, so every edge meets its own mirror — verified the same way.",
