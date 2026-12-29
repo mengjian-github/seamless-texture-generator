@@ -282,18 +282,34 @@ async function handleContactPost(request, env) {
   if (!env.DB) {
     return Response.json({ ok: false, error: "storage_unavailable" }, { status: 503, headers: cors });
   }
-  // Rate limit: at most 5 stored messages per visitor per 24h.
-  const recent = await env.DB.prepare(
-    "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND created_at > ?"
-  )
-    .bind(`%"ip":"${(request.headers.get("cf-connecting-ip") || "").replace(/"/g, "")}"%`, new Date(Date.now() - 86400000).toISOString())
-    .first();
-  if (recent && recent.n >= 5) {
-    return Response.json({ ok: false, error: "rate_limited" }, { status: 429, headers: cors });
-  }
   const payload = { name: typeof body.name === "string" ? body.name.slice(0, 200) : "", email, message };
   const ip = request.headers.get("cf-connecting-ip");
   if (ip) payload.ip = ip.slice(0, 64);
+  // Layered rate limits over stored messages per 24h: at most 20 per
+  // (IP + email) pair and 100 per IP overall. QA/probe traffic (the shared
+  // preview egress IP would otherwise exhaust any per-IP cap) is not counted,
+  // matching the probe check in handleEventsPost.
+  if (!(request.headers.has("x-shipsite-probe") || request.headers.has("x-shipsite-qa-visit")) && ip) {
+    const ipFragment = `%\"ip\":\"${ip.replace(/"/g, "")}\"%`;
+    const emailFragment = `%\"email\":\"${email.replace(/"/g, "")}\"%`;
+    const since = new Date(Date.now() - 86400000).toISOString();
+    const perIpEmail = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND payload LIKE ? AND created_at > ?"
+    )
+      .bind(ipFragment, emailFragment, since)
+      .first();
+    if (perIpEmail && perIpEmail.n >= 20) {
+      return Response.json({ ok: false, error: "rate_limited" }, { status: 429, headers: cors });
+    }
+    const perIp = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND created_at > ?"
+    )
+      .bind(ipFragment, since)
+      .first();
+    if (perIp && perIp.n >= 100) {
+      return Response.json({ ok: false, error: "rate_limited" }, { status: 429, headers: cors });
+    }
+  }
   const id = randomId();
   await env.DB.prepare(
     "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)"
