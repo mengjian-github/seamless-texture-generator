@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
 import { SiteEvents } from "@/components/SiteEvents";
@@ -27,6 +27,24 @@ function BrandMark({ size = 28 }: { size?: number }) {
 export function SiteHeader({ config, currentPath }: { config: Config; currentPath?: string }) {
   const [open, setOpen] = useState(false);
   const routePath = usePathname();
+  const toggle = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const compact = window.matchMedia("(max-width: 760px)");
+    const sync = () => { if (!compact.matches) setOpen(false); };
+    const dismiss = (event: KeyboardEvent) => {
+      if (event.key !== "Escape" || event.defaultPrevented) return;
+      setOpen(false);
+      toggle.current?.focus();
+    };
+    sync();
+    compact.addEventListener("change", sync);
+    document.addEventListener("keydown", dismiss);
+    return () => {
+      compact.removeEventListener("change", sync);
+      document.removeEventListener("keydown", dismiss);
+    };
+  }, [open]);
   const pathname = currentPath ?? routePath;
   const links = config.nav.length > 0 ? config.nav : [{ label: "Texture Generator", href: "/" }];
   const logo = config.brandLogo;
@@ -60,6 +78,7 @@ export function SiteHeader({ config, currentPath }: { config: Config; currentPat
         <div className="header-end">
           <button
             type="button"
+            ref={toggle}
             className="menu-btn"
             aria-expanded={open}
             aria-controls="site-drawer"
@@ -77,13 +96,18 @@ export function SiteHeader({ config, currentPath }: { config: Config; currentPat
         </div>
       </div>
       {open && (
-        <nav id="site-drawer" className="drawer" aria-label="All pages">
+        <nav id="site-drawer" className="drawer" aria-label="All pages" onClick={(event) => {
+          if (event.target instanceof Element && event.target.closest("a")) setOpen(false);
+        }}>
           {links.map((link) => (
             <a key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined}>
               {link.label}
             </a>
           ))}
-          {(config.footerGroups ?? []).map((group: FooterGroup) => (
+          {(config.footerGroups ?? []).map((group: FooterGroup) => ({
+            ...group,
+            links: group.links.filter((item) => !links.some((link) => link.href === item.href)),
+          })).filter((group) => group.links.length).map((group) => (
             <div key={group.title}>
               <p className="drawer-group">{group.title}</p>
               {group.links.map((link) => (

@@ -1,47 +1,47 @@
 {
   "title": "Seamless Texture Generator — Cookies and Local Storage",
-  "description": "Seamless Texture Generator sets no tracking or advertising cookies. This page lists the browser storage the tool uses and how to clear it.",
+  "description": "How Seamless Texture Generator handles image settings, page analytics and browser storage, and how to clear site data.",
   "h1": "Cookies and local storage at Seamless Texture Generator",
-  "heroText": "Seamless Texture Generator sets no tracking cookie and no advertising cookie, and there is nothing to consent to. What the tool does use is a little local storage in your own browser so it opens the way you left it.",
+  "heroText": "The editor works in your browser. You can make a tile without signing in. This page explains what happens when you leave the editor and how to control storage used by the site and its analytics services.",
   "ctas": [],
   "sections": [
     {
       "id": "what-the-tool-stores",
-      "title": "What the tool keeps between visits",
-      "body": "One small settings entry sits in your browser's local storage for this domain. It holds no file, no name and no email address, and it stays on your device.",
+      "title": "What happens to your work",
+      "body": "The open image and the current edit use memory in this tab. Save the finished tile before you close or reload the page.",
       "items": [
         {
-          "title": "Device settings",
-          "body": "A single JSON entry holding your last seam width, whether boundary guides were shown, whether mirror mode was left on, and the repeat view you last picked. It is a few bytes and is written when you change a setting."
+          "title": "Editor controls",
+          "body": "Seam width, guides and repeat view are working settings for the open editor. Reopening the tool can restore the defaults."
         },
         {
-          "title": "Nothing about your image",
-          "body": "No stored entry holds the image you opened, the tile you exported or the path it came from. The decoded picture is released when the tab closes, and the export goes only to your downloads folder."
+          "title": "Downloaded tiles",
+          "body": "Your browser saves the exported PNG where you choose. Clearing site data leaves downloaded files in place."
         }
       ]
     },
     {
       "id": "no-analytics-or-ad-cookies",
-      "title": "No analytics, no ad networks",
-      "body": "The site runs no analytics script, no advertising pixel and no third-party embed that would set a cookie on this domain. There is nothing here to opt out of, so the only control is clearing what the browser keeps."
+      "title": "Page analytics and browser storage",
+      "body": "Pages request scripts for Google Analytics, Google Tag Manager, Microsoft Clarity, Plausible and Cloudflare Web Analytics. Some of these services may use cookies or browser storage to measure visits and interactions. What gets stored depends on the scripts that load and your browser settings."
     },
     {
       "id": "turning-it-off",
-      "title": "Turning local storage off",
-      "body": "Blocking site data for this domain still lets the tool run: the entry is a convenience, not a requirement, and the tool falls back to its defaults when it cannot read it. Export works either way."
+      "title": "How to limit storage",
+      "body": "Use your browser settings to block cookies, restrict tracking or see the data saved for this site. Blocking site data may affect sign-in and other features that rely on stored information."
     },
     {
       "id": "clearing-it",
       "title": "How to clear it",
-      "body": "Open your browser's site settings for seamlesstexturegenerator.net and delete its stored data, or visit in a private window. The [privacy policy](/privacy/) covers the wider picture, and the [terms of use](/terms/) covers the agreement around the tool.",
+      "body": "Find seamlesstexturegenerator.net in your browser settings and clear its stored data. Read the [privacy policy](/privacy/) for details about image processing and analytics, or see the [terms of use](/terms/).",
       "items": [
         {
-          "title": "Chrome and Edge",
-          "body": "Open the padlock beside the address, choose site data and delete what is stored for this domain. The entry is removed straight away."
+          "title": "Before clearing data",
+          "body": "Download any tile you want to keep and finish work in open tabs."
         },
         {
-          "title": "Firefox and Safari",
-          "body": "Use the padlock or the settings panel to clear site data for this domain. Safari also lists this state under Site Data in Privacy preferences."
+          "title": "After clearing data",
+          "body": "Reopening the site can create new entries. Adjust your browser settings if you want to restrict future storage."
         }
       ]
     }
@@ -49,11 +49,11 @@
   "faq": [
     {
       "question": "Does this site use cookies at all?",
-      "answer": "No first-party cookie is set by this site, and no third-party script runs here that would set one. What the tool remembers lives in your browser's local storage rather than in a cookie, and it never leaves your device. Turning site data off for this domain still leaves the tool working, at its defaults."
+      "answer": "It can. Signing in can set a session cookie. Analytics services may also store information, depending on your browser settings. Inspect the site data for this domain to see what your browser kept."
     },
     {
       "question": "What happens if I block local storage?",
-      "answer": "The tool still runs and still exports a tile. The only difference is that it opens at its defaults each time, so your seam width, boundary guides and repeat view are not remembered between visits. Nothing about the image you open depends on storage."
+      "answer": "You can try the editor without saving your preferences. Download your tile before leaving the page. Blocking all site data can disrupt sign-in."
     }
   ],
   "schema": {

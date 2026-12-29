@@ -104,7 +104,7 @@
       "path": "/privacy/",
       "contentKey": "privacy",
       "title": "Seamless Texture Generator — Privacy Policy",
-      "description": "Seamless Texture Generator processes images in your browser. The privacy policy states what is kept on your device, what a page visit logs, and how to ask for deletion.",
+      "description": "How Seamless Texture Generator handles images in your browser, page analytics, contact messages and requests about your data.",
       "index": true,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -126,7 +126,7 @@
       ],
       "copyContractRef": "copy:f816c730d6b19110c0a141aa847ae1f178160fcf9ba11f44eacfa0f5a2a0bd71",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-28"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/terms/",
@@ -160,7 +160,7 @@
       "path": "/cookies/",
       "contentKey": "cookies",
       "title": "Seamless Texture Generator — Cookies and Local Storage",
-      "description": "Seamless Texture Generator sets no tracking or advertising cookies. This page lists the browser storage the tool uses and how to clear it.",
+      "description": "How Seamless Texture Generator handles image settings, page analytics and browser storage, and how to clear site data.",
       "index": true,
       "canonical": "/cookies/",
       "navLabel": "Seamless Texture Generator — Cookies and Local Storage",
@@ -181,7 +181,7 @@
       ],
       "copyContractRef": "copy:f376ff997f3bf5fe8b7351672a5c7dbb38b412c307c6e2b93fd3def0e4d26fdd",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-28"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/make-image-seamless/",

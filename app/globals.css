@@ -488,3 +488,15 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 
 .zoom-step { display: inline-flex; gap: 4px; }
 .zoom-step .seg.seg-sm { min-width: 40px; }
+
+.doc-card { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  #main:has(> .doc-cards) > .doc-hero > .wrap,
+  #main > .wrap.doc-cards { padding-inline: 0; }
+  .doc-card { padding: 18px; }
+  .site-header .bar { gap: 12px; }
+}
+.menu-btn { padding-inline: 12px; }
+.drawer { max-height: calc(100dvh - 88px); overflow-y: auto; }
+.drawer > div { display: grid; }
+@media (min-width: 761px) { .site-header .drawer { display: none; } }
