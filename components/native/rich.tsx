@@ -26,6 +26,25 @@ export function renderInline(text: string | undefined | null): ReactNode {
   return <>{parts}</>;
 }
 
+/** Split one paragraph into sentences so list/step bodies can be scanned
+ *  line by line; the words themselves are never changed. */
+export function sentenceLines(text: string | undefined | null): ReactNode {
+  const sentences = (text ?? "")
+    .split(/\n{2,}/)
+    .flatMap((p) => p.trim().split(/(?<=[.!?;])\s+(?=[A-Z"'(])/))
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (!sentences.length) return null;
+  if (sentences.length === 1) return richParagraphs(sentences[0]);
+  return (
+    <ul className="line-list">
+      {sentences.map((s, i) => (
+        <li key={i}>{renderInline(s)}</li>
+      ))}
+    </ul>
+  );
+}
+
 export function richParagraphs(text: string | undefined | null): ReactNode {
   const blocks = (text ?? "")
     .split(/\n{2,}/)

@@ -1,7 +1,7 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import SeamlessTool from "@/components/native/SeamlessTool";
 import SampleProof from "@/components/native/SampleProof";
-import { CopyTableBlock, renderInline, richParagraphs, type CopyTable } from "@/components/native/rich";
+import { CopyTableBlock, renderInline, richParagraphs, sentenceLines, type CopyTable } from "@/components/native/rich";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent } from "@/lib/content";
 import type { Route, SiteConfig } from "@/lib/site-config";
@@ -46,6 +46,51 @@ function SectionFigure({ id }: { id: string }) {
           <text x="520" y="215" textAnchor="middle" fontSize="13" fill="#3c4642">2x2 repeats</text>
         </svg>
         <figcaption>Offset blend moves the old outer edges to the middle of the tile, where the blend band mixes them away.</figcaption>
+      </figure>
+    );
+  }
+  if (id === "after_export") {
+    return (
+      <figure className="section-figure">
+        <svg viewBox="0 0 560 190" role="img" aria-label="Diagram of the export check: the saved PNG is opened again in the 3x3 preview, where the joins between copies should be invisible">
+          <rect x="40" y="30" width="120" height="120" rx="6" fill="#e7ede9" stroke="#9aa8a1" />
+          <text x="100" y="168" textAnchor="middle" fontSize="13" fill="#3c4642">Saved PNG</text>
+          <path d="M 175 90 h 60 m -10 -7 l 10 7 l -10 7" stroke="#0d6b54" strokeWidth="2.5" fill="none" />
+          <g transform="translate(250,30)">
+            {[0, 1, 2].map((r) =>
+              [0, 1, 2].map((c) => (
+                <rect key={`${r}-${c}`} x={c * 48} y={r * 48} width="48" height="48" rx="3" fill={(r + c) % 2 === 0 ? "#e7ede9" : "#f6f8f6"} stroke="#9aa8a1" />
+              )),
+            )}
+            <line x1="48" y1="0" x2="48" y2="144" stroke="#0d6b54" strokeWidth="2.5" strokeDasharray="5 5" />
+            <line x1="96" y1="0" x2="96" y2="144" stroke="#0d6b54" strokeWidth="2.5" strokeDasharray="5 5" />
+          </g>
+          <text x="370" y="168" textAnchor="middle" fontSize="13" fill="#3c4642">Reload in 3x3 — joins invisible</text>
+        </svg>
+        <figcaption>Open the exported file back in the preview at 3x3: if the dashed join lines show no colour step, the texture repeats cleanly.</figcaption>
+      </figure>
+    );
+  }
+  if (id === "why-this-one") {
+    return (
+      <figure className="section-figure">
+        <svg viewBox="0 0 560 170" role="img" aria-label="Diagram of local processing: the photo stays in the browser tab, the tiles come back without ever leaving the device">
+          <rect x="30" y="30" width="150" height="110" rx="8" fill="#f6f8f6" stroke="#9aa8a1" />
+          <rect x="45" y="45" width="120" height="80" rx="4" fill="#dde3df" />
+          <text x="105" y="160" textAnchor="middle" fontSize="13" fill="#3c4642">Your photo</text>
+          <path d="M 195 85 h 60 m -10 -7 l 10 7 l -10 7" stroke="#0d6b54" strokeWidth="2.5" fill="none" />
+          <rect x="270" y="30" width="150" height="110" rx="8" fill="#f6f8f6" stroke="#0d6b54" strokeWidth="2" />
+          <text x="345" y="72" textAnchor="middle" fontSize="14" fontWeight="600" fill="#0d6b54">This browser tab</text>
+          <text x="345" y="96" textAnchor="middle" fontSize="12" fill="#3c4642">offset blend runs here</text>
+          <text x="345" y="114" textAnchor="middle" fontSize="12" fill="#3c4642">no upload, no account</text>
+          <path d="M 435 85 h 55 m -10 -7 l 10 7 l -10 7" stroke="#0d6b54" strokeWidth="2.5" fill="none" />
+          <g transform="translate(500,45)">
+            <rect x="0" y="0" width="40" height="40" rx="4" fill="#e7ede9" stroke="#9aa8a1" />
+            <rect x="0" y="40" width="40" height="40" rx="4" fill="#f6f8f6" stroke="#9aa8a1" />
+          </g>
+          <text x="520" y="160" textAnchor="middle" fontSize="13" fill="#3c4642">Tiles</text>
+        </svg>
+        <figcaption>The whole pipeline runs in the tab: the photo is never uploaded, and the seamless tiles come back on the spot.</figcaption>
       </figure>
     );
   }
@@ -129,6 +174,30 @@ export default function HomePage({
         <section className="home-lede wrap" aria-label="About the tool">
           <div className="lede-col">
             {heroText ? richParagraphs(heroText) : null}
+            <figure className="section-figure lede-figure">
+              <svg viewBox="0 0 560 190" role="img" aria-label="Diagram: one dropped tile becomes a seamless repeat, checked in a 3x3 preview">
+                <rect x="30" y="45" width="100" height="100" rx="6" fill="#e7ede9" stroke="#0d6b54" strokeWidth="2.5" />
+                <text x="80" y="100" textAnchor="middle" fontSize="12" fill="#0d6b54">your tile</text>
+                <path d="M 140 95 h 55 m -10 -7 l 10 7 l -10 7" stroke="#0d6b54" strokeWidth="2.5" fill="none" />
+                <g transform="translate(210,45)">
+                  {[0, 1, 2].map((r) =>
+                    [0, 1, 2].map((c) => (
+                      <rect key={`${r}-${c}`} x={c * 33} y={r * 33} width="33" height="33" rx="2"
+                        fill={(r + c) % 2 === 0 ? "#e7ede9" : "#f6f8f6"} stroke="#9aa8a1" strokeWidth="0.8" />
+                    )),
+                  )}
+                  <line x1="33" y1="0" x2="33" y2="99" stroke="#0d6b54" strokeWidth="1.5" />
+                  <line x1="66" y1="0" x2="66" y2="99" stroke="#0d6b54" strokeWidth="1.5" />
+                  <line x1="0" y1="33" x2="99" y2="33" stroke="#0d6b54" strokeWidth="1.5" />
+                  <line x1="0" y1="66" x2="99" y2="66" stroke="#0d6b54" strokeWidth="1.5" />
+                </g>
+                <text x="259" y="165" textAnchor="middle" fontSize="12" fill="#3c4642">seamless repeat, joins checked</text>
+                <text x="430" y="75" fontSize="12" fill="#3c4642">mirror mode</text>
+                <text x="430" y="97" fontSize="12" fill="#3c4642">seam blending</text>
+                <text x="430" y="119" fontSize="12" fill="#3c4642">PNG export</text>
+              </svg>
+              <figcaption>Drop a tile, let the seam fixes run, then judge the joins in the 3x3 preview before exporting a clean PNG.</figcaption>
+            </figure>
             {updatedLabel && dateModified ? (
               <p className="doc-updated">
                 Last updated:{" "}
@@ -152,11 +221,11 @@ export default function HomePage({
                   {section.body ? <div className="section-body">{richParagraphs(section.body)}</div> : null}
                 </div>
                 {section.items?.length ? (
-                  <ul className="item-grid">
+                  <ul className={section.items.length % 2 === 1 ? "item-grid odd" : "item-grid"}>
                     {section.items.map((item, i) => (
                       <li key={i} className="item-card">
                         <h3>{renderInline(item.title)}</h3>
-                        {richParagraphs(item.body)}
+                        {sentenceLines(item.body)}
                       </li>
                     ))}
                   </ul>
@@ -166,7 +235,7 @@ export default function HomePage({
                     {section.steps.map((step, i) => (
                       <li key={i} className="step">
                         <h3>{renderInline(step.title)}</h3>
-                        {richParagraphs(step.body)}
+                        {sentenceLines(step.body)}
                       </li>
                     ))}
                   </ol>
