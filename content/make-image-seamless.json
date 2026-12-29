@@ -1,0 +1,114 @@
+{
+  "title": "How to Make an Image Seamless — Free Browser Tool",
+  "description": "How to make an image seamless in a free browser tool: offset and blend the edges, fix corners and alpha, preview a 3x3 repeat, and export one seamless PNG.",
+  "h1": "How to Make an Image Seamless",
+  "heroText": "Use the Seamless Texture Generator above to make image seamless without moving the repair into another program. Drop in a PNG, JPEG or WebP, or start from a built-in sample, then watch the result repeat before you export a single tile. The full tool is already here; the instructions below follow its controls in the order you use them.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-makes-it-seamless",
+      "title": "What makes an image seamless",
+      "body": "A seamless texture is a surface image whose copies can sit next to each other without a visible break. A tileable texture is an image arranged so that repeated copies fit together edge to edge. In material work the two terms are usually used for the same practical result: the file can repeat across a floor, wall, rock or piece of cloth without drawing a grid over it.\n\nThat requires more than matching the left and right edges. First, the left border must continue naturally into the right border, and the top border must continue into the bottom border. Second, the corner needs special care: when four tiles meet, each corner touches three other corners from neighbouring copies, so all four pieces must blend as one small area rather than four separate edge repairs. Third, there must be no visible seam in a 3x3 repeat, where both straight joins and four-way crossings can be seen together.\n\nAn ordinary photograph often fails on brightness before it fails on pattern. One side of a stone slab or cloth scan may be darker because of lighting, and a hard join then shows as a dark stripe even when the surface pattern appears similar. A repair therefore has to reconcile both edge position and edge brightness while leaving the middle of the picture alone."
+    },
+    {
+      "id": "tool-steps",
+      "title": "Make the repair with the tool controls",
+      "body": "Work through these steps on the embedded tool. Change one setting at a time and look at the repeat after each change; that makes it clear which adjustment helped and which one only softened detail."
+    },
+    {
+      "id": "editable-worked-example",
+      "title": "Editable worked example: stone sample to checked tile",
+      "body": "This walkthrough uses the built-in stone sample and leaves every decision editable in the tool. Its settings are starting points, not fixed recipes; copy the process on your own image and adjust where the preview disagrees. For another extended walkthrough, see the [seamless texture guide](/guide/)."
+    },
+    {
+      "id": "check-before-export",
+      "title": "Check the repeat before you export",
+      "body": "A single tile at 1x hides the problem you are trying to solve. Inspect the repair in context, then deliberately make the inspection harder by zooming in.",
+      "items": [
+        {
+          "title": "Move through 1x, 3x3 and 5x5",
+          "body": "At 1x, check that the central detail is still desirable. At 3x3, look for a complete grid rather than judging only the nearest join. At 5x5, look for a rhythm of similar patches, mirrored shapes or repeating stains that becomes noticeable when many copies are visible. A technically continuous border can still produce an unattractive repeat."
+        },
+        {
+          "title": "Switch on boundary guides",
+          "body": "Boundary guides show where one tile ends and the next begins. Use them to separate two different problems: a line that follows a guide is a join you still need to repair, while a line inside a cell belongs to the source image and will repeat as content."
+        },
+        {
+          "title": "Zoom into the corner pixels",
+          "body": "Corners are where two successful-looking edge blends can still meet badly. Zoom into a crossing with the guides on and look for a dark cross, a bright square or a small twist in the pattern. Step back to normal zoom afterwards so you do not widen the seam to fix something only visible at extreme magnification."
+        },
+        {
+          "title": "Compare with the original at the same zoom",
+          "body": "Flip to the original comparison and back without moving the view. Your attention should go to the repaired outer band, not to a general change in sharpness, colour or contrast across the whole tile."
+        }
+      ]
+    },
+    {
+      "id": "export-verification",
+      "title": "Export one true tile and read its verification",
+      "body": "Export the single tile as PNG, not the larger preview you have been inspecting. The output is written at the source resolution, and the tool reports that real output size beside the verification result. It then reads the exported file back and compares its opposite edges and corners. That post-export check matters because it examines the file you will place in Blender, Unity, Unreal or another material workflow, rather than only checking the canvas state before encoding.\n\nA passing verification is evidence about the pixel edges and dimensions, not a promise that every eye will find the surface artistically unrepeatable. Busy features can still repeat in a way that suits a small material swatch but not a large wall. Keep the file’s own check and your visual repeat check as separate jobs, and use both. Processing is local in the browser: nothing is uploaded, there is no sign-up, and the tool is free.",
+      "items": [
+        {
+          "title": "If verification reports a mismatch",
+          "body": "Do not hide the message by exporting again with identical settings. Return to the repeat preview, inspect the named kind of boundary problem with guides and corner zoom, adjust the seam width or mode, and export a fresh tile for a new check."
+        },
+        {
+          "title": "If the dimensions are not what you expected",
+          "body": "Check the source you loaded before changing the export. The tool’s job is to repair the image at its existing dimensions, not to deliver a larger texture by stretching it or a smaller texture by downsampling it."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Examples: photographed stone, scanned fabric and two ways to repair",
+      "body": "Take a photograph of a stone slab lit from one side. Offset and blend moves the lit left border next to the darker right border inside the tile, where the blend can average them gradually. On rough stone, a moderately wide seam often disappears into the natural mottling, and the 3x3 view reads as continuous rock. The cost is a worked-on patch: if a fossil, crack or pale mineral band passes through that patch, it may bend or lose contrast. That is why the original comparison matters as much as the clean border.\n\nScanned fabric behaves differently because its weave gives the eye a ruler. On plain cotton or linen, offset and blend can work with a narrow seam so the crossing is mixed over fewer threads and the weave stays straight. On denim, tweed or a coarse weave with a regular diagonal, a wide blend creates a visibly soft band even when no dark seam remains. A brightness mismatch along the scan may still need enough width to disappear, so judge the result by thread alignment and softness together.\n\nMirror mode’s repeat-by-reflection suits a different case. Imagine a foliage photograph full of overlapping leaves, or cloth with small irregular creases and no long straight weave. Opposite sides do not need to continue the same leaf stem or fold direction, because the reflected neighbour meets the edge symmetrically. The eye sees dense organic detail instead of a translated edge. The trade-off is symmetry: a distinctive leaf pair, fold or colour patch can appear on both sides of a boundary, and repeated reflections may form a kaleidoscopic rhythm at 5x5. Mirror mode is therefore a strong answer to busy chaos, not a universal upgrade over blending.\n\nYou can test both behaviours without owning a suitable photograph. The two built-in samples, stone and fabric, are original procedural swatches available through Try a sample. Use stone to compare a narrow blend, a wider blend and the resulting soft patch. Use fabric to watch how quickly a wide seam interferes with directional structure. Because both run through the same controls and export path, you can practise reading 1x/3x3/5x5, boundary guides, corner zoom and export verification before entrusting them with a client scan."
+    },
+    {
+      "id": "common-mistakes",
+      "title": "Common mistakes that make a good repair fail",
+      "body": "These errors happen after the difficult processing is already done. Each has a simple prevention, and none requires a second application.",
+      "items": [
+        {
+          "title": "Exporting the tiled preview grid",
+          "body": "A preview grid already contains many tiles. Putting that larger picture into a material slot and repeating it makes its outer borders meet again, reintroducing seams and multiplying the scale of the pattern. Export the single tile from the tool, then build a grid inside your 3D software or material editor if you want to inspect the placement there."
+        },
+        {
+          "title": "Leaving black fringes around cut-out alpha",
+          "body": "A cut-out leaf, grille or decal may look clean over a light canvas while hiding dark colour in transparent pixels. When transparency is mixed or filtered carelessly, that hidden colour appears as a dark rim. Keep alpha handling on, inspect the cut-out over both dark and light surroundings where your workflow allows it, and check the edge pixels before export rather than only looking at the centre of the object."
+        },
+        {
+          "title": "Choosing a seam width so wide the interior blurs",
+          "body": "A wider blend covers more of the join, but it also averages more neighbouring detail. If the whole tile looks waxy, stone pores become clouds or fabric threads disappear, the seam width is no longer solving only an edge problem. Reduce it, compare mirror mode for irregular detail, or choose a source with less extreme lighting across its borders."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Know the boundaries of the result",
+      "body": "The tool repairs an existing image deterministically; it does not generate a new surface from a prompt. It returns the colour tile you supplied, with its transparency handled as described above, rather than deriving normal, roughness or height maps. It is intended for photographic surfaces and scans, not for designing a printed pattern from a small repeating motif. Memory and responsiveness are bounded by the device running the browser, so a very large scan that stalls is better attempted as a smaller crop or on a desktop with fewer demanding tabs open. None of those limits prevents you from testing the method on a modest source first."
+    },
+    {
+      "id": "finish-in-the-tool",
+      "title": "Take the repair back to the working tool",
+      "body": "You now have the complete loop: make opposite borders meet, handle the four-way corner, judge the repeat rather than the single tile, and confirm the written PNG. The fastest way to learn the settings for your surface is to try one pass and edit from its preview.\n\n[Make image seamless](/#tool)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a mirrored tile look obviously repeated?",
+      "answer": "Sometimes. Mirror mode makes neighbouring borders match by reflection, so the straight join can disappear while pairs of features or symmetrical shapes become the new tell. It is less obvious on irregular, busy detail such as leaves or creases than on a photograph with one distinctive landmark. Check it at 5x5 and step back: if your eye finds the same reflected cluster repeatedly, a narrower offset blend, a crop or a different source will usually give a more natural repeat."
+    },
+    {
+      "question": "What source resolution should I start from?",
+      "answer": "Start from the largest clean source you can use, before any enlargement. A crisp original gives the blend real surface detail to preserve and gives you room to crop away distracting objects. Upscaling a small image first only makes larger pixels for the tool to blend and does not add real texture information. Match the source’s scale and pixel density to the size at which the material will be viewed in your project, and avoid a photograph that is severely out of focus or compressed before you begin."
+    },
+    {
+      "question": "How is transparency treated?",
+      "answer": "Keep alpha channel handling enabled and the alpha channel is carried through the repair rather than flattened onto a background colour. The exported PNG keeps the source’s transparency. That is useful for cut-out surfaces such as foliage cards or grilles, but you should still inspect semi-transparent edge pixels, because dark or light colour stored beside transparency can become visible as a fringe when the edge is mixed or viewed over another background."
+    },
+    {
+      "question": "Is the tool free, and does it keep my images local?",
+      "answer": "Yes. It is free to use without a sign-up, and processing runs locally in your browser rather than uploading the image for server-side work. There is no account workflow to complete before exporting. You can use the same controls on repeated passes and export again from your original without spending credits or removing a watermark."
+    }
+  ]
+}

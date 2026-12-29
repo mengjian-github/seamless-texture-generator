@@ -182,6 +182,17 @@
       "copyContractRef": "copy:f376ff997f3bf5fe8b7351672a5c7dbb38b412c307c6e2b93fd3def0e4d26fdd",
       "verdict": "not_applicable",
       "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/make-image-seamless/",
+      "contentKey": "make-image-seamless",
+      "role": "tool_variant",
+      "title": "How to Make an Image Seamless — Free Browser Tool",
+      "description": "How to make an image seamless in a free browser tool: offset and blend the edges, fix corners and alpha, preview a 3x3 repeat, and export one seamless PNG.",
+      "index": true,
+      "navLabel": "Make Image Seamless",
+      "lastModified": "2026-12-29",
+      "canonical": "/make-image-seamless/"
     }
   ],
   "nav": [
@@ -192,6 +203,10 @@
     {
       "label": "Guide",
       "href": "/guide/"
+    },
+    {
+      "label": "Make Image Seamless",
+      "href": "/make-image-seamless/"
     }
   ],
   "navGroups": [],
@@ -1098,6 +1113,8 @@
   "footerNote": "Seamless Texture Generator is an independent free tool with no accounts and no uploads. Images are processed in your browser; the edge check reports measured numbers, not a promise that every texture tiles perfectly.",
   "analyticsTags": {
     "ga4": "G-MBK66DMKMP",
+    "clarity": "100e9lce9c9",
+    "gtm": "GTM-WGMLC2MV",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "seamlesstexturegenerator.net"
