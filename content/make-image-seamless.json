@@ -108,7 +108,7 @@
     },
     {
       "question": "Is the tool free, and does it keep my images local?",
-      "answer": "Yes. It is free to use without a sign-up, and processing runs locally in your browser rather than uploading the image for server-side work. There is no account workflow to complete before exporting. You can use the same controls on repeated passes and export again from your original without spending credits or removing a watermark."
+      "answer": "Yes. It is free to use without a sign-up, and nothing is uploaded: every pixel is processed in your own browser on your device. There is no account workflow to complete before exporting. You can use the same controls on repeated passes and export again from your original without spending credits or removing a watermark."
     }
   ]
 }
