@@ -26,6 +26,15 @@ export default function ContactPage({
   const strings = uiStringsFor(config.language || "en");
   const sections = ((content as unknown as { sections?: Section[] }).sections ?? []) as Section[];
   const heroText = (content as unknown as { heroText?: string }).heroText ?? "";
+  const dateModified = (content as unknown as { dateModified?: string }).dateModified ?? "";
+  const updatedLabel = dateModified
+    ? new Date(`${dateModified}T00:00:00Z`).toLocaleDateString("en-GB", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        timeZone: "UTC",
+      })
+    : "";
 
   return (
     <>
@@ -38,6 +47,12 @@ export default function ContactPage({
           <div className="wrap">
             <h1>{content.h1}</h1>
             {heroText ? <div className="doc-lede">{richParagraphs(heroText)}</div> : null}
+            {updatedLabel && dateModified ? (
+              <p className="doc-updated">
+                Last updated:{" "}
+                <time dateTime={dateModified}>{updatedLabel}</time>
+              </p>
+            ) : null}
           </div>
         </section>
 

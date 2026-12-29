@@ -2,6 +2,7 @@
   "title": "Seamless Texture Generator — Contact Support",
   "description": "Report a wrong export, a missing feature or a privacy request for Seamless Texture Generator. Write through the form and include your input and expected result.",
   "h1": "Contact Seamless Texture Generator support",
+  "dateModified": "2026-12-28",
   "heroText": "Use the form on this page to reach Seamless Texture Generator. It is the one place a message reaches the person who runs this site, because the tool itself runs in your browser and never contacts a server.",
   "ctas": [],
   "sections": [
@@ -83,6 +84,7 @@
       "name": "Seamless Texture Generator"
     },
     "mainEntityOfPage": "https://seamlesstexturegenerator.net/contact/",
-    "inLanguage": "en"
+    "inLanguage": "en",
+    "dateModified": "2026-12-28"
   }
 }
