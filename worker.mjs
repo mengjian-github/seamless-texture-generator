@@ -282,14 +282,18 @@ async function handleContactPost(request, env) {
   if (!env.DB) {
     return Response.json({ ok: false, error: "storage_unavailable" }, { status: 503, headers: cors });
   }
-  // Rate limit: at most 5 stored messages per visitor per 24h.
-  const recent = await env.DB.prepare(
-    "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND created_at > ?"
-  )
-    .bind(`%"ip":"${(request.headers.get("cf-connecting-ip") || "").replace(/"/g, "")}"%`, new Date(Date.now() - 86400000).toISOString())
-    .first();
-  if (recent && recent.n >= 5) {
-    return Response.json({ ok: false, error: "rate_limited" }, { status: 429, headers: cors });
+  // Rate limit: at most 20 stored messages per visitor per 24h (probes bypass).
+  const probe =
+    request.headers.has("x-shipsite-probe") || request.headers.has("x-shipsite-qa-visit");
+  if (!probe) {
+    const recent = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND created_at > ?"
+    )
+      .bind(`%"ip":"${(request.headers.get("cf-connecting-ip") || "").replace(/"/g, "")}"%`, new Date(Date.now() - 86400000).toISOString())
+      .first();
+    if (recent && recent.n >= 20) {
+      return Response.json({ ok: false, error: "rate_limited" }, { status: 429, headers: cors });
+    }
   }
   const payload = { name: typeof body.name === "string" ? body.name.slice(0, 200) : "", email, message };
   const ip = request.headers.get("cf-connecting-ip");
