@@ -1111,6 +1111,8 @@
     }
   ],
   "footerNote": "Seamless Texture Generator is an independent free tool with no accounts and no uploads. Images are processed in your browser; the edge check reports measured numbers, not a promise that every texture tiles perfectly.",
+  "contactEmail": "hello@seamlesstexturegenerator.net",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-MBK66DMKMP",
     "clarity": "100e9lce9c9",

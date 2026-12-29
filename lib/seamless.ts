@@ -31,10 +31,9 @@ export function clampSeamWidth(width: number, seamPct: number): number {
 
 /**
  * Offset both axes by half the image (the classic wrap shift), then cross-fade
- * the shifted copy with the original across a band centred on each seam. The
- * image borders stay untouched, so opposite borders are exactly adjacent pixels
- * of the original and the tile is seamless by construction; the band hides the
- * cross the shift reveals in the middle.
+ * each shifted axis back into its original position within the corresponding
+ * seam band. Opposite borders retain their original adjacency along the wrap
+ * direction, with the same perpendicular blend applied to both borders.
  */
 export function makeSeamless(src: ImageData, mode: SeamMode, seamPct: number): SeamResult {
   const { width: w, height: h, data } = src;
@@ -60,33 +59,51 @@ export function makeSeamless(src: ImageData, mode: SeamMode, seamPct: number): S
   }
   // Wrapped copy: W(x,y) = original((x + w/2) % w, (y + h/2) % h)
   const sw = clampSeamWidth(Math.min(w, h), seamPct);
-  const halfBand = sw / 2;
-  const cx = w / 2;
-  const cy = h / 2;
+  // The wrap point lies between two pixels, including on odd-sized images.
+  // Restore each coordinate independently so a horizontal seam is blended
+  // across the whole row, even where there is no vertical seam, and vice versa.
+  const band = (size: number) => {
+    const weights = new Float64Array(size);
+    const seam = size - (size >> 1);
+    const radius = Math.max(1, (sw - 1) / 2);
+    for (let pos = 1; pos < size - 1; pos++) {
+      const distance = Math.max(pos - seam, seam - 1 - pos);
+      const t = Math.max(0, 1 - distance / radius);
+      weights[pos] = t * t * (3 - 2 * t);
+    }
+    return weights;
+  };
+  const blendX = band(w);
+  const blendY = band(h);
   for (let y = 0; y < h; y++) {
     const wy = (y + (h >> 1)) % h;
-    // Vertical band alpha: 1 on the horizontal seam, falling to 0 at its edges.
-    let ay = 0;
-    const dy = Math.abs(y + 0.5 - cy);
-    if (dy < halfBand) ay = 0.5 - dy / sw > 0 ? 1 - dy / halfBand : 0;
+    const ay = blendY[y];
     for (let x = 0; x < w; x++) {
       const wx = (x + (w >> 1)) % w;
-      let ax = 0;
-      const dx = Math.abs(x + 0.5 - cx);
-      if (dx < halfBand) ax = 1 - dx / halfBand;
-      const a = ax * ay;
+      const ax = blendX[x];
       const i = (wy * w + wx) * 4;
       const o = (y * w + x) * 4;
-      if (a === 0) {
+      if (ax === 0 && ay === 0) {
         out[o] = data[i];
         out[o + 1] = data[i + 1];
         out[o + 2] = data[i + 2];
         out[o + 3] = data[i + 3];
-      } else {
-        out[o] = data[i] * (1 - a) + data[o] * a;
-        out[o + 1] = data[i + 1] * (1 - a) + data[o + 1] * a;
-        out[o + 2] = data[i + 2] * (1 - a) + data[o + 2] * a;
-        out[o + 3] = data[i + 3] * (1 - a) + data[o + 3] * a;
+        continue;
+      }
+      const j = (wy * w + x) * 4;
+      const k = (y * w + wx) * 4;
+      // Premultiply before interpolation to keep invisible colours out of the blend.
+      const a = (1 - ax) * (1 - ay) * data[i + 3];
+      const b = ax * (1 - ay) * data[j + 3];
+      const c = (1 - ax) * ay * data[k + 3];
+      const e = ax * ay * data[o + 3];
+      const alpha = a + b + c + e;
+      out[o + 3] = alpha;
+      if (out[o + 3] !== 0) {
+        for (let ch = 0; ch < 3; ch++) {
+          out[o + ch] = (a * data[i + ch] + b * data[j + ch] +
+            c * data[k + ch] + e * data[o + ch]) / alpha;
+        }
       }
     }
   }
