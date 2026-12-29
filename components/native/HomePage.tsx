@@ -49,6 +49,39 @@ function SectionFigure({ id }: { id: string }) {
       </figure>
     );
   }
+  if (id === "worked_example") {
+    const stepTiles: Array<[string, string, string]> = [
+      ["1", "Load", "drop photo"],
+      ["2", "Offset blend", "shift half"],
+      ["3", "Seam width", "raise slowly"],
+      ["4", "3x3 check", "joins read"],
+      ["5", "Guides", "lines on"],
+      ["6", "Corner zoom", "pixel joins"],
+      ["7", "Export", "verify PNG"],
+    ];
+    return (
+      <figure className="section-figure">
+        <svg viewBox="0 0 560 190" role="img" aria-label="Diagram of the seven steps of the worked example: load, offset blend, seam width, 3x3 check, guides, corner zoom, export">
+          <rect x="0" y="0" width="560" height="190" fill="none" />
+          {stepTiles.map(([n, label, sub], i) => {
+            const x = 16 + i * 76;
+            const y = 40;
+            return (
+              <g key={n} transform={`translate(${x},${y})`}>
+                <rect x="0" y="0" width="64" height="86" rx="6" fill={i % 2 === 0 ? "#e7ede9" : "#f6f8f6"} stroke={i === 6 ? "#0d6b54" : "#9aa8a1"} strokeWidth={i === 6 ? 2 : 1} />
+                <text x="32" y="24" textAnchor="middle" fontSize="14" fontWeight="600" fill="#0d6b54">{n}</text>
+                <text x="32" y="46" textAnchor="middle" fontSize="10" fontWeight="600" fill="#3c4642">{label}</text>
+                <text x="32" y="62" textAnchor="middle" fontSize="8.5" fill="#3c4642">{sub.length > 14 ? sub.slice(0, 13) + "…" : sub}</text>
+              </g>
+            );
+          })}
+          <line x1="48" y1="130" x2="512" y2="130" stroke="#0d6b54" strokeWidth="2.5" />
+          <text x="280" y="160" textAnchor="middle" fontSize="12" fill="#3c4642">load → offset → seam width → check → guides → zoom → export</text>
+        </svg>
+        <figcaption>The worked example follows these seven steps from photo to verified seamless PNG.</figcaption>
+      </figure>
+    );
+  }
   if (id === "after_export") {
     return (
       <figure className="section-figure">
@@ -220,6 +253,7 @@ export default function HomePage({
                   <h2>{renderInline(section.title)}</h2>
                   {section.body ? <div className="section-body">{richParagraphs(section.body)}</div> : null}
                 </div>
+                {section.id ? <SectionFigure id={section.id} /> : null}
                 {section.items?.length ? (
                   <ul className={section.items.length % 2 === 1 ? "item-grid odd" : "item-grid"}>
                     {section.items.map((item, i) => (
@@ -241,7 +275,6 @@ export default function HomePage({
                   </ol>
                 ) : null}
                 {section.table ? <CopyTableBlock table={section.table} /> : null}
-                {section.id ? <SectionFigure id={section.id} /> : null}
               </div>
             </section>
           );

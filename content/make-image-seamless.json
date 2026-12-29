@@ -61,7 +61,25 @@
     {
       "id": "examples",
       "title": "Examples: photographed stone, scanned fabric and two ways to repair",
-      "body": "Take a photograph of a stone slab lit from one side. Offset and blend moves the lit left border next to the darker right border inside the tile, where the blend can average them gradually. On rough stone, a moderately wide seam often disappears into the natural mottling, and the 3x3 view reads as continuous rock. The cost is a worked-on patch: if a fossil, crack or pale mineral band passes through that patch, it may bend or lose contrast. That is why the original comparison matters as much as the clean border.\n\nScanned fabric behaves differently because its weave gives the eye a ruler. On plain cotton or linen, offset and blend can work with a narrow seam so the crossing is mixed over fewer threads and the weave stays straight. On denim, tweed or a coarse weave with a regular diagonal, a wide blend creates a visibly soft band even when no dark seam remains. A brightness mismatch along the scan may still need enough width to disappear, so judge the result by thread alignment and softness together.\n\nMirror mode’s repeat-by-reflection suits a different case. Imagine a foliage photograph full of overlapping leaves, or cloth with small irregular creases and no long straight weave. Opposite sides do not need to continue the same leaf stem or fold direction, because the reflected neighbour meets the edge symmetrically. The eye sees dense organic detail instead of a translated edge. The trade-off is symmetry: a distinctive leaf pair, fold or colour patch can appear on both sides of a boundary, and repeated reflections may form a kaleidoscopic rhythm at 5x5. Mirror mode is therefore a strong answer to busy chaos, not a universal upgrade over blending.\n\nYou can test both behaviours without owning a suitable photograph. The two built-in samples, stone and fabric, are original procedural swatches available through Try a sample. Use stone to compare a narrow blend, a wider blend and the resulting soft patch. Use fabric to watch how quickly a wide seam interferes with directional structure. Because both run through the same controls and export path, you can practise reading 1x/3x3/5x5, boundary guides, corner zoom and export verification before entrusting them with a client scan."
+      "body": "Four real situations show how the two repair modes differ, and where each one earns its keep.",
+      "items": [
+        {
+          "title": "Photographed stone: offset and blend",
+          "body": "Take a photograph of a stone slab lit from one side. Offset and blend moves the lit left border next to the darker right border inside the tile, where the blend can average them gradually. On rough stone, a moderately wide seam often disappears into the natural mottling, and the 3x3 view reads as continuous rock. The cost is a worked-on patch: if a fossil, crack or pale mineral band passes through that patch, it may bend or lose contrast. That is why the original comparison matters as much as the clean border."
+        },
+        {
+          "title": "Scanned fabric: the weave as a ruler",
+          "body": "Scanned fabric behaves differently because its weave gives the eye a ruler. On plain cotton or linen, offset and blend can work with a narrow seam so the crossing is mixed over fewer threads and the weave stays straight. On denim, tweed or a coarse weave with a regular diagonal, a wide blend creates a visibly soft band even when no dark seam remains. A brightness mismatch along the scan may still need enough width to disappear, so judge the result by thread alignment and softness together."
+        },
+        {
+          "title": "Mirror mode: busy chaos, not a universal upgrade",
+          "body": "Mirror mode’s repeat-by-reflection suits a different case. Imagine a foliage photograph full of overlapping leaves, or cloth with small irregular creases and no long straight weave. Opposite sides do not need to continue the same leaf stem or fold direction, because the reflected neighbour meets the edge symmetrically. The eye sees dense organic detail instead of a translated edge. The trade-off is symmetry: a distinctive leaf pair, fold or colour patch can appear on both sides of a boundary, and repeated reflections may form a kaleidoscopic rhythm at 5x5. Mirror mode is therefore a strong answer to busy chaos, not a universal upgrade over blending."
+        },
+        {
+          "title": "Try both on the built-in samples",
+          "body": "You can test both behaviours without owning a suitable photograph. The two built-in samples, stone and fabric, are original procedural swatches available through Try a sample. Use stone to compare a narrow blend, a wider blend and the resulting soft patch. Use fabric to watch how quickly a wide seam interferes with directional structure. Because both run through the same controls and export path, you can practise reading 1x/3x3/5x5, boundary guides, corner zoom and export verification before entrusting them with a client scan."
+        }
+      ]
     },
     {
       "id": "common-mistakes",
