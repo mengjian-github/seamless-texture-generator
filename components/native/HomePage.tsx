@@ -125,7 +125,7 @@ export default function HomePage({
                 <h2>{renderInline(closing.title)}</h2>
                 {richParagraphs(closing.body)}
                 <a className="btn btn-primary" href="#tool">
-              {strings.tool.make}
+              {strings.tool.dropTitle}
             </a>
               </div>
             </section>

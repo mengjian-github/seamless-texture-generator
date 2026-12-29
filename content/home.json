@@ -14,56 +14,26 @@
     {
       "id": "tool-support",
       "title": "Check the tile before you export",
-      "body": "A seam you cannot see at 1x shows up the moment the texture repeats, so the tool lets you inspect the repeat and the edge numbers before you commit a file.",
+      "body": "A seam you cannot see at 1x shows up the moment the texture repeats, so check the repeat and the readout before you export.",
       "items": [
         {
-          "title": "1x, 3x3 and 5x5 repeat preview",
-          "body": "Tile the result on screen at 1x, 3x3 or 5x5 and look for a visible grid. A real repeat shows the seam immediately, which is the proof that matters more than a promise in the interface."
+          "title": "Repeat preview at 1x, 3x3 and 5x5",
+          "body": "Tile the result on screen with boundary guides and zoom to the corners — a real repeat shows the seam immediately."
         },
         {
-          "title": "Boundary guides and corner pixels",
-          "body": "Turn on boundary guides to see exactly where one tile ends and the next begins, and zoom to inspect the corner pixels, the join most seam repair gets wrong."
+          "title": "Offset-blend, or mirror mode",
+          "body": "Offset and blend suits photographed and scanned surfaces; mirror mode suits fabric, foliage and terrain."
         },
         {
-          "title": "Offset and blend, or mirror mode",
-          "body": "Offset and blend handles a photographed or scanned surface. Mirror mode flips the tile so it repeats by reflection, which suits fabric, foliage and terrain where an exact match is hard to reach."
-        },
-        {
-          "title": "Rows you can read at a glance",
-          "body": "The readout reports the true output size beside the detected seam, so nothing is resized behind your back and the numbers you copy into a material file are the numbers in the file."
-        },
-        {
-          "title": "Drop a file or pick the samples",
-          "body": "Drag and drop a PNG, JPEG or WebP straight onto the canvas, or pick it from a file dialog. Two original procedural swatches, a stone and a fabric, load with one click so you can walk the whole path before your own file goes in."
-        },
-        {
-          "title": "Reset clears the page",
-          "body": "Reset drops the loaded image, the processed result and the downloaded tile together, so a stale file cannot be exported by mistake. If an input turns out to be broken or unreadable, the page says so and the previous result is cleared too."
+          "title": "Numbers you can copy",
+          "body": "The readout reports the true output size beside the detected seam, so nothing is resized behind your back."
         }
       ]
     },
     {
       "id": "how-offset-blend",
       "title": "How the seam disappears",
-      "body": "Seam repair has two honest options, and the tool shows you both rather than guessing: offset and blend the edge in both axes, or reflect the tile in mirror mode.",
-      "steps": [
-        {
-          "title": "1. Offset both axes",
-          "body": "The image shifts by half its width and half its height, which pushes the old left and right edges to the middle of the picture and the old top and bottom edges to the centre line. Any mismatch in the original now sits in plain sight instead of hiding at the border."
-        },
-        {
-          "title": "2. Blend across the seam",
-          "body": "Edge blending feathers the new middle line, and the seam width sets how many pixels either side of that line are mixed. A wider blend hides a rough join on noisy stone or bark; a narrow blend keeps fine detail crisp on fabric and brushed metal."
-        },
-        {
-          "title": "3. Keep the corners honest",
-          "body": "The corners blend from all four neighbouring tile edges at once, so the join does not break there, and the mix is eased rather than cut hard, which is what keeps a dark line or black fringe from forming where two differently lit edges meet."
-        },
-        {
-          "title": "4. Finish, then repeat",
-          "body": "Send the result to the repeat preview at 3x3 or 5x5, switch on boundary guides, and zoom in. If a pattern still reads at the join, go back and increase the seam width before you export."
-        }
-      ]
+      "body": "Seam repair has two honest options: offset the image along both axes and blend across the join, or reflect the tile in mirror mode. The [step-by-step method](/make-image-seamless/) and the [worked example on the stone sample](/guide/) show each stage in detail."
     },
     {
       "id": "full-guide",
