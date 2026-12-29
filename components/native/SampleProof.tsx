@@ -56,11 +56,11 @@ export default function SampleProof({ strings }: { strings: UiStrings }) {
             <div className="proof-figs">
               <div className="proof-fig">
                 <img src={p.before} alt={`${p.label}: ${s.before}`} width={420} height={420} loading="lazy" />
-                <span className="proof-cap">{s.before}</span>
+                <span className="proof-cap">{p.label} — {s.before}</span>
               </div>
               <div className="proof-fig">
                 <img src={p.after} alt={`${p.label}: ${s.after}`} width={420} height={420} loading="lazy" />
-                <span className="proof-cap proof-cap-after">{s.after}</span>
+                <span className="proof-cap proof-cap-after">{p.label} — {s.after}</span>
               </div>
             </div>
             <button type="button" className="btn btn-ghost" data-demo-sample onClick={() => ask(p.kind)}>

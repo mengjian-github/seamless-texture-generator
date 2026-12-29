@@ -2,6 +2,7 @@
   "title": "Seamless Texture Generator — Free, No Sign-Up, No Upload",
   "description": "Make any PNG, JPEG or WebP tile seamlessly in your browser. Free, no sign-up, nothing uploaded. Export one verified seamless PNG at source resolution.",
   "h1": "Seamless Texture Generator",
+  "dateModified": "2026-12-28",
   "heroText": "Drop a photo, scan or render onto the canvas and this free seamless texture generator offsets it along both axes and blends the seams back together, keeping your original resolution. Nothing is uploaded: every pixel is processed on your own device, with no account, no sign-up and no watermark.",
   "ctas": [
     {
@@ -168,7 +169,17 @@
           "title": "7. Reset when finished",
           "body": "Press Reset to clear the sample and the export together, so the next image starts from an empty canvas."
         }
-      ]
+      ],
+      "table": {
+        "caption": "What the 3x3 view shows and the control that fixes it",
+        "columns": ["What the 3x3 view shows", "The control to move"],
+        "rows": [
+          { "cells": ["A faint dark line where the old edges meet", "Seam width — raise it one step at a time"] },
+          { "cells": ["The whole tile gone soft, detail lost", "Seam width — lower it, or switch to mirror mode"] },
+          { "cells": ["A dark or light fringe where alpha meets solid pixels", "Seam width — spread the mix wider, with boundary guides on"] }
+        ],
+        "note": "The stone sample usually needs one or two steps above the default before the join stops reading at 3x3."
+      }
     },
     {
       "id": "after_export",
