@@ -339,7 +339,8 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .field-hint { font-size: 0.85rem; color: var(--text-muted); }
 
 .btn-make { width: 100%; min-height: 48px; font-size: 1rem; }
-.btn-make.is-waiting { opacity: 0.55; }
+.btn-make.is-waiting,
+.btn-make.is-waiting[aria-disabled="true"] { opacity: 0.8; }
 .btn-make.is-waiting:hover { background: var(--accent); color: var(--on-accent); }
 
 .progress { height: 8px; border-radius: 99px; background: var(--well); overflow: hidden; }
@@ -427,8 +428,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .doc-return { padding-block: 0 clamp(40px, 6vw, 64px); }
 
 /* ── contact ── */
-.contact-layout { display: grid; gap: 36px; padding-block: 8px clamp(36px, 5vw, 56px); }
-@media (min-width: 900px) { .contact-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 56px; align-items: start; } }
+.contact-layout { display: grid; gap: 28px; padding-block: 8px clamp(36px, 5vw, 56px); }
 .contact-main { background: var(--surface); border-radius: var(--radius); padding: clamp(20px, 3vw, 30px); }
 .contact-aside { display: grid; gap: 26px; align-content: start; }
 .contact-note h2 { font-size: 1.05rem; margin-bottom: 6px; }
@@ -451,6 +451,20 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .sample-fig img { width: 100%; height: auto; border-radius: 6px; image-rendering: pixelated; background: var(--well); }
 .sample-fig figcaption, .sample-fig .fig-label { font-size: 0.85rem; color: var(--text-muted); }
 .sample-card .btn { justify-self: start; }
+
+/* ── sample proof (rendered by SampleProof below the bench) ── */
+.proof { display: grid; gap: 20px; }
+.proof-grid { display: grid; gap: 20px; }
+@media (min-width: 760px) { .proof-grid { grid-template-columns: 1fr 1fr; } }
+.proof-card { background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 18px; display: grid; gap: 12px; align-content: start; }
+.proof-name { font-weight: 600; font-size: 1.05rem; }
+.proof-figs { display: grid; gap: 10px; }
+@media (min-width: 560px) { .proof-figs { grid-template-columns: 1fr 1fr; } }
+.proof-fig { display: grid; gap: 5px; }
+.proof-fig img { width: 100%; height: auto; border-radius: 6px; image-rendering: pixelated; background: var(--well); }
+.proof-cap { font-size: 0.85rem; color: var(--text-muted); }
+.proof-cap-after { color: var(--accent-ink); font-weight: 600; }
+.proof-card .btn { justify-self: start; }
 
 .zoom-step { display: inline-flex; gap: 4px; }
 .zoom-step .seg.seg-sm { min-width: 40px; }

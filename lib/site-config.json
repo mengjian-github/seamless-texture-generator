@@ -45,6 +45,34 @@
       "lastModified": "2026-12-28"
     },
     {
+      "path": "/guide/",
+      "contentKey": "guide",
+      "title": "Seamless Texture Generator — Texture guide",
+      "description": "The full worked example on the stone sample, the repeat and export examples, what to check when a seam still shows, and the size limits of the Seamless Texture Generator.",
+      "index": true,
+      "canonical": "/guide/",
+      "navLabel": "Guide",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": false,
+      "compositionIdOrTemplateFamily": "route:/guide/",
+      "coverageMode": "standalone",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Seamless Texture Generator — Contact Support",
@@ -160,6 +188,10 @@
     {
       "label": "Texture Generator",
       "href": "/"
+    },
+    {
+      "label": "Guide",
+      "href": "/guide/"
     }
   ],
   "navGroups": [],
