@@ -128,6 +128,18 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
         try {
           const out = makeSeamless(src.data, mode === "mirror" ? "mirror" : "offset_blend", Math.round((seamWidth / Math.min(src.width, src.height)) * 100));
           setResult({ ...out, width: src.width, height: src.height });
+          window.dispatchEvent(new CustomEvent("seamless:sampleresult", {
+            detail: {
+              name: src.name,
+              width: src.width,
+              height: src.height,
+              mode: out.mode,
+              seamWidthPx: out.seamWidthPx,
+              maxHorizontal: out.edge.maxHorizontal,
+              maxVertical: out.edge.maxVertical,
+              maxCorners: out.edge.maxCorner,
+            },
+          }));
           setStage(2);
           setPhase("success");
           track("task_complete", { capability: "seamless-tile" });

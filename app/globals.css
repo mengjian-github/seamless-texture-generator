@@ -429,6 +429,9 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 
 /* ── contact ── */
 .contact-layout { display: grid; gap: 28px; padding-block: 8px clamp(36px, 5vw, 56px); }
+@media (min-width: 900px) {
+  .contact-layout { grid-template-columns: minmax(0, 1fr) 340px; align-items: start; }
+}
 .contact-main { background: var(--surface); border-radius: var(--radius); padding: clamp(20px, 3vw, 30px); }
 .contact-aside { display: grid; gap: 26px; align-content: start; }
 .contact-note h2 { font-size: 1.05rem; margin-bottom: 6px; }
@@ -458,6 +461,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 @media (min-width: 760px) { .proof-grid { grid-template-columns: 1fr 1fr; } }
 .proof-card { background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 18px; display: grid; gap: 12px; align-content: start; }
 .proof-name { font-weight: 600; font-size: 1.05rem; }
+.proof-readout { margin: 0; font-size: 0.92rem; color: var(--ink-soft, inherit); font-variant-numeric: tabular-nums; border-top: 1px dashed var(--line-soft); padding-top: 10px; }
 .proof-figs { display: grid; gap: 10px; }
 @media (min-width: 560px) { .proof-figs { grid-template-columns: 1fr 1fr; } }
 .proof-fig { display: grid; gap: 5px; }

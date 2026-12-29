@@ -104,7 +104,7 @@ export default function GuidePage({
             ) : null}
             <p className="doc-return">
               <a className="btn btn-primary" href="/#tool">
-                {strings.tool.make}
+                {strings.tool.dropTitle}
               </a>
               {homeNav ? (
                 <a href="/" className="doc-return-link">

@@ -84,7 +84,7 @@ export default function ContactPage({
           <div className="wrap closing-inner">
             <span className="stitch" aria-hidden="true" />
             <a className="btn btn-primary" href="/">
-              {strings.tool.make}
+              {strings.tool.dropTitle}
             </a>
           </div>
         </section>
