@@ -419,6 +419,8 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .closing-slim { padding-block: clamp(28px, 4vw, 40px); }
 .closing h2 { color: var(--on-accent); font-size: clamp(1.4rem, 2.6vw, 1.85rem); max-width: 26ch; }
 .closing p { color: var(--on-accent); max-width: 60ch; opacity: 0.92; }
+.closing p a { color: var(--on-accent); text-decoration: underline; }
+.closing p a:hover { color: var(--surface-alt); }
 .closing .btn-primary { background: var(--surface); color: var(--accent-ink); }
 .closing .btn-primary:hover { background: var(--surface-alt); color: var(--accent); }
 
