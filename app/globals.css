@@ -26,6 +26,7 @@
   --radius-figure: 12px;
   --radius-control: 9px;
   --wrap: 1160px;
+  --measure: min(66ch, 42rem);
   --font-site: var(--font-gantari, inherit), "Gantari", "Segoe UI", system-ui, sans-serif;
 }
 
@@ -133,8 +134,8 @@ img, canvas, svg { max-width: 100%; }
 /* ── sections ── */
 .section { padding-block: clamp(40px, 6vw, 64px); }
 .section-head { font-size: clamp(1.35rem, 2.4vw, 1.7rem); margin-bottom: 18px; }
-.lede { color: var(--text-muted); max-width: 50rem; }
-.prose { max-width: 68ch; display: grid; gap: 14px; }
+.lede { color: var(--text-muted); max-width: var(--measure); }
+.prose { max-width: var(--measure); display: grid; gap: 14px; }
 .prose p { line-height: 1.65; }
 
 /* ── the bench (tool) ── */
@@ -209,16 +210,16 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .steps { display: grid; gap: 22px; list-style: none; margin: 22px 0 0; padding: 0; }
 .steps li { display: grid; gap: 6px; align-content: start; }
 .steps h3 { font-size: 1.05rem; }
-.steps p, .steps p a { color: var(--text-muted); max-width: 78ch; }
+.steps p, .steps p a { color: var(--text-muted); max-width: var(--measure); }
 
 .spec-table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: var(--radius-figure); overflow: hidden; }
 .spec-table th, .spec-table td { text-align: left; padding: 13px 16px; vertical-align: top; }
 .spec-table thead th { border-bottom: 2px solid var(--text); font-weight: 600; font-size: 0.95rem; }
 .spec-table tbody tr:nth-child(even) { background: var(--surface-alt); }
 .table-scroll { overflow-x: auto; border-radius: var(--radius-figure); }
-.table-note { font-size: 0.85rem; color: var(--text-muted); margin-top: 10px; max-width: 50rem; }
+.table-note { font-size: 0.85rem; color: var(--text-muted); margin-top: 10px; max-width: var(--measure); }
 
-.faq-list { display: grid; gap: 4px; max-width: 50rem; }
+.faq-list { display: grid; gap: 4px; max-width: var(--measure); }
 .faq-list details { border-top: 0; padding: 6px 0; }
 .faq-list summary {
   cursor: pointer; font-weight: 600; padding: 12px 0; min-height: 44px; display: flex; align-items: center; gap: 10px;
@@ -227,7 +228,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .faq-list summary::-webkit-details-marker { display: none; }
 .faq-list summary::before { content: "+"; color: var(--accent); font-weight: 600; width: 1.1em; }
 .faq-list details[open] summary::before { content: "−"; }
-.faq-list details p { color: var(--text-muted); padding: 0 0 10px 1.1em; max-width: 50rem; }
+.faq-list details p { color: var(--text-muted); padding: 0 0 10px 1.1em; max-width: var(--measure); }
 
 .figure { margin: 0; }
 .figure canvas, .figure img { border-radius: var(--radius-figure); display: block; width: 100%; height: auto; }
@@ -251,7 +252,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .doc-hero { padding-block: clamp(36px, 5vw, 56px) 8px; }
 .doc-hero h1 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); max-width: 26ch; }
 .doc-hero .lede { margin-top: 14px; }
-.doc-body { padding-block: clamp(24px, 4vw, 40px); display: grid; gap: 40px; max-width: 50rem; }
+.doc-body { padding-block: clamp(24px, 4vw, 40px); display: grid; gap: 40px; max-width: var(--measure); }
 .doc-body h2 { font-size: clamp(1.2rem, 2.2vw, 1.45rem); margin-bottom: 12px; }
 .doc-body h3 { font-size: 1.05rem; margin-bottom: 5px; }
 .doc-body p { color: var(--text-muted); line-height: 1.65; }
@@ -400,19 +401,19 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .line-list li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 10px; height: 2px; background: var(--accent); }
 .step { border-top: 2px solid var(--accent); padding-top: 10px; }
 .item-card h3, .item-grid h3 { font-size: 1.05rem; }
-.item-card p, .item-list p { color: var(--text-muted); max-width: min(78ch, 50rem); }
+.item-card p, .item-list p { color: var(--text-muted); max-width: var(--measure); }
 .ss-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .ss-scroll table { border-collapse: collapse; }
 .ss-scroll th { min-width: 11rem; text-align: left; }
 .steps { margin: 22px 0 0; padding: 0; display: grid; gap: 18px; list-style: none; counter-reset: step; }
-.step { display: grid; gap: 6px; align-content: start; max-width: min(78ch, 50rem); }
+.step { display: grid; gap: 6px; align-content: start; max-width: var(--measure); }
 .step h3 { font-size: 1.05rem; }
-.section-body p, .lede-col p { max-width: min(78ch, 50rem); }
+.section-body p, .lede-col p { max-width: var(--measure); }
 .section-figure { margin: 26px auto 0; max-width: 620px; display: grid; gap: 8px; justify-items: center; }
 .section-figure svg { width: 100%; height: auto; display: block; }
 .section-figure figcaption { font-size: 0.85rem; color: var(--text-muted); text-align: center; max-width: 60ch; }
 .faq-item { border-top: 0; padding: 4px 0; }
-.faq-answer { color: var(--text-muted); padding: 0 0 10px 1.6em; max-width: 50rem; }
+.faq-answer { color: var(--text-muted); padding: 0 0 10px 1.6em; max-width: var(--measure); }
 
 .closing { background: var(--accent); color: var(--on-accent); padding-block: clamp(36px, 5vw, 56px); }
 .closing-inner { display: grid; gap: 16px; justify-items: start; }
@@ -437,7 +438,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .doc-toc { display: grid; gap: 6px; align-content: start; font-size: 0.95rem; }
 .doc-toc a { text-decoration: none; color: var(--text-muted); padding: 6px 0; min-height: 32px; display: block; }
 .doc-toc a:hover { color: var(--accent-ink); }
-.doc-article { display: grid; gap: 28px; max-width: 68ch; }
+.doc-article { display: grid; gap: 28px; max-width: var(--measure); }
 .doc-card { background: var(--surface); border-radius: var(--radius); padding: 22px; display: grid; gap: 10px; align-content: start; }
 .doc-cards { display: grid; gap: 18px; }
 @media (min-width: 780px) { .doc-cards { grid-template-columns: 1fr 1fr; } }
