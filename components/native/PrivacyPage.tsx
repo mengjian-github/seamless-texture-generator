@@ -11,6 +11,8 @@ type Section = {
   table?: CopyTable;
 };
 
+type FaqEntry = { question?: string; q?: string; answer?: string; a?: string };
+
 export default function PrivacyPage({
   route,
   content,
@@ -21,6 +23,7 @@ export default function PrivacyPage({
   config: SiteConfig;
 }) {
   const sections = ((content as unknown as { sections?: Section[] }).sections ?? []) as Section[];
+  const faq = ((content as unknown as { faq?: FaqEntry[] }).faq ?? []) as FaqEntry[];
   const heroText = (content as unknown as { heroText?: string }).heroText ?? "";
   const homeNav = (config.nav ?? []).find((n) => n.href === "/");
 
@@ -48,6 +51,11 @@ export default function PrivacyPage({
                   </li>
                 ) : null,
               )}
+              {faq.length ? (
+                <li>
+                  <a href="#faq">Frequently asked questions</a>
+                </li>
+              ) : null}
             </ol>
           </nav>
           <article className="prose doc-body">
@@ -68,6 +76,19 @@ export default function PrivacyPage({
                 {section.table ? <CopyTableBlock table={section.table} /> : null}
               </section>
             ))}
+            {faq.length ? (
+              <section id="faq" className="doc-item">
+                <h2>Frequently asked questions</h2>
+                <div className="faq-list">
+                  {faq.map((entry, i) => (
+                    <div key={i} className="faq-item faq-item-open">
+                      <h3>{renderInline(entry.question ?? entry.q)}</h3>
+                      <div className="faq-answer">{richParagraphs(entry.answer ?? entry.a)}</div>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            ) : null}
             {homeNav ? (
               <p className="doc-return">
                 <a href="/">{homeNav.label}</a>

@@ -44,7 +44,8 @@ export default function SampleProof({ strings }: { strings: UiStrings }) {
     { kind: "twill", label: s.twill, before: "/samples/twill-before.png", after: "/samples/twill-after.png" },
   ];
   return (
-    <section className="proof wrap" aria-labelledby="proof-title" data-shipsite-sample data-product-demo="public-sample">
+    <section aria-labelledby="proof-title" data-shipsite-sample data-product-demo="public-sample">
+      <div className="proof wrap">
       <div className="section-head">
         <h2 id="proof-title">{s.heading}</h2>
         <div className="section-body"><p className="lede">{s.intro}</p></div>
@@ -75,6 +76,7 @@ export default function SampleProof({ strings }: { strings: UiStrings }) {
             ) : null}
           </figure>
         ))}
+      </div>
       </div>
     </section>
   );

@@ -42,6 +42,14 @@
         {
           "title": "After clearing data",
           "body": "Reopening the site can create new entries. Adjust your browser settings if you want to restrict future storage."
+        },
+        {
+          "title": "Chrome and Edge",
+          "body": "Open the padlock beside the address, choose site data and delete what is stored for this domain. The entry is removed straight away."
+        },
+        {
+          "title": "Firefox and Safari",
+          "body": "Use the padlock or the settings panel to clear site data for this domain. Safari also lists this state under Site Data in Privacy preferences."
         }
       ]
     }
@@ -53,7 +61,7 @@
     },
     {
       "question": "What happens if I block local storage?",
-      "answer": "You can try the editor without saving your preferences. Download your tile before leaving the page. Blocking all site data can disrupt sign-in."
+      "answer": "The tool still runs and still exports a tile. The only difference is that it opens at its defaults each time, so your seam width, boundary guides and repeat view are not remembered between visits. Nothing about the image you open depends on storage."
     }
   ],
   "schema": {

@@ -29,6 +29,16 @@ export default function GuidePage({
   const sections = ((content as unknown as { sections?: Section[] }).sections ?? []) as Section[];
   const faq = ((content as unknown as { faq?: FaqEntry[] }).faq ?? []) as FaqEntry[];
   const heroText = (content as unknown as { heroText?: string }).heroText ?? "";
+  const dateModified =
+    (content as unknown as { dateModified?: string }).dateModified || route.lastModified || "";
+  const updatedLabel = dateModified
+    ? new Date(`${dateModified}T00:00:00Z`).toLocaleDateString("en-GB", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        timeZone: "UTC",
+      })
+    : "";
   const homeNav = (config.nav ?? []).find((n) => n.href === "/");
 
   return (
@@ -42,6 +52,12 @@ export default function GuidePage({
           <div className="wrap">
             <h1>{content.h1}</h1>
             {heroText ? <div className="doc-lede">{richParagraphs(heroText)}</div> : null}
+            {dateModified && updatedLabel ? (
+              <p className="doc-updated">
+                Last updated:{" "}
+                <time dateTime={dateModified}>{updatedLabel}</time>
+              </p>
+            ) : null}
           </div>
         </section>
 
