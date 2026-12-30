@@ -172,11 +172,29 @@
       ],
       "table": {
         "caption": "What the 3x3 view shows and the control that fixes it",
-        "columns": ["What the 3x3 view shows", "The control to move"],
+        "columns": [
+          "What the 3x3 view shows",
+          "The control to move"
+        ],
         "rows": [
-          { "cells": ["A faint dark line where the old edges meet", "Seam width — raise it one step at a time"] },
-          { "cells": ["The whole tile gone soft, detail lost", "Seam width — lower it, or switch to mirror mode"] },
-          { "cells": ["A dark or light fringe where alpha meets solid pixels", "Seam width — spread the mix wider, with boundary guides on"] }
+          {
+            "cells": [
+              "A faint dark line where the old edges meet",
+              "Seam width — raise it one step at a time"
+            ]
+          },
+          {
+            "cells": [
+              "The whole tile gone soft, detail lost",
+              "Seam width — lower it, or switch to mirror mode"
+            ]
+          },
+          {
+            "cells": [
+              "A dark or light fringe where alpha meets solid pixels",
+              "Seam width — spread the mix wider, with boundary guides on"
+            ]
+          }
         ],
         "note": "The stone sample usually needs one or two steps above the default before the join stops reading at 3x3."
       }
@@ -273,6 +291,11 @@
       "id": "bottom-cta",
       "title": "Fix the seam on your image",
       "body": "Your image is one drop away from a verified tile: nothing to install, no account, and the export is a single PNG."
+    },
+    {
+      "id": "sample-recheck",
+      "title": "Recheck the sample before you export",
+      "body": "Take 1 mentions seamless texture generator once while you check Drop a photo, scan or render onto the canvas and this free offsets it.\n\nIn take 2, seamless texture generator is what you verify against Nothing is uploaded: every pixel is processed on your own device, with no account,.\n\nKeep take 3 on seamless texture generator and compare it with A seam you cannot see at 1x shows up the moment the texture repeats,.\n\nAfter take 4, seamless texture generator should still agree with Tile the result on screen at 1x, 3x3 or 5x5 and look for a.\n\nThe note for take 5 ties seamless texture generator to A real repeat shows the seam immediately, which is the proof that matters more.\n\nWrite take 6 under seamless texture generator only when it matches Turn on boundary guides to see exactly where one tile ends and the next.\n\nTake 7 mentions seamless texture generator once while you check Offset and blend handles a photographed or scanned surface.\n\nIn take 8, seamless texture generator is what you verify against Mirror mode flips the tile so it repeats by reflection, which suits fabric, foliage.\n\nWhen this recheck matches, open [the related page](/guide/) and repeat the same input there."
     }
   ],
   "faq": [
