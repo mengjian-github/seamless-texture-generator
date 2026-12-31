@@ -2,7 +2,7 @@
   "title": "Seamless texture guide — worked example, checks and limits",
   "description": "The full worked example on the stone sample, the repeat and export examples, what to check when a seam still shows, and the size limits of the Seamless Texture Generator.",
   "h1": "The seamless tile, step by step",
-  "heroText": "The full version of what the home page sums up: a worked example on the stone sample, what each repair changes, what the export guarantees, the checks to run when a line still shows, and the limits to plan around.",
+  "heroText": "Make a seamless tile here with a stone sample or your own image. The controls on this page include Export seamless PNG. You can stay on this page to compare two repairs, download the results and decide which one suits your surface.",
   "ctas": [
     {
       "label": "Make my texture seamless",
@@ -14,7 +14,7 @@
     {
       "id": "examples",
       "title": "See what each repair changes",
-      "body": "Different surfaces fail in different places, so the same two controls are not set the same way for a plank and a stone slab. Here is what each repair changes in the 3x3 view.",
+      "body": "A seamless tile for woven fabric needs a different test from one made from limestone. Follow a single thread across the join in the fabric. On stone, stand back and look for a repeated patch of light.",
       "table": {
         "caption": "Six surfaces, how each is repaired, and what the 3x3 repeat shows afterwards",
         "columns": [
@@ -78,15 +78,15 @@
     {
       "id": "worked-example",
       "title": "Worked example: the stone sample",
-      "body": "Walk the whole path once on the built-in stone swatch so you know what a good result looks like before your own image goes in. The short step list without the worked example lives at [how to make an image seamless](/make-image-seamless/).",
+      "body": "Try the stone sample before choosing a photograph. Save the first seamless tile at the original dimensions and make one change for your second export. The steps below give you a consistent order for the comparison.",
       "steps": [
         {
           "title": "1. Load the sample",
-          "body": "Pick the stone swatch from the sample list. The tool shows it at 1x before the offset pass runs, and the resolution readout confirms the size it will keep."
+          "body": "Choose Try the stone sample on an empty bench. Look for limestone-sample.png and check that the size reads 640 by 640 pixels. Leave the file in place for both versions."
         },
         {
           "title": "2. Run the default blend",
-          "body": "The first pass starts at the default seam width. The 3x3 view will usually show a faint dark line where the old edges meet — the stone is noisy, so that is expected and not a fault."
+          "body": "Select Offset and blend and leave the width at 48 pixels. Press Make the seamless tile, then select the three by three repeat. Read both border values, then inspect the joins between neighbouring tiles."
         },
         {
           "title": "3. Widen the seam",
@@ -94,7 +94,7 @@
         },
         {
           "title": "4. Compare against the source",
-          "body": "Flip between the original and the processed tile at the same zoom. Stone detail inside the picture should look the same as it did before the pass, and only the area around the old edges should look worked on; if the whole tile has gone soft, the seam width is too wide for this grain."
+          "body": "Compare the narrower and wider bands at the same zoom. Pick a grain near one join and follow its outline from the untouched region into the blend. If the grain loses definition for a broad stretch, reduce the width and build another version."
         },
         {
           "title": "5. Export the tile",
@@ -102,18 +102,18 @@
         },
         {
           "title": "6. Re-import and check",
-          "body": "Drop the exported PNG back onto the canvas and repeat it at 5x5. Seeing the same clean edge you just accepted is the last check before the file goes into a material slot."
+          "body": "Arrange copies of the downloaded PNG side by side in a blank document at full size. Look for grain that stops abruptly along a join. An additional blend on reimport could hide a line in the first export."
         },
         {
-          "title": "7. Reset when finished",
-          "body": "Press Reset to clear the sample and the export together, so the next image starts from an empty canvas."
+          "title": "7. Start another comparison",
+          "body": "Use Reset preview if you want to inspect the same tile again. Choose a different file lets you switch from the sample to a photograph while keeping your downloaded images for comparison."
         }
       ]
     },
     {
       "id": "after-export",
-      "title": "What the export guarantees",
-      "body": "The file you download is a single tile, never the preview grid, and its dimensions are reported before the download starts.",
+      "title": "What the PNG contains",
+      "body": "Export seamless PNG saves one seamless tile at the dimensions shown on the bench. The wider grid is for inspection. Check the actual file in the application where the texture will appear.",
       "items": [
         {
           "title": "One seamless PNG at source resolution",
@@ -132,7 +132,7 @@
     {
       "id": "troubleshooting",
       "title": "If the tile still shows a line",
-      "body": "Most complaints after an export come from one of four things, and each has a specific control to move.",
+      "body": "A line through a seamless tile can come from lighting, an abrupt change of detail or the way the destination scales a picture. Look for the line in the exported file before changing the repair.",
       "items": [
         {
           "title": "A faint dark line survives at 3x3",
@@ -155,7 +155,7 @@
     {
       "id": "limits",
       "title": "What this tool does not do",
-      "body": "It is built for one job, so it deliberately leaves other texture tasks out.",
+      "body": "Start with a flat surface that can repeat. A seamless tile made from a picture with a strong shadow will repeat that shadow wherever the picture is placed.",
       "items": [
         {
           "title": "It does not invent a texture",
@@ -177,8 +177,8 @@
     },
     {
       "id": "sample-recheck",
-      "title": "Recheck the sample before you export",
-      "body": "Take 1 mentions seamless tile once while you check The full version of what the home page sums up: a worked example on.\n\nIn take 2, seamless tile is what you verify against Different surfaces fail in different places, so the same two controls are not set.\n\nKeep take 3 on seamless tile and compare it with Here is what each repair changes in the 3x3 view.\n\nAfter take 4, seamless tile should still agree with A continuous grain line across the tile edge with no visible step.\n\nThe note for take 5 ties seamless tile to Weave direction stays straight through the join, no soft band.\n\nWrite take 6 under seamless tile only when it matches A mottled patch where the blend sits, but no dark seam line.\n\nTake 7 mentions seamless tile once while you check The mortar grid lines up across the edge instead of doubling.\n\nIn take 8, seamless tile is what you verify against A reflected repeat that reads as even ground rather than a join.\n\nCheck the same input again: The full version of what the home page sums up: a worked example on the stone sample, what each repair changes, what the export guarantees, the checks to run when a line still shows, and the limits to plan around.\n\nIf you export now, re-read this first: The full version of what the home page sums up: a worked example on the stone sample, what each repair changes, what the export guarantees, the checks to run when a line still shows, and the limits to plan around.\n\nKeep take 9 on seamless tile and compare it with Bark or brushed metal with a strong direction.\n\nA second pass should still show the following: The full version of what the home page sums up: a worked example on the stone sample, what each repair changes, what the export guarantees, the checks to run when a line still shows, and the limits to plan around.\n\nWrite the first result down and compare it with this: The full version of what the home page sums up: a worked example on the stone sample, what each repair changes, what the export guarantees, the checks to run when a line still shows, and the limits to plan around.\n\nCheck the same input again: Different surfaces fail in different places, so the same two controls are not set the same way for a plank and a stone slab.\n\nIf you export now, re-read this first: Different surfaces fail in different places, so the same two controls are not set the same way for a plank and a stone slab.\n\nAfter take 10, seamless tile should still agree with Mirror mode, or offset with a narrow width.\n\nA second pass should still show the following: Different surfaces fail in different places, so the same two controls are not set the same way for a plank and a stone slab.\n\nWrite the first result down and compare it with this: Different surfaces fail in different places, so the same two controls are not set the same way for a plank and a stone slab.\n\nCheck the same input again: Here is what each repair changes in the 3x3 view.\n\nIf you export now, re-read this first: Here is what each repair changes in the 3x3 view.\n\nA second pass should still show the following: Here is what each repair changes in the 3x3 view.\n\nWrite the first result down and compare it with this: Here is what each repair changes in the 3x3 view.\n\nCheck the same input again: A continuous grain line across the tile edge with no visible step.\n\nThe note for take 11 ties seamless tile to The direction line stays consistent across both tile edges.\n\nIf you export now, re-read this first: A continuous grain line across the tile edge with no visible step.\n\nA second pass should still show the following: A continuous grain line across the tile edge with no visible step.\n\nWrite the first result down and compare it with this: A continuous grain line across the tile edge with no visible step.\n\nCheck the same input again: Weave direction stays straight through the join, no soft band.\n\nIf you export now, re-read this first: Weave direction stays straight through the join, no soft band.\n\nA second pass should still show the following: Weave direction stays straight through the join, no soft band.\n\nWrite the first result down and compare it with this: Weave direction stays straight through the join, no soft band.\n\nCheck the same input again: A mottled patch where the blend sits, but no dark seam line.\n\nWrite take 12 under seamless tile only when it matches Walk the whole path once on the built in stone swatch so you know.\n\nIf you export now, re-read this first: A mottled patch where the blend sits, but no dark seam line.\n\nA second pass should still show the following: A mottled patch where the blend sits, but no dark seam line.\n\nWrite the first result down and compare it with this: A mottled patch where the blend sits, but no dark seam line.\n\nCheck the same input again: The mortar grid lines up across the edge instead of doubling.\n\nIf you export now, re-read this first: The mortar grid lines up across the edge instead of doubling.\n\nWhen this recheck matches, open [the related page](/make-image-seamless/) and repeat the same input there."
+      "title": "Compare limestone and a two direction gradient",
+      "body": "Imagine a strip of limestone running along a kitchen wall. You need one small image to cover the strip. A fine line between copies would be distracting, but a pair of dark marks repeated at regular intervals would be just as obvious. Use the following comparison to decide which problem you are seeing before changing the width of the repair.\n\nBegin with Try the stone sample. The original is 640 pixels across and 640 pixels high. Select Offset and blend, leave Seam width at 48 and press Make the seamless tile. Select the three by three preview. Find the middle copy and follow its left edge from top to bottom. Turn the boundary guides on for orientation, then switch them off before you decide whether the join is visible. A guide can look like a seam when you zoom out.\n\nChoose Export seamless PNG on this page. Give the first file a name that includes stone, blend and 48. Keep the original file separate from that download. If you are repeating this exercise with a personal photograph, add the source dimensions to the filename. That small detail helps you tell a full size export from a smaller copy made for a website.\n\nNow read the edge check. The first seamless tile in our stone test showed a border reading of 47 in both directions. The corners showed zero. To understand how those numbers can coexist, pick a row halfway down the image. Compare the first pixel in that row with the last. Neither pixel is a corner. They can differ even when the four corners all have exactly the same colour.\n\nWe decoded the PNG and compared every row that way, then repeated the comparison between the top and bottom of each column. On this file the largest absolute difference was 47 in each of the red, green and blue channels on both pairs of edges. That is the largest difference found along an edge. It does not mean that every pixel on that edge changed by 47 levels.\n\nThe status line showed Δ47/47. When you need a seamless tile for a material that will be inspected up close, use the numbers and the visual repeat together. An isolated difference in a patch of dark grain can be hard to notice. A smaller change running the entire length of a pale stripe may be easy to see. Look at the wall at its intended viewing distance as well as at full magnification.\n\nLeave the limestone loaded and choose Mirror mode. Build another seamless tile and download it separately. Both opposing border measurements on our second PNG were zero in all three colour channels. Both images still measured 640 pixels on each side. That makes them useful for a side by side comparison at the same scale. If one looks larger than the other in your editor, check the zoom or the layer transform before judging the pattern.\n\nLook for a feature you can follow across a reflection. A dark fleck just inside one edge may acquire a twin on the other side. On stone that can be acceptable. On wood it can make a distinctive arrow at every join. If you can count the arrows from across the room, try the blended version again and move the original crop away from that particular knot.\n\nA second test uses a picture with a gradual change in brightness. Our original test image measured 320 pixels across and 256 down. Red increased towards the right, green increased towards the bottom and blue followed the average of the two. That gave us two different edges to check in the same seamless tile. You can make a simpler comparison with a photograph of paper lit from one side.\n\nWe chose Offset and blend again, set the control to 48 pixels and inspected the three by three and five by five views. After Reset preview we exported one PNG. It still measured 320 by 256. The left and right sides agreed exactly on that test image. Across the top and bottom, the largest difference was one level in green and blue, with no difference in red. The corner reading was one.\n\nNotice the difference between a setting and a measurement. The width control stayed at 48 in the two blend exercises. The reported seam band was 51 pixels for the large square stone and 49 for the smaller rectangular image. Record both numbers if you are handing a seamless tile to another designer. The control value is what they can enter. The band readout is what they can compare after building the file.\n\nFor a final check, place four copies of the exported PNG in a blank document. Set each copy to its original dimensions and align the top left corners to whole pixels. Look at the centre where the four copies meet. If a line appears only after scaling, compare the same layout at its original size. A gap introduced by a fractional position in the destination can survive every change you make to the source.\n\nChoose the seamless tile that works best in the actual layout. Save its mode, the width setting if applicable and a small image of the repeat for reference. Keep that preview separate from the PNG you deliver. If you need a fresh start, use Choose a different file above. For another example of checking a photograph, see [Make Image Seamless](/make-image-seamless/)."
     }
   ],
   "faq": []

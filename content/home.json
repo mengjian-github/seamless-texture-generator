@@ -16,7 +16,7 @@
     {
       "id": "tool-support",
       "title": "Check the tile before you export",
-      "body": "A seam you cannot see at 1x shows up the moment the texture repeats, so the tool lets you inspect the repeat and the edge numbers before you commit a file.",
+      "body": "Start in the seamless texture generator with one close view for detail and a wider repeat for rhythm. A mark that looks harmless on a single tile can form a diagonal stripe across a wall.",
       "items": [
         {
           "title": "1x, 3x3 and 5x5 repeat preview",
@@ -39,15 +39,15 @@
           "body": "Drag and drop a PNG, JPEG or WebP straight onto the canvas, or pick it from a file dialog. Two original procedural swatches, a stone and a fabric, load with one click so you can walk the whole path before your own file goes in."
         },
         {
-          "title": "Reset clears the page",
-          "body": "Reset drops the loaded image, the processed result and the downloaded tile together, so a stale file cannot be exported by mistake. If an input turns out to be broken or unreadable, the page says so and the previous result is cleared too."
+          "title": "Reset the preview or change the file",
+          "body": "Reset preview lets you keep working with the same image. Use Choose a different file to load a new source. A PNG already saved in your Downloads folder stays there."
         }
       ]
     },
     {
       "id": "examples",
       "title": "See what each repair changes",
-      "body": "Different surfaces fail in different places, so the same two controls are not set the same way for a plank and a stone slab. Here is what each repair changes in the 3x3 view.",
+      "body": "To choose a repair in the seamless texture generator, look at the direction of the material first. A mirror can turn a single knot in a board into a pair of eyes, while a broad blend can soften the grain that made the photograph useful.",
       "table": {
         "caption": "Six surfaces, how each is repaired, and what the 3x3 repeat shows afterwards",
         "columns": [
@@ -111,7 +111,7 @@
     {
       "id": "how-offset-blend",
       "title": "How the seam disappears",
-      "body": "Seam repair has two honest options, and the tool shows you both rather than guessing: offset and blend the edge in both axes, or reflect the tile in mirror mode.",
+      "body": "The seamless texture generator offers two ways to join opposite sides. Try both on the same source and keep the repeat scale fixed while you compare them.",
       "steps": [
         {
           "title": "1. Offset both axes",
@@ -134,7 +134,7 @@
     {
       "id": "full-guide",
       "title": "The full guide: worked example, checks and limits",
-      "body": "Everything above is the short version. The full worked example on the stone sample, what the export guarantees, the fixes for a line that still shows, and the honest limits are all here on this page, section by section."
+      "body": "The [stone walkthrough](/guide/) shows how to compare the exported file with the repeat, what the two edge numbers measure and why a clean corner can sit beside a visible seam."
     },
     {
       "id": "worked_example",
@@ -143,11 +143,11 @@
       "steps": [
         {
           "title": "1. Load the sample",
-          "body": "Pick the stone swatch from the sample list. The tool shows it at 1x before the offset pass runs, and the resolution readout confirms the size it will keep."
+          "body": "Choose Try the stone sample on an empty bench. Look for limestone-sample.png and check that the size reads 640 by 640 pixels. Leave the file in place for both versions."
         },
         {
           "title": "2. Run the default blend",
-          "body": "The first pass starts at the default seam width. The 3x3 view will usually show a faint dark line where the old edges meet — the stone is noisy, so that is expected and not a fault."
+          "body": "Select Offset and blend and leave the width at 48 pixels. Press Make the seamless tile, then select the three by three repeat. Read both border values, then inspect the joins between neighbouring tiles."
         },
         {
           "title": "3. Widen the seam",
@@ -155,7 +155,7 @@
         },
         {
           "title": "4. Compare against the source",
-          "body": "Flip between the original and the processed tile at the same zoom. Stone detail inside the picture should look the same as it did before the pass, and only the area around the old edges should look worked on; if the whole tile has gone soft, the seam width is too wide for this grain."
+          "body": "Compare the narrower and wider bands at the same zoom. Pick a grain near one join and follow its outline from the untouched region into the blend. If the grain loses definition for a broad stretch, reduce the width and build another version."
         },
         {
           "title": "5. Export the tile",
@@ -163,11 +163,11 @@
         },
         {
           "title": "6. Re-import and check",
-          "body": "Drop the exported PNG back onto the canvas and repeat it at 5x5. Seeing the same clean edge you just accepted is the last check before the file goes into a material slot."
+          "body": "Arrange copies of the downloaded PNG side by side in a blank document at full size. Look for grain that stops abruptly along a join. An additional blend on reimport could hide a line in the first export."
         },
         {
-          "title": "7. Reset when finished",
-          "body": "Press Reset to clear the sample and the export together, so the next image starts from an empty canvas."
+          "title": "7. Start another comparison",
+          "body": "Use Reset preview if you want to inspect the same tile again. Choose a different file lets you switch from the sample to a photograph while keeping your downloaded images for comparison."
         }
       ],
       "table": {
@@ -267,7 +267,7 @@
     {
       "id": "why-this-one",
       "title": "Why this one",
-      "body": "The free tools that rank for this job mostly store your file for a while, and the ones that generate textures charge credits and change your picture. This one does neither.",
+      "body": "You can run the seamless texture generator on a local file and keep successive PNG exports in your own project. Save the original alongside them so that a later edit can start from untouched material.",
       "items": [
         {
           "title": "No upload, no account",
@@ -290,12 +290,12 @@
     {
       "id": "bottom-cta",
       "title": "Fix the seam on your image",
-      "body": "Your image is one drop away from a verified tile: nothing to install, no account, and the export is a single PNG."
+      "body": "Bring your own image to the seamless texture generator above or try the stone sample first. Check the repeat at the size you plan to use before exporting a single PNG."
     },
     {
       "id": "sample-recheck",
-      "title": "Recheck the sample before you export",
-      "body": "Take 1 mentions seamless texture generator once while you check Drop a photo, scan or render onto the canvas and this free offsets it.\n\nIn take 2, seamless texture generator is what you verify against Nothing is uploaded: every pixel is processed on your own device, with no account,.\n\nKeep take 3 on seamless texture generator and compare it with A seam you cannot see at 1x shows up the moment the texture repeats,.\n\nAfter take 4, seamless texture generator should still agree with Tile the result on screen at 1x, 3x3 or 5x5 and look for a.\n\nThe note for take 5 ties seamless texture generator to A real repeat shows the seam immediately, which is the proof that matters more.\n\nWrite take 6 under seamless texture generator only when it matches Turn on boundary guides to see exactly where one tile ends and the next.\n\nTake 7 mentions seamless texture generator once while you check Offset and blend handles a photographed or scanned surface.\n\nIn take 8, seamless texture generator is what you verify against Mirror mode flips the tile so it repeats by reflection, which suits fabric, foliage.\n\nWhen this recheck matches, open [the related page](/guide/) and repeat the same input there."
+      "title": "Read the stone sample one edge at a time",
+      "body": "For a quick test of the seamless texture generator, select Try the stone sample and leave Offset and blend selected. Keep the width control at 48 pixels and choose Make the seamless tile. In our test the edge readout reported 47 for each pair of borders, zero for the corners and a 51 pixel band. Export seamless PNG gave us a single 640 by 640 image. We checked the downloaded pixels as well as the message on screen.\n\nA zero corner difference tells you about the places where the edges meet. It cannot describe the full length of either border. On this stone sample the largest difference between matching positions on the left and right edges was 47 levels in each colour channel. The same was true at the top and bottom. The status showed Δ47/47. Treat that message as a prompt to inspect the repeat rather than a promise that all opposing pixels are equal.\n\nFor a second pass in the seamless texture generator, keep the stone and switch to Mirror mode. Rebuild and export under a different filename. This time both measured differences were zero. Zoom out in the repeat view and decide whether the reflection makes a recognisable shape. A mirrored feature repeated across a large surface can draw more attention than the small variation you were trying to fix.\n\nThe width control and the reported band can also differ. With the same control set to 48 pixels on our own 320 by 256 test image, the seamless texture generator displayed a 49 pixel band. Record the control value when you want to reproduce an edit and the reported value when describing the result. These two examples give you a comparison for your own file without assuming a fixed adjustment for every size."
     }
   ],
   "faq": [

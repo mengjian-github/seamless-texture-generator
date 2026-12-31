@@ -42,7 +42,7 @@
       ],
       "copyContractRef": "copy:b54519099fbd8dcd548330c5e49a7c80c65fd61f2658067c71e90b195a624920",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-30"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/guide/",
@@ -70,7 +70,7 @@
       ],
       "copyContractRef": null,
       "verdict": "not_applicable",
-      "lastModified": "2026-12-30"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/contact/",
@@ -191,7 +191,7 @@
       "description": "How to make an image seamless in a free browser tool: offset and blend the edges, fix corners and alpha, preview a 3x3 repeat, and export one seamless PNG.",
       "index": true,
       "navLabel": "Make Image Seamless",
-      "lastModified": "2026-12-30",
+      "lastModified": "2026-12-31",
       "canonical": "/make-image-seamless/"
     }
   ],

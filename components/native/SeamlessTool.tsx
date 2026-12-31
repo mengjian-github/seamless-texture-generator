@@ -326,6 +326,21 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
       ? strings.tool.make
       : strings.tool.makeWaiting;
 
+  const edgeReadout = !result ? "" : result.mode === "offset_blend"
+    ? formatMessage(strings.tool.edgeOffset, {
+        b: result.edge.maxHorizontal === 0 && result.edge.maxVertical === 0 ? strings.tool.edgeMatch : `Δ${result.edge.maxHorizontal}/${result.edge.maxVertical}`,
+        c: result.edge.maxCorner,
+        w: result.out.width,
+        hh: result.out.height,
+        s: result.seamWidthPx,
+      })
+    : formatMessage(strings.tool.edgeMirror, {
+        h: result.edge.maxHorizontal,
+        v: result.edge.maxVertical,
+        c: result.edge.maxCorner,
+        w: result.out.width,
+        hh: result.out.height,
+      });
   const statusText =
     working
       ? stage <= 0
@@ -335,10 +350,10 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
           : strings.tool.workingCheck
       : phase === "error"
         ? errorText
-        : phase === "success"
-          ? result && result.mode === "mirror"
-            ? strings.tool.mirrorNote
-            : strings.tool.edgeOk
+        : phase === "success" && result
+          ? result.edge.maxHorizontal || result.edge.maxVertical || result.edge.maxCorner
+            ? edgeReadout
+            : result.mode === "mirror" ? strings.tool.mirrorNote : strings.tool.edgeOk
           : strings.tool.empty;
 
   const seamMax = image ? Math.max(4, Math.floor(Math.min(image.width, image.height) / 4)) : 256;
@@ -496,21 +511,7 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
                   <canvas ref={resultCanvas} className="visually-hidden" aria-hidden="true" tabIndex={-1} />
                 </div>
                 <p className="edge-readout">
-                  {result.mode === "offset_blend"
-                    ? formatMessage(strings.tool.edgeOffset, {
-                        b: result.edge.maxHorizontal === 0 && result.edge.maxVertical === 0 ? strings.tool.edgeMatch : `Δ${result.edge.maxHorizontal}/${result.edge.maxVertical}`,
-                        c: result.edge.maxCorner,
-                        w: image.width,
-                        hh: image.height,
-                        s: result.seamWidthPx,
-                      })
-                    : formatMessage(strings.tool.edgeMirror, {
-                        h: result.edge.maxHorizontal,
-                        v: result.edge.maxVertical,
-                        c: result.edge.maxCorner,
-                        w: image.width,
-                        hh: image.height,
-                      })}
+                  {edgeReadout}
                 </p>
                 <div className="result-actions" data-export-state={exportState || "idle"}>
                   <button type="button" className="btn btn-primary" onClick={exportPng}>{strings.tool.export}</button>
