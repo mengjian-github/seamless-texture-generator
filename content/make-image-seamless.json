@@ -23,7 +23,7 @@
     {
       "id": "check-before-export",
       "title": "Check the repeat before you export",
-      "body": "A single tile at 1x hides the problem you are trying to solve. Inspect the repair in context, then deliberately make the inspection harder by zooming in.",
+      "body": "A single tile at 1x hides the problem you are trying to solve. Inspect the repair in context, then deliberately make the inspection harder by zooming in. If the tile you are checking is a finished pattern you already own, the [seamless pattern maker](/seamless-pattern-maker/) runs the same repeat check on a 3x3 and 5x5 grid.",
       "items": [
         {
           "title": "Move through 1x, 3x3 and 5x5",

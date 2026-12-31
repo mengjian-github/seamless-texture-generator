@@ -55,6 +55,7 @@ export default function GuidePage({
         </section>
 
         <section className="home-tool" id="guide-tool" aria-label="Seamless texture tool">
+          <span id="tool" aria-hidden="true" />
           <div className="wrap">
             <div className="tool-shell">
               <SeamlessTool strings={strings} />

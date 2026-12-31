@@ -14,7 +14,7 @@
     {
       "id": "examples",
       "title": "See what each repair changes",
-      "body": "A seamless tile for woven fabric needs a different test from one made from limestone. Follow a single thread across the join in the fabric. On stone, stand back and look for a repeated patch of light.",
+      "body": "A seamless tile for woven fabric needs a different test from one made from limestone. Follow a single thread across the join in the fabric. On stone, stand back and look for a repeated patch of light. If you already have a pattern tile instead of a source photo, the [seamless pattern maker](/seamless-pattern-maker/) checks its 3x3 and 5x5 repeats and exports one tile.",
       "table": {
         "caption": "Six surfaces, how each is repaired, and what the 3x3 repeat shows afterwards",
         "columns": [

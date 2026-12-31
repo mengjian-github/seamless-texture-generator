@@ -204,6 +204,17 @@
       "navLabel": "4K Texture Tool",
       "lastModified": "2026-12-31",
       "canonical": "/4k-seamless-texture-generator/"
+    },
+    {
+      "path": "/seamless-pattern-maker/",
+      "contentKey": "seamless-pattern-maker",
+      "role": "tool_variant",
+      "title": "Seamless Pattern Maker — Repeat Your Own Tile Without a Grid",
+      "description": "Seamless pattern maker for a tile you already have: check 3×3 and 5×5 repeats, blend or mirror the join, export a same-size PNG in your browser.",
+      "index": true,
+      "navLabel": "Pattern Maker",
+      "lastModified": "2026-12-31",
+      "canonical": "/seamless-pattern-maker/"
     }
   ],
   "nav": [
@@ -222,6 +233,10 @@
     {
       "label": "4K Texture Tool",
       "href": "/4k-seamless-texture-generator/"
+    },
+    {
+      "label": "Pattern Maker",
+      "href": "/seamless-pattern-maker/"
     }
   ],
   "navGroups": [],
