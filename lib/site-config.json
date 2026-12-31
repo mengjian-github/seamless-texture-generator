@@ -193,6 +193,17 @@
       "navLabel": "Make Image Seamless",
       "lastModified": "2026-12-31",
       "canonical": "/make-image-seamless/"
+    },
+    {
+      "path": "/4k-seamless-texture-generator/",
+      "contentKey": "4k-seamless-texture-generator",
+      "role": "tool_variant",
+      "title": "4K Seamless Texture Generator — 4096 px In, 4096 px Out",
+      "description": "Make a 4096x4096 photo or scan seamless without resizing or AI replacement. Confirm the true output size, check the 3x3 repeat and export a 4K PNG.",
+      "index": true,
+      "navLabel": "4K Texture Tool",
+      "lastModified": "2026-12-31",
+      "canonical": "/4k-seamless-texture-generator/"
     }
   ],
   "nav": [
@@ -207,6 +218,10 @@
     {
       "label": "Make Image Seamless",
       "href": "/make-image-seamless/"
+    },
+    {
+      "label": "4K Texture Tool",
+      "href": "/4k-seamless-texture-generator/"
     }
   ],
   "navGroups": [],

@@ -113,7 +113,7 @@
     {
       "id": "after-export",
       "title": "What the PNG contains",
-      "body": "Export seamless PNG saves one seamless tile at the dimensions shown on the bench. The wider grid is for inspection. Check the actual file in the application where the texture will appear.",
+      "body": "Export seamless PNG saves one seamless tile at the dimensions shown on the bench. The wider grid is for inspection. Check the actual file in the application where the texture will appear. If your source is a 4096 px photo or scan, the [4K seamless texture generator](/4k-seamless-texture-generator/) walks through that source-resolution job.",
       "items": [
         {
           "title": "One seamless PNG at source resolution",

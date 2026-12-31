@@ -25,6 +25,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/guide/": GuidePage,
   "/make-image-seamless/": GuidePage,
+  "/4k-seamless-texture-generator/": GuidePage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/privacy/": PrivacyPage,

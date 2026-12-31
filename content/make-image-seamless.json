@@ -46,7 +46,7 @@
     {
       "id": "export-verification",
       "title": "Export one true tile and read its verification",
-      "body": "Choose Export seamless PNG on this page. The file contains one tile at the dimensions shown beside the result. Compare its pixel width and height with the source before you assign a physical size to the material. A 320 by 256 tile has a five to four aspect ratio. Mapping it to a square will stretch the pattern even if every edge lines up.\n\nRead the numbers in Make Image Seamless as measurements of this particular export. The status line shows any nonzero edge differences. For a project that requires equal pixels, inspect the values in the PNG itself. Judge the larger repeat separately at the distance where people will see it.",
+      "body": "Choose Export seamless PNG on this page. The file contains one tile at the dimensions shown beside the result. Compare its pixel width and height with the source before you assign a physical size to the material. A 320 by 256 tile has a five to four aspect ratio. Mapping it to a square will stretch the pattern even if every edge lines up.\n\nRead the numbers in Make Image Seamless as measurements of this particular export. The status line shows any nonzero edge differences. For a project that requires equal pixels, inspect the values in the PNG itself. Judge the larger repeat separately at the distance where people will see it. For a 4096 px photo or scan, the [4K seamless texture generator](/4k-seamless-texture-generator/) covers that source-resolution job with the same controls.",
       "items": [
         {
           "title": "If verification reports a mismatch",

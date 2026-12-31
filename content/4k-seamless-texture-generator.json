@@ -1,0 +1,109 @@
+{
+  "title": "4K Seamless Texture Generator — 4096 px In, 4096 px Out",
+  "description": "Make a 4096x4096 photo or scan seamless without resizing or AI replacement. Confirm the true output size, check the 3x3 repeat and export a 4K PNG.",
+  "h1": "4K Seamless Texture Generator for 4096 px Photos and Scans",
+  "heroText": "The tool above is the existing seamless texture generator in a 4K preset for a 4096 px source, not a new generator. The input stays visible while you work, on desktop and at 320×568 mobile width, and the answer sections sit below the tool. A 4096 px image goes in and comes out at 4096 px; read the output-size readout beside the detected seam before you export.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "same-size-proof",
+      "title": "4096 px in, 4096 px out: what the readout proves",
+      "body": "The promise on this page is a pixel-for-pixel size match. A 4096 px image goes into this 4K seamless texture generator and comes out at 4096 px. No step in the repair should scale it up or scale it down, because either move changes the texel density you planned for a wall, floor or prop. A texture that gained pixels would look softer than its neighbours; one that lost pixels would give you less detail than the scan you paid to capture.\n\nThe output-size readout sits beside the detected seam. It reports the dimensions of the result from the same run that produced the preview in front of you, so read that number before you export. If it matches the file you loaded, the run stayed at source resolution: there was no upscale and no downscale. If it does not match, stop and confirm which file the page loaded rather than saving a surprise.\n\nThe preset chooses the 4096 px source workflow; it does not refuse a smaller sample or silently promote one to 4096 px. Whatever you load, the readout is the authority for that run. Read it together with the detected seam value: the readout says how large the result is, and the seam report says whether the borders needed repair. Both belong to the same pass.\n\nFor a 4096 px source, write the pair into your notes before exporting, for example width and height at 4096 and a seam status. That small record is what you compare against the PNG once you open it in your engine.",
+      "items": [
+        {
+          "title": "Where the number comes from",
+          "body": "The readout measures the result generated for the preview, not a fixed caption. It changes whenever the loaded source changes size, and it belongs to the same run as the seam status."
+        },
+        {
+          "title": "What a size match does not prove",
+          "body": "A matching pair shows that resolution was preserved. It says nothing about whether the repeat is attractive; the 3x3 check below covers that separate question."
+        },
+        {
+          "title": "Why texel density cares",
+          "body": "A 4096 px scan stretched to a different output would cover the same surface with more or fewer pixels, so keeping the pair identical keeps the material at the scale your mapping and neighbouring tiles expect."
+        }
+      ]
+    },
+    {
+      "id": "limestone-example",
+      "title": "Tested example: the real 640 px limestone sample",
+      "body": "The quickest way to check that the preset is honest is to run the built-in sample. Load the real 640 px limestone swatch from Try a sample and process it with the controls on this page. The live result appears beside the input, and the output-size readout beside the detected seam still reads 640 px. That is a live measurement from the sample, not a mocked number written into the copy.\n\nThis matters for anyone planning a 4096 seamless texture: the 4K seamless texture generator does not round a small source up to the 4K figure. It repairs at the size it was given. Use the sample as a rehearsal for your own scan. Adjust seam width, switch between offset and blend and mirror mode, and watch how each change moves the repeat. The 640 px image cannot show how a very large file behaves in the browser, and it says nothing about processing speed; it does show the same-size readout and the repeat workflow you will use on a full-size image.\n\nA checked run looks like this: input, the built-in limestone sample at 640 px; settings, whichever seam width and mode you choose in the preset; result, a seamless tile whose live output readout remains 640 px; units, pixels as the source reports them. Copy that sequence on your own source and compare the readout pair before you export. If the sample passes your own visual check in 3x3, you have practised the whole path without spending a 4K file on it.",
+      "items": [
+        {
+          "title": "If the readout disagrees with the sample",
+          "body": "Confirm that the limestone sample was loaded and not another file from Try a sample. Re-run the repair, then read the output-size figure beside the detected seam again; if it still disagrees with the source, switch files and repeat."
+        },
+        {
+          "title": "If the repeat still shows a seam",
+          "body": "Turn on boundary guides, zoom into a corner crossing, then change seam width or mode and inspect the 3x3 preview again before exporting a fresh check."
+        },
+        {
+          "title": "Limitations of the rehearsal",
+          "body": "A small swatch is not a speed test and not a stress test for browser memory. Judge large-file behaviour only by loading your own 4K source within the accepted limit."
+        }
+      ]
+    },
+    {
+      "id": "file-size-limit",
+      "title": "The 32 MB limit and what happens with large 4K files",
+      "body": "The 4K seamless texture generator accepts source files up to 32 MB. A source above that limit is outside what the tool can open, even when its pixel dimensions are exactly 4096 px. The limit applies to the file you load, not to the exported result, and it is stated here plainly so you can check before a heavy scan turns into a wasted session.\n\nVery large 4K images can also be slow or stall while the browser works on them. Processing happens on your device, so available memory and the browser tab doing the work set the practical ceiling, and this page promises no speed. If a large file stalls, the honest explanation is local browser work meeting a heavy image. Try a smaller source, close other heavy tabs, or reload and retry with one file at a time instead of assuming the tool has failed for good.\n\nA useful habit on bigger projects is to load and repair one 4096 seamless texture at a time: confirm the readout, check the repeat, export it, then move to the next. That keeps each run inspectable and avoids stacking several large images into a single session. If your 4K file is over the limit, prepare a fitting source outside the page first; the tool has no second gate waiting to accept it.\n\nWhat the limit is not: it is not a pixel-count rule. A 4096 × 4096 image is well within the dimensions this page targets, and a file of that size that fits inside the limit behaves like any other accepted source. Conversely, a file with smaller pixel dimensions can still exceed the byte limit. File size and image size are different measurements, and both are worth keeping straight when preparation of a scan goes wrong.",
+      "items": [
+        {
+          "title": "Inside the limit",
+          "body": "A file that fits the stated ceiling is accepted like any other source, with no extra pixel rule beyond that limit and the browser finishing the job."
+        },
+        {
+          "title": "Outside the limit",
+          "body": "A file over the ceiling is not accepted as it stands; no override is promised here. Prepare a source that fits before you return, and reload the page if a previous attempt left the tab busy."
+        }
+      ]
+    },
+    {
+      "id": "three-by-three-preview",
+      "title": "Open the 3x3 repeat before exporting the 4096 px result",
+      "body": "A single tile at 1x hides the problem you are trying to solve. Open the 3x3 repeat preview that the 4K seamless texture generator provides for the 4096 px result and judge the grid as a whole, because a seam that is invisible at 1x often shows up once neighbouring copies meet. The complete grid exposes joins that are only faintly visible inside one tile, and it also reveals rhythm problems such as a pale patch or a repeated stain that becomes obvious when it appears nine times.\n\nIf something still looks off, switch on boundary guides. They show where one tile ends and the next begins, so you can separate a join that needs more repair from detail that belongs to the source and will repeat as content. Then zoom into the corner pixels: four-way crossings are where two individually acceptable edge blends can still meet badly, for example as a dark cross, a bright square or a small twist in the pattern. Step back to normal zoom afterwards so you do not widen a seam to fix something only visible at extreme magnification.\n\nDo this on the actual 4096 px output rather than a downscaled sketch. The preset exists for that size, and the repeat is the last visual check before the export readout confirms the file. If your material will wrap around a cylinder or appear at a steep angle, picture that view while you inspect; an edge that looks fine flat can read differently when a texture is curved across real geometry.",
+      "items": [
+        {
+          "title": "1x, then 3x3",
+          "body": "Use 1x to confirm the central detail still reads as your material, then move to 3x3 for context. If the tool offers 5x5, use it to catch a rhythm that only appears with many copies."
+        },
+        {
+          "title": "Compare with the original",
+          "body": "Flip back to your input at the same zoom without moving the view. Attention should land on the repaired outer band, not on a general shift in sharpness, colour or contrast across the tile."
+        },
+        {
+          "title": "Corner zoom with a light touch",
+          "body": "Note what you see at the crossing before changing any setting. If the artifact disappears at normal zoom, do not blur the whole seam to hide it; concentrate on the corner pixels instead."
+        }
+      ]
+    },
+    {
+      "id": "local-no-ai",
+      "title": "No AI replacement: your own pixels, processed in the browser",
+      "body": "The 4K seamless texture generator does not use AI to replace texture. It processes your own pixels in the browser with offset and blend, or with mirror mode, and exports a source-resolution PNG. Nothing is regenerated, so a fossil, grain line, weave or stain from your scan stays yours instead of being swapped for something a model invented.\n\nBecause the processing is local, there is no upload and no sign-up. You do not create an account, you do not join a queue, and you do not send the image to a server for repair. The page runs in your browser, which is also why a very large 4K file can be slow or stall as described above: the work happens on the device in front of you. There is nothing to install, and the export is a clean PNG without a watermark. Because no model is involved, a run is repeatable: the same source and the same settings give the same kind of result, which is easier to explain to a teammate than a prompt.\n\nThe two modes answer different materials. Offset and blend moves opposite borders together and mixes them over the seam width you choose, which suits photographed stone or scanned surfaces where brightness and pattern need to reconcile gradually. Mirror mode repeats by reflection and suits busy, chaotic detail with no single dominant direction. Both are deterministic edits to your file, not generation, and both end at a PNG that keeps the dimensions shown in the readout.",
+      "items": [
+        {
+          "title": "Offset and blend",
+          "body": "A narrower width mixes fewer pixels and keeps more original border detail; a wider width hides a bigger brightness mismatch but leaves a broader worked patch."
+        },
+        {
+          "title": "Mirror mode",
+          "body": "Reflection can produce symmetrical pairs at the boundary, so check the 3x3 and 5x5 views for a kaleidoscopic rhythm before choosing it."
+        },
+        {
+          "title": "PNG export",
+          "body": "The file is a PNG at the source resolution shown in the readout; check the pair before you assign a physical size in your engine."
+        },
+        {
+          "title": "Free and local",
+          "body": "The page runs entirely in your browser, with nothing to install and no account to remember between sessions."
+        }
+      ]
+    },
+    {
+      "id": "walkthrough-and-guide",
+      "title": "The generic walk-through, the texture guide and the closing step",
+      "body": "For the general sequence beyond this preset, read the [make image seamless](/make-image-seamless/) walk-through. It follows the same controls in the order you use them: load, repair, preview the repeat, and check the export. The [texture guide](/guide/) goes further into material behaviour, including why photographed stone and scanned fabric react differently to seam width and mode. The walk-through applies to the 4K seamless texture generator here too, just without this page's 4096 px framing.\n\nThe same need appears under several names. Whether you call it a 4k seamless texture, a 4k tileable texture, or simply want to make a 4k image seamless, the job here is one thing: repair your file at its own size, inspect a seamless texture 4096x4096 in the repeat, and export a source-resolution PNG. Those phrases describe one workflow, not several different products.\n\nWhen you are ready, use the controls on this page: load the source, choose offset and blend or mirror mode for the material, set the seam width, open the 3x3 repeat, and read the output-size readout beside the detected seam before you export. The button that runs the repair is the one to use; the answer sections carry no separate offer.\n\nBefore you leave, keep a short record of the run: the source dimensions, the readout, the mode and seam width you chose, and the review you did in 3x3. On a later project, or when a teammate asks how the tile was made, that record tells the whole story without reopening the image. It also makes a failed attempt easy to correct: return to the controls, change one setting, export again, and compare the new result with the same notes."
+    }
+  ]
+}
