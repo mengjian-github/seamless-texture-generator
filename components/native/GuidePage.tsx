@@ -51,13 +51,6 @@ export default function GuidePage({
         <section className="doc-hero">
           <div className="wrap">
             <h1>{content.h1}</h1>
-            {heroText ? <div className="doc-lede">{richParagraphs(heroText)}</div> : null}
-            {dateModified && updatedLabel ? (
-              <p className="doc-updated">
-                Last updated:{" "}
-                <time dateTime={dateModified}>{updatedLabel}</time>
-              </p>
-            ) : null}
           </div>
         </section>
 
@@ -66,6 +59,13 @@ export default function GuidePage({
             <div className="tool-shell">
               <SeamlessTool strings={strings} />
             </div>
+            {heroText ? <div className="doc-lede">{richParagraphs(heroText)}</div> : null}
+            {dateModified && updatedLabel ? (
+              <p className="doc-updated">
+                Last updated:{" "}
+                <time dateTime={dateModified}>{updatedLabel}</time>
+              </p>
+            ) : null}
             <p className="lede">
               Edit any setting above, then <a href="/#tool">open the full tool on the home page</a> to
               export at source resolution.
