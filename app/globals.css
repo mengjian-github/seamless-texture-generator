@@ -388,7 +388,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 18px; height: 18px;
 .home-lede, .proof { margin-top: var(--space-3xl); }
 .lede-col { display: grid; gap: 12px; }
 .doc-updated { margin: 4px 0 0; font-size: 0.85rem; color: var(--text-muted); }
-.home-section { padding-block: var(--space-3xl); }
+.home-section { padding-block: var(--space-3xl); background: var(--background); }
 .home-section:nth-of-type(even) { background: var(--surface-alt); }
 .section-body { margin-top: 16px; display: grid; gap: 12px; color: var(--text-muted); }
 .item-grid { display: grid; gap: 22px 32px; margin: 22px 0 0; padding: 0; list-style: none; }
