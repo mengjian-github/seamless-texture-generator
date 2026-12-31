@@ -92,7 +92,7 @@
         },
         {
           "title": "Leaving black fringes around cut-out alpha",
-          "body": "A cut-out leaf, grille or decal may look clean over a light canvas while hiding dark colour in transparent pixels. When transparency is mixed or filtered carelessly, that hidden colour appears as a dark rim. Keep alpha handling on, inspect the cut-out over both dark and light surroundings where your workflow allows it, and check the edge pixels before export rather than only looking at the centre of the object."
+          "body": "A cut-out leaf, grille or decal may look clean over a light canvas while hiding dark colour in transparent pixels. [When transparency is mixed or filtered carelessly](https://en.wikipedia.org/wiki/Alpha_compositing), that hidden colour appears as a dark rim. Keep alpha handling on, inspect the cut-out over both dark and light surroundings where your workflow allows it, and check the edge pixels before export rather than only looking at the centre of the object."
         },
         {
           "title": "Choosing a seam width so wide the interior blurs",
@@ -103,7 +103,7 @@
     {
       "id": "limits",
       "title": "Know the boundaries of the result",
-      "body": "The tool repairs an existing image deterministically; it does not generate a new surface from a prompt. It returns the colour tile you supplied, with its transparency handled as described above, rather than deriving normal, roughness or height maps. It is intended for photographic surfaces and scans, not for designing a printed pattern from a small repeating motif. Memory and responsiveness are bounded by the device running the browser, so a very large scan that stalls is better attempted as a smaller crop or on a desktop with fewer demanding tabs open. None of those limits prevents you from testing the method on a modest source first."
+      "body": "The tool repairs an existing image deterministically; it does not generate a new surface from a prompt. It returns the colour tile you supplied, with its transparency handled as described above, rather than deriving [normal, roughness or height maps](https://en.wikipedia.org/wiki/Texture_mapping). It is intended for photographic surfaces and scans, not for designing a printed pattern from a small repeating motif. Memory and responsiveness are bounded by the device running the browser, so a very large scan that stalls is better attempted as a smaller crop or on a desktop with fewer demanding tabs open. None of those limits prevents you from testing the method on a modest source first."
     },
     {
       "id": "finish-in-the-tool",
