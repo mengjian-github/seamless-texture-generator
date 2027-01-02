@@ -6,6 +6,7 @@ import type { PageContent } from "../../lib/content";
 
 import HomePage from "./HomePage";
 import GuidePage from "./GuidePage";
+import TileableTexturePage from "./TileableTexturePage";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
 import PrivacyPage from "./PrivacyPage";
@@ -27,6 +28,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/make-image-seamless/": GuidePage,
   "/4k-seamless-texture-generator/": GuidePage,
   "/seamless-pattern-maker/": GuidePage,
+  "/tileable-texture/": TileableTexturePage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/privacy/": PrivacyPage,
