@@ -78,7 +78,7 @@
     {
       "id": "worked-example",
       "title": "Worked example: the stone sample",
-      "body": "Try the stone sample before choosing a photograph. Save the first seamless tile at the original dimensions and make one change for your second export. The steps below give you a consistent order for the comparison.",
+      "body": "Try the stone sample before choosing a photograph. Save the first seamless tile at the original dimensions and make one change for your second export. The steps below give you a consistent order for the comparison. If your goal is to [make image seamless](/make-image-seamless/) from a photograph of your own, the same tool walks through that full job.",
       "steps": [
         {
           "title": "1. Load the sample",
