@@ -133,7 +133,7 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
         try {
           const out = makeSeamless(src.data, mode === "mirror" ? "mirror" : "offset_blend", Math.round((seamWidth / Math.min(src.width, src.height)) * 100));
           setResult({ ...out, width: src.width, height: src.height });
-          window.dispatchEvent(new CustomEvent("seamless:sampleresult", {
+          window?.dispatchEvent?.(new CustomEvent("seamless:sampleresult", {
             detail: {
               name: src.name,
               width: src.width,
@@ -193,6 +193,7 @@ export default function SeamlessTool({ strings }: { strings: UiStrings }) {
 
   // Sample-proof section (below the tool) asks the bench to load a sample.
   useEffect(() => {
+    if (typeof window === "undefined") return;
     const onSample = (e: Event) => {
       const kind = (e as CustomEvent<{ kind?: string }>).detail?.kind;
       if (kind === "limestone") loadSample("limestone", "Limestone");
