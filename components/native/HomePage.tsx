@@ -250,7 +250,7 @@ export default function HomePage({
             <section key={section.id ?? index} id={section.id} className="home-section">
               <div className="wrap">
                 <div className="section-head">
-                  <h2>{renderInline(section.title)}</h2>
+                  <h2>{renderInline(section.title ?? "")}</h2>
                   {section.body ? <div className="section-body">{richParagraphs(section.body)}</div> : null}
                 </div>
                 {section.id ? <SectionFigure id={section.id} /> : null}
@@ -289,7 +289,7 @@ export default function HomePage({
               <div className="faq-list">
                 {faq.map((entry, i) => (
                   <details key={i} className="faq-item">
-                    <summary>{renderInline(entry.question ?? entry.q)}</summary>
+                    <summary>{renderInline(entry.question ?? entry.q ?? "")}</summary>
                     <div className="faq-answer">{richParagraphs(entry.answer ?? entry.a)}</div>
                   </details>
                 ))}
@@ -308,7 +308,7 @@ export default function HomePage({
             <section className="closing" id={closing.id ?? "bottom-cta"}>
               <div className="wrap closing-inner">
                 <span className="stitch" aria-hidden="true" />
-                <h2>{renderInline(closing.title)}</h2>
+                <h2>{renderInline(closing.title ?? "")}</h2>
                 {richParagraphs(closing.body)}
                 <a className="btn btn-primary" href="#tool">
               {strings.tool.dropTitle}
