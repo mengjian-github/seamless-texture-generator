@@ -134,7 +134,7 @@
     {
       "id": "full-guide",
       "title": "The full guide: worked example, checks and limits",
-      "body": "The [stone walkthrough](/guide/) shows how to compare the exported file with the repeat, what the two edge numbers measure and why a clean corner can sit beside a visible seam."
+      "body": "The [stone walkthrough](/guide/) shows how to compare the exported file with the repeat, what the two edge numbers measure and why a clean corner can sit beside a visible seam. For a shorter, step-by-step path to the same result, [make image seamless](/make-image-seamless/) walks the tool controls in the order you use them."
     },
     {
       "id": "worked_example",
